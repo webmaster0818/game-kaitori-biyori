@@ -6,7 +6,7 @@ import AuthorBox from '@/components/AuthorBox'
 export const metadata: Metadata = {
   title: 'ゲーム買取の最適な時期カレンダー｜月別おすすめ売り時',
   description:
-    'ゲーム買取の売り時を月別のカレンダーで解説します。ジャンル別（スポーツ/RPG等）の価格変動パターン、新作発売後の「2週間ルール」、年末年始・GW・夏休みのピーク時期についてもまとめています。',
+    'ゲーム買取の売り時を月別のカレンダーで解説します。当サイトが2026年6〜10月に4社の買取価格を測った結果（7月→10月で41件中25件が下落）をもとに、季節ごとの値動きをまとめています。',
   keywords: ['ゲーム買取 時期 いつがいい', 'ゲーム 売り時 カレンダー', 'ゲーム 買取 月別', 'ゲーム 売る時期'],
   openGraph: {
     images: ['/og.png'],
@@ -18,52 +18,35 @@ export const metadata: Metadata = {
   },
 };
 
+const intervals = [{"a": "06/20", "b": "07/02", "n": 25, "up": 3, "down": 9, "same": 13, "med": 0.0, "mean": -4.1}, {"a": "07/02", "b": "08/02", "n": 24, "up": 5, "down": 7, "same": 12, "med": 0.0, "mean": -0.7}, {"a": "08/02", "b": "08/29", "n": 41, "up": 6, "down": 12, "same": 23, "med": 0.0, "mean": -1.7}, {"a": "08/29", "b": "09/16", "n": 41, "up": 2, "down": 16, "same": 23, "med": 0.0, "mean": -3.9}, {"a": "09/16", "b": "10/15", "n": 40, "up": 9, "down": 16, "same": 15, "med": 0.0, "mean": -2.5}];
+const julToOct = [{"t": "あつまれ どうぶつの森", "p": "Switch", "s": "ブックオフ", "a": 2800, "b": 1200, "pct": -57}, {"t": "スーパーマリオ 3Dコレクション", "p": "Switch", "s": "ブックオフ", "a": 3800, "b": 2500, "pct": -34}, {"t": "Nintendo Switch（旧型・ネオン 現行パッケージ）", "p": "本体", "s": "駿河屋", "a": 18000, "b": 12000, "pct": -33}, {"t": "Nintendo Switch Lite", "p": "本体", "s": "駿河屋", "a": 15000, "b": 10000, "pct": -33}, {"t": "ゼルダの伝説 ティアーズ オブ ザ キングダム（通常版）", "p": "Switch", "s": "ブックオフ", "a": 2800, "b": 2000, "pct": -29}, {"t": "Switch 有機ELモデル（ホワイト/ネオン）", "p": "本体", "s": "駿河屋", "a": 22000, "b": 16000, "pct": -27}, {"t": "ゼルダの伝説 ティアーズ オブ ザ キングダム（通常版）", "p": "Switch", "s": "駿河屋", "a": 3400, "b": 2500, "pct": -26}, {"t": "スプラトゥーン3", "p": "Switch", "s": "ゲオ", "a": 4000, "b": 3000, "pct": -25}, {"t": "マリオカート8 デラックス", "p": "Switch", "s": "ブックオフ", "a": 2000, "b": 1500, "pct": -25}, {"t": "スプラトゥーン3", "p": "Switch", "s": "ブックオフ", "a": 3300, "b": 2500, "pct": -24}, {"t": "大乱闘スマッシュブラザーズ SPECIAL", "p": "Switch", "s": "駿河屋", "a": 3500, "b": 2700, "pct": -23}, {"t": "スーパーマリオパーティ ジャンボリー", "p": "Switch", "s": "ゲオ", "a": 3800, "b": 3000, "pct": -21}, {"t": "ポケットモンスター バイオレット", "p": "Switch", "s": "ブックオフ", "a": 1500, "b": 1200, "pct": -20}, {"t": "スーパーマリオパーティ ジャンボリー", "p": "Switch", "s": "ブックオフ", "a": 3300, "b": 2700, "pct": -18}, {"t": "ゼルダの伝説 ティアーズ オブ ザ キングダム（通常版）", "p": "Switch", "s": "ゲオ", "a": 3000, "b": 2500, "pct": -17}, {"t": "ポケットモンスター スカーレット", "p": "Switch", "s": "ブックオフ", "a": 2000, "b": 1700, "pct": -15}, {"t": "Nintendo Switch（旧型・ネオン 現行パッケージ）", "p": "本体", "s": "ゲオ", "a": 20000, "b": 17000, "pct": -15}, {"t": "スプラトゥーン3", "p": "Switch", "s": "駿河屋", "a": 3500, "b": 3000, "pct": -14}, {"t": "Nintendo Switch 2 本体", "p": "本体", "s": "ブックオフ", "a": 40000, "b": 35000, "pct": -12}, {"t": "Nintendo Switch 2 本体", "p": "本体", "s": "ゲオ", "a": 40000, "b": 35000, "pct": -12}, {"t": "大乱闘スマッシュブラザーズ SPECIAL", "p": "Switch", "s": "ブックオフ", "a": 3500, "b": 3200, "pct": -9}, {"t": "あつまれ どうぶつの森", "p": "Switch", "s": "駿河屋", "a": 2400, "b": 2200, "pct": -8}, {"t": "ファイアーエムブレム 風花雪月", "p": "Switch", "s": "駿河屋", "a": 4500, "b": 4200, "pct": -7}, {"t": "スーパーマリオパーティ ジャンボリー", "p": "Switch", "s": "駿河屋", "a": 2700, "b": 2500, "pct": -7}, {"t": "Nintendo Switch 2 本体", "p": "本体", "s": "駿河屋", "a": 41000, "b": 38000, "pct": -7}, {"t": "ファイアーエムブレム 風花雪月", "p": "Switch", "s": "ゲオ", "a": 4500, "b": 4500, "pct": 0}, {"t": "大乱闘スマッシュブラザーズ SPECIAL", "p": "Switch", "s": "ゲオ", "a": 3800, "b": 3800, "pct": 0}, {"t": "Switch 有機ELモデル（ホワイト/ネオン）", "p": "本体", "s": "ゲオ", "a": 25000, "b": 25000, "pct": 0}, {"t": "Switch 有機ELモデル（ホワイト/ネオン）", "p": "本体", "s": "レトログ", "a": 6900, "b": 6900, "pct": 0}, {"t": "Nintendo Switch Lite", "p": "本体", "s": "ゲオ", "a": 15000, "b": 15000, "pct": 0}, {"t": "Nintendo Switch Lite", "p": "本体", "s": "レトログ", "a": 3200, "b": 3200, "pct": 0}, {"t": "PS5 Slim 通常版（CFI-2000）", "p": "本体", "s": "ゲオ", "a": 60000, "b": 60000, "pct": 0}, {"t": "PS5 Slim デジタル・エディション（CFI-2000B）", "p": "本体", "s": "ゲオ", "a": 53000, "b": 53000, "pct": 0}, {"t": "PS5 旧型 通常版（CFI-1000〜1200）", "p": "本体", "s": "駿河屋", "a": 48000, "b": 48000, "pct": 0}, {"t": "PS5 Slim デジタル・エディション（CFI-2000B）", "p": "本体", "s": "駿河屋", "a": 50000, "b": 53000, "pct": 6}, {"t": "PS5 旧型 通常版（CFI-1000〜1200）", "p": "本体", "s": "レトログ", "a": 36000, "b": 38400, "pct": 7}, {"t": "PS5 Slim 通常版（CFI-2000）", "p": "本体", "s": "駿河屋", "a": 55000, "b": 60000, "pct": 9}, {"t": "ポケットモンスター スカーレット", "p": "Switch", "s": "駿河屋", "a": 1800, "b": 2000, "pct": 11}, {"t": "Nintendo Switch（旧型・ネオン 現行パッケージ）", "p": "本体", "s": "レトログ", "a": 4500, "b": 5000, "pct": 11}, {"t": "マリオカート8 デラックス", "p": "Switch", "s": "駿河屋", "a": 2100, "b": 2500, "pct": 19}, {"t": "ポケットモンスター バイオレット", "p": "Switch", "s": "駿河屋", "a": 1400, "b": 1800, "pct": 29}];
+
 const monthlyCalendar = [
-  { month: '1月', score: 4, label: 'おすすめ', event: 'お年玉需要', detail: 'お年玉でゲームを購入する子どもが多く、中古市場の需要が大きく高まります。年末に売却できなかった場合は、この時期の売却をおすすめします。' },
-  { month: '2月', score: 2, label: '普通', event: '閑散期', detail: '年末年始の反動で需要が低下します。バレンタイン関連の需要は、ゲームにはほとんど影響しません。' },
-  { month: '3月', score: 4, label: 'おすすめ', event: '春休み・引越し', detail: '春休みで需要が高まります。引越しシーズンで手放す人が増える一方、買い手も多い時期です。卒業祝いの需要もあります。' },
-  { month: '4月', score: 2, label: '普通', event: '新学期', detail: '新生活の時期のため、需要はやや低下します。GW前には購入需要が徐々に上昇し始めます。' },
-  { month: '5月', score: 3, label: 'やや良い', event: 'GW', detail: 'ゴールデンウィーク中は在宅でのゲーム需要が高まります。GW前半の売却をおすすめします。' },
-  { month: '6月', score: 2, label: '普通', event: '梅雨・夏商戦前', detail: '需要は落ち着く時期ですが、2026年は5月末の任天堂値上げで中古需要が増し、例年より相場が堅い状況です。夏休み需要に先立って、6月下旬に売却する方法も有効です。' },
-  { month: '7月', score: 5, label: '最高', event: '夏休み・ボーナス', detail: '夏休みの開始とボーナス時期が重なり、年間でも上位の需要がある時期です。7月上旬〜中旬の売却をおすすめします。' },
-  { month: '8月', score: 4, label: 'おすすめ', event: '夏休み・お盆', detail: '夏休みが続くため、需要は高い水準にあります。お盆期間中は特にゲーム需要が集中します。' },
-  { month: '9月', score: 2, label: '普通', event: '新学期', detail: '夏休み明けで一時的に需要が低下します。秋の新作ラッシュに備えた買い替え需要が下支えします。' },
-  { month: '10月', score: 4, label: 'おすすめ', event: '年末商戦準備', detail: '年末商戦を見据えて買取価格が上昇し始めます。新作ラッシュ前の売却をおすすめします。' },
-  { month: '11月', score: 5, label: '最高', event: 'ブラックフライデー', detail: 'クリスマスプレゼントの需要により、年間で最も高値がつきやすい時期です。11月中旬までの売却で、最も高値がつきやすくなります。' },
-  { month: '12月', score: 4, label: 'おすすめ', event: 'クリスマス', detail: 'クリスマス前は需要が高まります。ただし、25日を過ぎると急落するため、中旬までの売却をおすすめします。' },
-];
-
-const genreSeasonality = [
-  { genre: 'スポーツゲーム', best: '8〜9月（新シーズン前）', worst: '新シーズン版発売直後', detail: 'FIFAやNBA2Kは毎年新作が発売されるため、新作の発売と同時に旧作の価格が大きく下落します。新作発売の2週間前が売り時です。' },
-  { genre: 'RPG（ドラクエ・FF等）', best: '発売後2週間以内', worst: '発売3ヶ月以降', detail: 'クリアまでに時間がかかるため、早期に売却できれば高値がつきます。廉価版の発表で急落することもあります。' },
-  { genre: 'アクション・格闘', best: '発売直後〜1ヶ月', worst: '次回作発表後', detail: 'オンライン対戦には盛り上がる時期があります。プレイヤー人口が多い時期（大会前後）は需要が高まります。' },
-  { genre: 'パーティーゲーム', best: '年末年始・GW前', worst: '1月下旬〜2月', detail: '家族や友人と遊ぶ需要が、季節のイベントと連動します。マリオパーティ等は年末前に最も高値がつきます。' },
-  { genre: '音楽・リズムゲーム', best: '安定（季節変動小）', worst: '大型アップデート後', detail: '継続してプレイされることが多く、季節変動は小さめです。ただし、無料アップデートで大型コンテンツが追加された後は下がります。' },
-  { genre: 'レトロゲーム', best: '年末・GW前', worst: '特になし（安定）', detail: 'コレクター需要が中心のため、季節変動は小さめです。ただし、プレミア品は年末の需要増で上がることもあります。' },
-];
-
-const twoWeekRule = [
-  { period: '発売日〜3日', priceRetention: '90〜95%', action: '非常に高値。発売日前後に入手したい層の需要あり', recommended: true },
-  { period: '4日〜1週間', priceRetention: '80〜90%', action: '最も高値の時期。クリア前でも売り時', recommended: true },
-  { period: '1〜2週間', priceRetention: '70〜80%', action: '高値を維持。短時間でクリアできるゲームはこの期間が目安', recommended: true },
-  { period: '2週間〜1ヶ月', priceRetention: '50〜70%', action: '中古の流通が増え始め、下落が加速', recommended: false },
-  { period: '1〜3ヶ月', priceRetention: '30〜50%', action: 'セール・廉価版の影響で大幅に下落', recommended: false },
-  { period: '3ヶ月以降', priceRetention: '10〜30%', action: '定番作品以外は底値圏', recommended: false },
+  { month: '1月', event: '冬休み明け・お年玉', measured: '未測定' },
+  { month: '2月', event: '学年末', measured: '未測定' },
+  { month: '3月', event: '春休み・引越し', measured: '未測定' },
+  { month: '4月', event: '新学期', measured: '未測定' },
+  { month: '5月', event: '大型連休', measured: '未測定' },
+  { month: '6月', event: '夏休み前', measured: '6/20→7/2：25件中 下落9・据え置き13・上昇3' },
+  { month: '7月', event: '夏休み開始・賞与', measured: '7/2→8/2：24件中 下落7・据え置き12・上昇5' },
+  { month: '8月', event: '夏休み・お盆', measured: '8/2→8/29：41件中 下落12・据え置き23・上昇6' },
+  { month: '9月', event: '夏休み明け', measured: '8/29→9/16：41件中 下落16・据え置き23・上昇2' },
+  { month: '10月', event: '年末商戦の前', measured: '9/16→10/15：40件中 下落16・据え置き15・上昇9' },
+  { month: '11月', event: '年末商戦', measured: '未測定' },
+  { month: '12月', event: '冬休み・クリスマス', measured: '未測定' },
 ];
 
 const faqs = [
-  { q: 'ゲームを売るのに最も適した時期はいつですか？', a: '年間で最も高値がつくのは11月（ブラックフライデー・クリスマス需要）と7月（夏休み・ボーナス時期）です。この2つの時期は買取価格が通常時より10〜20%高くなる傾向があります。逆に6月と2月は需要が低く、買取価格も低めです。' },
-  { q: '新作ゲームは発売後何日以内に売るべきですか？', a: '理想は発売後2週間以内です。この期間は定価の70〜90%の買取価格がつきます。2週間を過ぎると中古の流通量が増え、価格が急落し始めます。特にクリアまでが短いゲームは1週間以内の売却を推奨します。' },
-  { q: 'スポーツゲームの売り時はいつですか？', a: 'スポーツゲーム（FIFA、NBA2K、パワプロ等）は毎年新作が発売されるため、新作の発売日前に売ることが基本です。新作発売と同時に旧作の買取価格が50〜70%下落します。新作発売の2〜4週間前の売却をおすすめします。' },
-  { q: 'ゴールデンウィーク前に売るのは良い判断ですか？', a: 'はい、特にパーティーゲームやファミリー向けタイトルは、GW前に需要が高まります。GWに家族や友人と遊ぶために中古ゲームを購入する人が増えるため、4月下旬〜5月上旬は比較的高値がつきやすい時期です。' },
-  { q: '年末年始に売る場合、12月と1月のどちらが適していますか？', a: 'クリスマスプレゼント需要がある12月中旬までが最も高値です。12月25日を過ぎると需要が急落します。1月はお年玉需要で再び上昇しますが、12月中旬ほどの高値にはなりにくいため、可能であれば12月中旬までの売却をおすすめします。' },
-  { q: 'レトロゲームも季節で買取価格が変わりますか？', a: 'レトロゲームはコレクター需要が中心のため、現行ゲームほど季節変動はありません。ただし年末やGW前にはコレクターの購買意欲が高まる傾向があり、プレミア品は通常時より5〜15%高値がつくこともあります。急いで売る必要がない場合は、この時期を選ぶ方法もあります。' },
+  { q: 'ゲームを売るのに最も適した時期はいつですか？', a: '当サイトが2026年6月20日〜10月15日にブックオフ・ゲオ・駿河屋・レトログの買取価格を測った範囲では、夏休み（7〜8月）を含めて、上がった件数より下がった件数が多い結果でした。7月9日と10月15日を比べると41件中25件が下がり、中央値は−8.6%です。この期間に限っていえば、時期を待つより早めに売るほうが有利になりやすい結果です（目安）。11〜12月と1〜5月は測っていません。' },
+  { q: '夏休みや年末は買取価格が上がりますか？', a: '夏休み（7/2→8/2）は24件中、上昇5・据え置き12・下落7で、全体として上がった傾向は見られませんでした。年末（11〜12月）は当サイトでまだ測っていないため、上がるかどうかは確認できていません。各社のキャンペーン（買取額アップ）は時期ごとに実施されるため、売る前に各社の公式ページでご確認ください。' },
+  { q: '新作ゲームは発売後何日以内に売るべきですか？', a: '当サイトでは、新作の発売直後からの買取価格の推移を測っていないため、「何日で何%下がる」といった数字は載せていません。上の実測では、発売から時間がたったタイトル（あつまれ どうぶつの森・スプラトゥーン3など）でも3か月で1〜5割下がった例があり、遊び終えたら早めに売るほうが下落の影響を受けにくいといえます（目安）。' },
+  { q: '本体とソフトで値動きに違いはありますか？', a: '7月9日→10月15日では、Switch 旧型・Lite・有機ELの駿河屋の価格が27〜33%下がった一方、PS5 本体はゲオで据え置き、駿河屋で6〜9%上がっていました。同じ本体でも店によって動きが異なるため、複数社の価格を比べてから売ることをおすすめします。' },
 ];
 
 export default function SeasonalPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取の最適な時期カレンダー｜月別おすすめ売り時", "datePublished": "2026-03-15", "dateModified": "2026-06-12", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取の最適な時期カレンダー｜月別おすすめ売り時", "datePublished": "2026-03-15", "dateModified": "2026-11-29", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: '買取時期カレンダー' }]} />
 
       {/* Hero */}
@@ -74,7 +57,7 @@ export default function SeasonalPage() {
             ゲーム買取の最適な時期カレンダー
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            ゲームを売るのに適した時期について、月別の需要カレンダー、ジャンル別の価格変動パターン、新作発売後の「2週間ルール」を用いて解説します。年末年始・GW・夏休みのピーク時期を把握し、高値での売却にお役立てください。
+            ゲームを売るのに適した時期を、月別のカレンダーと、当サイトが2026年6〜10月にブックオフ・ゲオ・駿河屋・レトログで測った買取価格の値動きから解説します。
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/" className="btn-primary py-2.5 px-6">
@@ -85,29 +68,37 @@ export default function SeasonalPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        {/* 結論 */}
+        <section className="mb-12 glass-card p-6">
+          <h2 className="font-bold mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：当サイトの実測では、季節を待っても上がりにくい結果でした</h2>
+          <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
+            <li>・2026年6月20日〜10月15日に、ブックオフ・ゲオ・駿河屋・レトログの買取価格を11回測りました（1回あたり25〜43件）。</li>
+            <li>・どの期間も「据え置き」が最も多く、上がった件数より下がった件数が多い結果でした。夏休み（7/2→8/2）も同様です。</li>
+            <li>・7月9日と10月15日を比べると、41件中25件が下落、7件が上昇、9件が据え置きで、中央値は<strong>−8.6%</strong>でした（当サイト計算）。</li>
+            <li>・11〜12月と1〜5月は測っていません。年末に上がるかどうかは、測定後にこのページでお知らせします。</li>
+          </ul>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>測定方法：各社の公式買取ページで同じ商品名・型番を検索し、表示された買取価格（ブックオフ＝宅配買取の参考価格、ゲオ＝状態最良時の価格、駿河屋＝通常買取価格、レトログ＝掲載価格）を記録しています。対象は Switch・PS5 の本体と人気ソフトで、ゲーム全体の傾向を表すものではありません。</p>
+        </section>
+
         {/* 月別カレンダー */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />月別 売り時カレンダー</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />月別 売り時カレンダー（当サイトの実測つき）</h2>
+          <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>各月の主な出来事と、当サイトが測った期間の値動き（同じ商品・同じ店の価格を前後で比べた件数）です。測っていない月は「未測定」としています。</p>
           <div className="overflow-x-auto">
             <table className="comparison-table">
               <thead>
                 <tr>
                   <th>月</th>
-                  <th>おすすめ度</th>
-                  <th>主なイベント</th>
-                  <th>ポイント</th>
+                  <th>主な出来事</th>
+                  <th>当サイトの実測（2026年）</th>
                 </tr>
               </thead>
               <tbody>
                 {monthlyCalendar.map((row) => (
                   <tr key={row.month}>
                     <td className="font-bold">{row.month}</td>
-                    <td className="font-bold" style={{ color: row.score >= 4 ? 'var(--color-electric-green)' : row.score >= 3 ? '#FBBF24' : 'var(--color-text-light)' }}>
-                      {'★'.repeat(row.score)}{'☆'.repeat(5 - row.score)}<br />
-                      <span className="text-xs">{row.label}</span>
-                    </td>
-                    <td className="text-sm font-bold">{row.event}</td>
-                    <td className="text-sm">{row.detail}</td>
+                    <td className="text-sm">{row.event}</td>
+                    <td className="text-sm">{row.measured}</td>
                   </tr>
                 ))}
               </tbody>
@@ -115,116 +106,79 @@ export default function SeasonalPage() {
           </div>
         </section>
 
-        {/* ジャンル別変動 */}
+        {/* 期間別 */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />2026年の売り時を左右する具体的なイベント（実測データあり）</h2>
-          <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>一般的なカレンダーに加え、2026年は相場を動かす確定イベントが複数あります。公式発表・報道と当サイトの定期実測で確認済みの事実のみ掲載しています（2026年7月5日更新）。</p>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />期間別の値動き（2026年6月〜10月の実測）</h2>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead>
+                <tr>
+                  <th>期間</th>
+                  <th>比べた件数</th>
+                  <th>上昇</th>
+                  <th>据え置き</th>
+                  <th>下落</th>
+                  <th>変化率の平均</th>
+                </tr>
+              </thead>
+              <tbody>
+                {intervals.map((r) => (
+                  <tr key={r.a}>
+                    <td className="font-bold">{r.a}→{r.b}</td>
+                    <td className="text-sm">{r.n}件</td>
+                    <td className="text-sm">{r.up}</td>
+                    <td className="text-sm">{r.same}</td>
+                    <td className="text-sm">{r.down}</td>
+                    <td className="text-sm">{r.mean}%</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：当サイト定期実測（data/price-history.csv・2026年6月20日〜10月15日）。変化率は商品・店ごとの増減率の単純平均で、当サイトが計算しました。</p>
+        </section>
+
+        {/* 7/9→10/15 */}
+        <section className="mb-12">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />7月9日→10月15日の商品別の変化（41件）</h2>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead>
+                <tr>
+                  <th>商品</th>
+                  <th>店</th>
+                  <th>7/9</th>
+                  <th>10/15</th>
+                  <th>変化</th>
+                </tr>
+              </thead>
+              <tbody>
+                {julToOct.map((r) => (
+                  <tr key={r.t + r.s}>
+                    <td className="text-sm">{r.t}（{r.p}）</td>
+                    <td className="text-sm">{r.s}</td>
+                    <td className="text-sm">{r.a.toLocaleString()}円</td>
+                    <td className="text-sm">{r.b.toLocaleString()}円</td>
+                    <td className="text-sm font-bold" style={{ color: r.pct < 0 ? '#EF4444' : r.pct > 0 ? 'var(--color-electric-green)' : 'var(--color-text-light)' }}>{r.pct > 0 ? '+' : ''}{r.pct}%</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>レトログの価格は他社と基準が異なるため、店をまたいだ金額の比較には使えません。最新の価格は各社の公式ページでご確認ください。</p>
+        </section>
+
+        {/* 実測で見えた動き */}
+        <section className="mb-12">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />実測で見えた動き</h2>
           <div className="space-y-4">
             <div className="glass-card p-5">
-              <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>5月25日: 任天堂が全Switchモデルを値上げ → 旧型の買取相場が実際に上昇</h3>
-              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>Switch 2が49,980円→59,980円、有機ELが37,980円→47,980円、通常モデルが32,978円→43,980円、Liteが21,978円→29,980円に値上げされました（任天堂公式発表）。新品が高くなった結果、買取業者の調査では2019年型Switchの買取相場が4月の約3,000〜12,000円から5月には約5,000〜19,000円へ上昇した実例が報告されています。「新型が出ると旧型は下がる」という一般論とは逆の動きであり、<strong>旧型Switchは現在、近年でも有利な売り時</strong>といえます。</p>
+              <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>ポケモン旧作（スカーレット・バイオレット）は7月に下落</h3>
+              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>6月25日→7月2日に、スカーレットは駿河屋で2,000円→1,800円、バイオレットはブックオフで1,500円→1,200円・駿河屋で2,000円→1,400円に下がりました。その後、10月15日には駿河屋でスカーレット2,000円・バイオレット1,800円まで戻っており、下がったまま推移するとは限りません。</p>
             </div>
             <div className="glass-card p-5">
-              <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>7月: ポケモン旧作（SV）の下落が実測で開始 — 新作サイクルの初動</h3>
-              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>当サイトの定期実測（6/25→7/2）で、ポケモンスカーレット駿河屋2,000円→1,800円、バイオレット ブックオフ1,500円→1,200円・駿河屋2,000円→1,400円の下落を確認しました。Switch 2版新作「Pokémon LEGENDS Z-A」のSwitch 2セット品がすでに買取市場に流通しており（駿河屋で41,000〜43,000円・7/4実測）、<strong>新作の登場に先立って旧作から価格が下がる</strong>典型的なパターンが始まっています。実測の結果から、ポケモン旧作の売却は先送りしないことをおすすめします。</p>
-            </div>
-            <div className="glass-card p-5">
-              <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>7月〜: 本体の買取価格の定期実測を開始（Switch→Switch 2の世代交代の追跡）</h3>
-              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>Switch 2本体はブックオフ4.0万・ゲオ4.0万・駿河屋4.1万でほぼ同水準、旧型Switchはゲオ2.0万・駿河屋1.8万で底堅い水準です（2026年7月4日実測）。世代交代期の本体相場は、Switch 2の供給が安定し旧型が下落に転じる時期が焦点であり、当サイトの<Link href="/price-index/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>価格インデックス</Link>で継続的に追跡します。旧型の売り時を示す動きが確認された場合は、このページでもお知らせします。</p>
-            </div>
-            <div className="glass-card p-5">
-              <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>11月19日: GTA6発売（PS5/Xbox Series X|S）</h3>
-              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>年末商戦で最大級のタイトルです。PS5本体・周辺機器の需要が高まる一方、遊ばなくなった他のPS5ソフトを売却して購入資金にする動きも予想されます。PS5関連の売却は、需要が高まる10月〜11月中旬をおすすめします。</p>
-            </div>
-            <div className="glass-card p-5">
-              <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>その他の確定イベント</h3>
-              <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
-                <li>・7月1日: Nintendo Switch Online料金改定（任天堂公式発表）</li>
-                <li>・9月1日: Switch 2の海外価格値上げ（米国449.99→499.99ドル）</li>
-                <li>・2月に大作の発売が集中（ドラクエVII Reimagined、仁王3、バイオハザード レクイエム等）→ 続編・関連旧作は発売前が売り時</li>
-              </ul>
-            </div>
-          </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：任天堂公式リリース（2026年5月8日）、AUTOMATON（GTA6発売日報道）、当サイト定期実測（ソフト2026年7月2日・本体2026年7月4日）</p>
-        </section>
-
-        <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ジャンル別 価格変動パターン</h2>
-          <div className="overflow-x-auto">
-            <table className="comparison-table">
-              <thead>
-                <tr>
-                  <th>ジャンル</th>
-                  <th>売り時</th>
-                  <th>避けるべき時期</th>
-                  <th>詳細</th>
-                </tr>
-              </thead>
-              <tbody>
-                {genreSeasonality.map((row) => (
-                  <tr key={row.genre}>
-                    <td className="font-bold">{row.genre}</td>
-                    <td className="text-sm font-bold" style={{ color: 'var(--color-electric-green)' }}>{row.best}</td>
-                    <td className="text-sm" style={{ color: '#EF4444' }}>{row.worst}</td>
-                    <td className="text-sm">{row.detail}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        {/* 2週間ルール */}
-        <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />新作の「2週間ルール」</h2>
-          <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
-            新作ゲームの買取価格は、発売後2週間を境に急落する傾向があります。この時期を逃さないことが、高値で売却するためのポイントです。
-          </p>
-          <div className="overflow-x-auto">
-            <table className="comparison-table">
-              <thead>
-                <tr>
-                  <th>経過期間</th>
-                  <th>価格維持率</th>
-                  <th>状況</th>
-                </tr>
-              </thead>
-              <tbody>
-                {twoWeekRule.map((row) => (
-                  <tr key={row.period}>
-                    <td className="font-bold">{row.period}</td>
-                    <td className="font-bold" style={{ color: row.recommended ? 'var(--color-electric-green)' : '#EF4444' }}>{row.priceRetention}</td>
-                    <td className="text-sm">{row.action}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        {/* ピーク時期 */}
-        <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />年間3大ピーク時期</h2>
-          <div className="glass-card p-6">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="p-4 rounded-lg" style={{ background: 'var(--color-bg-alt)' }}>
-                <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>年末商戦（11〜12月）</h3>
-                <p className="text-sm" style={{ color: 'var(--color-text-light)' }}>
-                  年間で最も大きなピークです。クリスマスプレゼントの需要で、買取価格が10〜20%上昇します。11月中旬が最も高値になりやすく、12月25日以降は急落するためご注意ください。
-                </p>
-              </div>
-              <div className="p-4 rounded-lg" style={{ background: 'var(--color-bg-alt)' }}>
-                <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>夏休みシーズン（7〜8月）</h3>
-                <p className="text-sm" style={{ color: 'var(--color-text-light)' }}>
-                  夏休みとボーナス時期が重なり、需要が高まります。7月上旬〜中旬の売却をおすすめします。お盆期間も需要が高く、ファミリー向けタイトルは特に高値がつきやすくなります。
-                </p>
-              </div>
-              <div className="p-4 rounded-lg" style={{ background: 'var(--color-bg-alt)' }}>
-                <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>春休み・GW（3〜5月）</h3>
-                <p className="text-sm" style={{ color: 'var(--color-text-light)' }}>
-                  春休みの引越し需要とGWの在宅需要が重なる時期です。3月の卒業・進学シーズンとGW前が売り時で、パーティーゲームの需要が特に高まります。
-                </p>
-              </div>
+              <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>Switch の旧型本体は7月→10月に下落</h3>
+              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>駿河屋では旧型 18,000円→12,000円、Lite 15,000円→10,000円、有機EL 22,000円→16,000円でした。Switch 2 本体もブックオフ・ゲオで 40,000円→35,000円です。本体の最新の価格は<Link href="/price-index/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>価格インデックス</Link>でも確認できます。</p>
             </div>
           </div>
         </section>
@@ -262,7 +216,7 @@ export default function SeasonalPage() {
             <span style={{ color: 'var(--color-electric-green)' }}>現在</span>の買取価格の確認
           </h2>
           <p className="text-sm mb-6" style={{ color: '#94A3B8' }}>
-            時期を逃すと価格が下がることがあります。まずは無料の一括査定のご利用をおすすめします。
+            当サイトの実測では、時期を待つ間に価格が下がった例が多く見られました。各社の買取価格を比べてからお売りください。
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/" className="btn-primary py-3 px-8">
@@ -290,7 +244,7 @@ export default function SeasonalPage() {
           </div>
         </section>
 
-        <p className="text-xs mt-8 text-center" style={{ color: 'var(--color-text-light)' }}>最終更新: 2026年5月</p>
+        <p className="text-xs mt-8 text-center" style={{ color: 'var(--color-text-light)' }}>最終更新: 2026年11月29日</p>
         <AuthorBox />
       </div>
     </>
