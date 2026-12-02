@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 const features = [
   { title: '最大20社一括査定', description: '一度の申込みで、最大20社の買取業者から見積もりが届きます。各社の査定額を並べて比較できる一括査定サービスで、業者ごとに個別に申し込む必要はありません。' },
-  { title: 'ゲーム専門業者多数', description: 'ゲーム買取に特化した専門業者が多数参加しています。レトロゲームからSwitch・PS5の最新ゲームまで、専門知識を持つ業者の査定を受けられます。' },
+  { title: 'ゲーム機カテゴリに1,288社が掲載', description: 'ヒカカク！のゲーム機カテゴリには、買取業者1,288社・買取価格71,301点が掲載されています（2026年12月3日・公式カテゴリページの表示）。実際に査定を返す業者の数は、商品や地域によって異なります。' },
   { title: '無料で利用可能', description: '査定の申込みから結果の受取りまで無料で、利用料・手数料はかかりません。複数社の買取価格を費用をかけずに比較できます。' },
   { title: '全国対応', description: '参加業者は全国に展開しています。宅配買取に対応する業者が多いため、地方にお住まいの方も複数社の査定額を比較できます。一部の業者は出張買取・店舗買取にも対応しています。' },
 ];
@@ -58,7 +58,7 @@ const faqs: { q: string; a: string; url?: string }[] = [
 export default function HikakakuReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": PAGE_TITLE, "description": PAGE_DESCRIPTION, "datePublished": "2026-03-15", "dateModified": "2026-11-20", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": PAGE_TITLE, "description": PAGE_DESCRIPTION, "datePublished": "2026-03-15", "dateModified": "2026-12-03", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ヒカカク！' }]} />
 
       {/* Hero */}
@@ -79,7 +79,7 @@ export default function HikakakuReviewPage() {
               <li>・<strong>個人情報の利用停止</strong>：プライバシーポリシー第5条にもとづき、運営会社（株式会社じげん）の個人情報相談窓口へ書面または電子メールで請求できます。</li>
               <li>・<strong>退会</strong>：マイページ→設定→お客様情報編集→「退会ご希望の方」から手続きします。送信済みの個人情報は削除できないとされています。</li>
             </ul>
-            <p className="mt-2"><a href="#mail-stop" className="underline">手順と根拠の詳細はこちら</a>／公式クチコミは総合評価3.4・1,083件（11月20日確認）</p>
+            <p className="mt-2"><a href="#mail-stop" className="underline">手順と根拠の詳細はこちら</a>／公式クチコミは総合評価3.4・星別件数の合計1,083件（12月3日確認）</p>
           </div>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ヒカカク！は、最大20社に一括で査定を依頼できる買取比較サイトです。ゲーム機・レトロゲーム・ゲームソフトも申し込めて、無料で複数社の買取価格を比較できます。一方で、申込内容は複数の買取業者に提供されるため、申込後は各業者から個別に連絡が届きます。当サイトでは、公式のよくあるご質問・利用規約・プライバシーポリシーをもとに、連絡の仕組みと止め方を整理しています。
@@ -169,7 +169,7 @@ export default function HikakakuReviewPage() {
               <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
                 <li>+ 一度の申込みで最大20社に査定依頼</li>
                 <li>+ 無料で利用できる</li>
-                <li>+ ゲーム専門の買取業者が多数参加</li>
+                <li>+ ゲーム機カテゴリに買取業者1,288社が掲載（2026年12月3日）</li>
                                 <li>+ 全国対応（出張買取・宅配買取・店舗買取）</li>
                 <li>+ 業者の口コミ・評判を参考にできる</li>
               </ul>
@@ -221,20 +221,23 @@ export default function HikakakuReviewPage() {
 
         {/* サービス概要・会社情報 */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ヒカカク！のサービス概要・会社情報（2026年6月18日時点）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ヒカカク！のサービス概要・会社情報（2026年6月18日時点・12月3日一部再確認）</h2>
           <div className="overflow-x-auto">
             <table className="comparison-table">
               <tbody>
                 <tr><th>運営会社</th><td className="text-sm">株式会社じげん（2024年にヒカカク!事業を承継・合併。旧運営は株式会社ジラフ）</td></tr>
                 <tr><th>所在地</th><td className="text-sm">東京都港区虎ノ門三丁目4番8号</td></tr>
+                <tr><th>代表責任者</th><td className="text-sm">平尾 丈（公式「特定商取引法及び古物営業法に基づく表記」）</td></tr>
                 <tr><th>サービス形態</th><td className="text-sm">買取価格の比較・最大20社への一括査定を仲介するプラットフォーム（<strong>ヒカカク!自身は買い取らず</strong>、複数の買取業者を仲介）</td></tr>
                 <tr><th>利用料金</th><td className="text-sm">無料</td></tr>
-                <tr><th>申込フロー</th><td className="text-sm">商品情報を入力→最短1日で各社からメール→価格を比較→業者を選んで宅配・出張・店頭で買取（電話番号の入力が必須）</td></tr>
+                <tr><th>ゲーム機の掲載数</th><td className="text-sm">買取業者1,288社・買取価格71,301点（公式 ゲーム機カテゴリの表示・2026年12月3日）</td></tr>
+                <tr><th>公式サイトの表記</th><td className="text-sm">「アフィリエイトプログラムを利用したサービス紹介を行っています」と記載（公式「特定商取引法及び古物営業法に基づく表記」）</td></tr>
+                <tr><th>申込フロー</th><td className="text-sm">商品情報を入力→およそ数日以内に各社から査定結果メール（公式FAQ）→価格を比較→業者を選んで宅配・出張・店頭で買取（電話番号の入力が必須）</td></tr>
                 <tr><th>注意点</th><td className="text-sm">表示価格・査定額は参考値で保証はなし（仮査定と本査定に差が出る場合あり）</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ヒカカク!公式（サービス案内・運営会社変更のお知らせ）、株式会社ジラフ プレスリリース（2026年6月18日閲覧）。ヒカカク!は買取業者ではなく「買取の比較・一括査定サイト」です。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ヒカカク!公式（サービス案内・運営会社変更のお知らせ）、株式会社ジラフ プレスリリース（2026年6月18日閲覧）。代表責任者・アフィリエイトの記載は<a href="https://hikakaku.com/pages/kobutsu_hyoki/" target="_blank" rel="nofollow noopener" className="underline">公式の表記ページ</a>、掲載数は<a href="https://hikakaku.com/category/all-category/game-console/" target="_blank" rel="nofollow noopener" className="underline">公式 ゲーム機カテゴリ</a>（いずれも2026年12月3日閲覧）。ヒカカク!は買取業者ではなく「買取の比較・一括査定サイト」です。</p>
         </section>
 
         {/* 口コミ傾向（出典付き） */}
@@ -242,7 +245,7 @@ export default function HikakakuReviewPage() {
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />口コミ・評判の傾向と営業電話の実態</h2>
           <div className="glass-card p-6">
             <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
-              ヒカカク!公式のクチコミページでは、総合評価<strong>3.4点（5点満点）・1,083件</strong>、「悪い・ひどい・買取が安い」というクチコミが<strong>32.5%</strong>です（2026年10月15日閲覧・11月20日の再確認でも件数・割合は同じ）。評価が星5と星1に分かれる<strong>二極化</strong>が特徴です。また「最大20社に一括で依頼する」仕組みのため、<strong>複数業者からの営業電話が集中しやすい</strong>点に最も注意が必要です。
+              ヒカカク!公式のクチコミページでは、総合評価<strong>3.4点（5点満点）・星別件数の合計1,083件</strong>、「悪い・ひどい・買取が安い」というクチコミが<strong>32.5%</strong>です（2026年10月15日閲覧・11月20日と12月3日の再確認でも件数・割合は同じ。公式ページに総件数の表示はなく、星別件数を当サイトが合計）。評価が星5と星1に分かれる<strong>二極化</strong>が特徴です。また「最大20社に一括で依頼する」仕組みのため、<strong>複数業者からの営業電話が集中しやすい</strong>点に最も注意が必要です。
             </p>
             <div className="overflow-x-auto mb-4">
               <table className="comparison-table text-sm">
@@ -256,7 +259,7 @@ export default function HikakakuReviewPage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs mb-4" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/hikakaku_reviews/" target="_blank" rel="nofollow noopener" className="underline">ヒカカク!公式 クチコミページ</a>の星別件数（2026年10月15日閲覧・11月20日再確認で同じ件数。割合は当サイトが件数から計算）。11月20日時点の最新の投稿は2026年3月19日です。第三者の口コミサイト「みん評」では平均2.73（7件・カテゴリ平均と同じ）と表示されています（検索結果の表示で確認。ページ本体は当サイトの環境から閲覧できませんでした）。</p>
+            <p className="text-xs mb-4" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/hikakaku_reviews/" target="_blank" rel="nofollow noopener" className="underline">ヒカカク!公式 クチコミページ</a>の星別件数（2026年10月15日閲覧・11月20日と12月3日の再確認で同じ件数。割合は当サイトが件数から計算）。12月3日時点でも最新の投稿は2026年3月19日です。同日にクチコミページに表示されていた投稿を当サイトが年別に数えたところ、2026年は3件（2月12日・2月15日・3月19日）、2025年は33件でした。第三者の口コミサイト「みん評」では平均2.73（7件・カテゴリ平均と同じ）と表示されています（検索結果の表示で確認。ページ本体は当サイトの環境から閲覧できませんでした）。</p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
               <div>
                 <p className="font-bold mb-1" style={{ color: 'var(--color-electric-green)' }}>良い評価の傾向</p>
