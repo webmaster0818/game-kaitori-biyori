@@ -4,6 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
 import FuruichiCta from '@/components/FuruichiCta';
+import FuruichiHobbyCta from '@/components/FuruichiHobbyCta';
 
 export const metadata: Metadata = {
   title: '古本市場（ふるいち）のゲーム買取の評判・口コミは？【2026年10月】店頭＋宅配買取の条件を検証',
@@ -137,6 +138,7 @@ export default function FuruichiReviewPage() {
         {/* Company Info */}
         <section className="mb-12">
           <FuruichiCta />
+          <FuruichiHobbyCta />
 
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />運営会社情報（公式サイトより）</h2>
           <div className="glass-card p-6 overflow-x-auto">
