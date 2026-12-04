@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
+import GameBrotherCta from '@/components/GameBrotherCta';
 
 // 2026年12月2日にゲーム買取ブラザーズ公式（トップ・運営会社/特定商取引記載・よくある質問・宅配買取の流れ・選ばれる9の理由）を開いて確認した内容のみを掲載
 const CHECKED = '2026年12月2日';
@@ -109,6 +110,10 @@ export default function GameBrotherReviewPage() {
               関連：<Link href="/hardware/switch2/" style={{ color: 'var(--color-electric-green)' }}>Switch 2の買取価格（当サイト実測）</Link>／<Link href="/review/game-oukoku/" style={{ color: 'var(--color-electric-green)' }}>キャンセル時の返送料も無料のゲーム王国</Link>
             </p>
           </div>
+        </section>
+
+        <section className="mb-12">
+          <GameBrotherCta />
         </section>
 
         {/* Company Info */}

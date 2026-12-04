@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
+import NetoffCta from '@/components/NetoffCta';
 import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 export const metadata: Metadata = {
@@ -72,6 +73,10 @@ export default function NetoffReviewPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <section className="mb-12">
+          <NetoffCta />
+        </section>
+
         {/* Features */}
         <section className="mb-12">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />ネットオフの4つの特徴</h2>

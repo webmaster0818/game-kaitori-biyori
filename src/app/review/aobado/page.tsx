@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
+import AobadoCta from '@/components/AobadoCta';
 
 // 2026年12月2日にあおば堂公式（トップ・会社概要・集荷発送や代金受取・買取できないもの・よくある質問）を開いて確認した内容のみを掲載
 const CHECKED = '2026年12月2日';
@@ -109,6 +110,10 @@ export default function AobadoReviewPage() {
               関連：<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>売る前に人気ソフトの買取相場を確認する（当サイト実測）</Link>／<Link href="/knowledge/boxless/" style={{ color: 'var(--color-electric-green)' }}>箱なしゲームの買取</Link>
             </p>
           </div>
+        </section>
+
+        <section className="mb-12">
+          <AobadoCta />
         </section>
 
         {/* Company Info */}
