@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
+import BookoffCta from '@/components/BookoffCta';
 import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 export const metadata: Metadata = {
@@ -74,6 +75,10 @@ export default function BookoffReviewPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <section className="mb-12">
+          <BookoffCta />
+        </section>
+
         {/* Conclusion */}
         <section className="mb-12">
           <div className="glass-card p-6" style={{ borderLeft: '4px solid var(--color-electric-green)' }}>
