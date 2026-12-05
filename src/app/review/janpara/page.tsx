@@ -43,7 +43,7 @@ const faqs = [
 export default function JanparaReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "じゃんぱらのゲーム機買取の評判・口コミと火曜5%アップを検証", "datePublished": "2026-07-07", "dateModified": "2026-11-17", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "じゃんぱらのゲーム機買取の評判・口コミと火曜5%アップを検証", "datePublished": "2026-07-07", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'じゃんぱら' }]} />
 
       {/* Hero */}
@@ -51,7 +51,7 @@ export default function JanparaReviewPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="tag-pill text-xs" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>本体特化・63店舗</span>
-            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年11月15日 更新</span>
+            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月5日 更新</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             じゃんぱらのゲーム機買取<span className="text-base md:text-lg font-normal ml-2" style={{ color: '#CBD5E1' }}>本体特化の実力と火曜5%を検証</span>
@@ -71,6 +71,14 @@ export default function JanparaReviewPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        {/* 12/5 公式のお知らせ */}
+        <section className="mb-8">
+          <div className="rounded-xl p-4 text-sm leading-relaxed" style={{ background: '#FEF3C7', border: '1px solid #F59E0B', color: '#78350F' }}>
+            <p className="font-bold mb-1">通販サイトの停止について（2026年12月5日確認）</p>
+            <p>じゃんぱらの公式発表によると、2026年11月24日に通販サイト（www.janpara.co.jp）への不正アクセスが確認され、同サイトは停止中です（再開時期は未定）。同社は、顧客データベースから個人情報が持ち出された痕跡は確認されておらず、連絡掲示板に書き込まれた氏名最大16名分について読み取られた可能性を否定できない、と公表しています（住所・電話番号・メールアドレス・会員ID・パスワード・決済情報は対象外とされています）。<strong>買取サイト（buy.janpara.co.jp）と会員サイトは通常どおり利用できる</strong>と案内されています。出典：<a href="https://www.janpara.co.jp/" target="_blank" rel="noopener noreferrer nofollow" className="underline">じゃんぱら公式サイトのお知らせ</a>・「不正アクセス発生による個人情報漏えいのおそれに関するお知らせ」（2026年12月4日付PDF）。</p>
+          </div>
+        </section>
+
         {/* Conclusion */}
         <section className="mb-12">
           <div className="glass-card p-6" style={{ borderLeft: '4px solid var(--color-electric-green)' }}>
@@ -107,7 +115,7 @@ export default function JanparaReviewPage() {
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>費用</th><td className="py-2">宅配送料 顧客負担なし／査定不成立時の返送 会社負担（買取対象外品のみ着払い）</td></tr>
               </tbody>
             </table>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：じゃんぱら公式サイト（会社概要・沿革・おまかせ宅配・買取FAQ・eKYCガイド）。2026年7月7日確認。店舗数・売上高・沿革・店頭の査定時間・じゃんじゃん火曜日の条件は2026年11月15日に再確認</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：じゃんぱら公式サイト（会社概要・沿革・おまかせ宅配・買取FAQ・eKYCガイド）。2026年7月7日確認。売上高・沿革・店頭の査定時間・じゃんじゃん火曜日の条件は2026年11月15日に再確認。店舗数63は公式の店舗情報一覧（2026年11月27日現在・PDF）で2026年12月5日に再確認。買取価格の例は2026年7月7日の値で、12月5日は公式の買取検索がアクセス制限（429）で開けず再確認できていません</p>
           </div>
         </section>
 
