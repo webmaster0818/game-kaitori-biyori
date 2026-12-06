@@ -56,7 +56,7 @@ const ngItems = [
 const features = [
   { title: '箱なし・動作未確認品も査定対象', description: '公式のゲーム買取ページに「箱なし・古い・バラ・他店NG・汚れ有・動作未確認など、他店で買取不可となったお品物でも査定可能」と記載されています（2026年11月15日確認）。ただし、使用できないもの・著しく破損しているものは買取不可の一覧に含まれます。また、公式FAQでは付属品がすべて揃っているものほど高く査定するとしています。' },
   { title: '送料・梱包キット・手数料が無料', description: '送料・梱包材・査定料・取引手数料・振込手数料はいずれも無料と公式に記載されています。梱包キットは最短当日発送で、佐川急便が自宅まで集荷に来ます。費用がかかるのは、キャンセル時と買取不可品の返送料（着払い）です。' },
-  { title: 'ゲームの目安金額を公開', description: 'ゲーム買取ページに「2026年11月時点・良品時の目安金額」として、レトロゲーム機・ソフトや現行機の最大買取額が掲載されています。事前査定（見積もり）の受付は、当サイトが確認した公式ページでは案内を確認できませんでした。' },
+  { title: 'ゲームの目安金額を公開', description: 'ゲーム買取ページに「2026年12月時点・良品時の目安金額」（12月7日確認）として、レトロゲーム機・ソフトや現行機の最大買取額が掲載されています。事前査定（見積もり）の受付は、当サイトが確認した公式ページでは案内を確認できませんでした。' },
   { title: '入金は買取承諾後 最短24時間以内に手続き', description: '公式の案内では、到着後最短当日〜7日を目安に査定し、宅配買取は買取承諾後、最短24時間以内にお振込み手続きを行うとしています。フィギュア買取ページのご利用ガイドでは「ダンボール発送から約1週間以内で査定は終わります」と案内されています。' },
 ];
 
@@ -81,7 +81,7 @@ const faqs = [
 export default function HobbyCollectReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ホビーコレクトの買取不可の品目と評判｜怪しい？運営会社・古物商許可を公式で確認", "datePublished": "2026-03-15", "dateModified": "2026-11-26", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ホビーコレクトの買取不可の品目と評判｜怪しい？運営会社・古物商許可を公式で確認", "datePublished": "2026-03-15", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ホビーコレクト' }]} />
 
       {/* Hero */}
@@ -89,7 +89,7 @@ export default function HobbyCollectReviewPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="tag-pill text-xs" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>箱なし・動作未確認も査定可</span>
-            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年11月15日 更新</span>
+            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月7日 更新</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ホビーコレクトの評判・買取不可の品目<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>「怪しい」は本当か、運営会社・古物商許可を公式サイトで確認</span>
@@ -139,7 +139,7 @@ export default function HobbyCollectReviewPage() {
                   <li>・箱なし・説明書なしのゲームを売りたい方</li>
                   <li>・動作確認をしていないレトロゲームをまとめて売りたい方</li>
                   <li>・フィギュア・ホビーもまとめて売りたい方</li>
-                  <li>・2026年11月中にゲームを売る方（1点1万円以上の査定で増額キャンペーンの対象）</li>
+                  <li>・2027年1月11日までに5点以上をまとめて売る方（年末年始キャンペーンで最大30%アップ・上限30,000円）</li>
                 </ul>
               </div>
               <div className="p-3 rounded-lg" style={{ background: 'rgba(245,158,11,0.06)' }}>
@@ -205,28 +205,32 @@ export default function HobbyCollectReviewPage() {
           </div>
         </section>
 
-        {/* 11月キャンペーン */}
+        {/* キャンペーン（12/7 公式で更新） */}
         <section className="mb-12" id="campaign">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />2026年11月のキャンペーン（ゲームは最大30%アップ）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />2026年12月〜2027年1月のキャンペーン（5点以上で最大30%アップ）</h2>
           <div className="glass-card p-6">
             <p className="text-sm leading-relaxed mb-3" style={{ color: 'var(--color-text-light)' }}>
-              公式サイトでは「【延長決定】秋のホビー買取強化キャンペーン」として、2026年11月1日〜11月30日の申込分を対象に、1点あたりの査定金額に応じて買取金額を上乗せすると案内されています。宅配買取のみが対象で、他キャンペーンとの併用はできません。
+              公式サイトでは「お片付け・年末年始キャンペーン」として、2026年12月1日（火）〜2027年1月11日（月・祝）の申込分を対象に、査定金額が付いたお品物が5点以上の場合、対象商品の通常査定合計金額に応じて買取金額を上乗せすると案内されています。ゲーム・フィギュア・トレカ・おもちゃなど16ジャンルが対象で、異なるジャンルを組み合わせて送る場合も対象です。宅配買取のみが対象で、他キャンペーンとの併用はできません。なお、11月に実施されていた「秋のホビー買取強化キャンペーン」（1点あたりの査定金額で上乗せ）は11月30日で終了しています。
             </p>
             <div className="overflow-x-auto">
               <table className="comparison-table">
                 <thead>
-                  <tr><th>対象</th><th>1点あたりの査定金額</th><th>アップ率</th></tr>
+                  <tr><th>対象商品の通常査定合計金額（5点以上）</th><th>アップ率</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td className="text-sm">通常のホビー商品</td><td className="text-sm">1,000円以上</td><td className="text-sm">+10%</td></tr>
-                  <tr><td className="text-sm" rowSpan={4}>ゲーム・ポケモン関連商品（グッズ・トレカ含む）</td><td className="text-sm">10,000円以上</td><td className="text-sm">+15%</td></tr>
-                  <tr><td className="text-sm">20,000円以上</td><td className="text-sm">+20%</td></tr>
-                  <tr><td className="text-sm">30,000円以上</td><td className="text-sm">+25%</td></tr>
-                  <tr><td className="text-sm">50,000円以上</td><td className="text-sm">+30%</td></tr>
+                  <tr><td className="text-sm">1,000円以上</td><td className="text-sm">+5%</td></tr>
+                  <tr><td className="text-sm">3,000円以上</td><td className="text-sm">+10%</td></tr>
+                  <tr><td className="text-sm">10,000円以上</td><td className="text-sm">+15%</td></tr>
+                  <tr><td className="text-sm">30,000円以上</td><td className="text-sm">+20%</td></tr>
+                  <tr><td className="text-sm">50,000円以上</td><td className="text-sm">+25%</td></tr>
+                  <tr><td className="text-sm">100,000円以上</td><td className="text-sm">+30%</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>（キャンペーン詳細）。2026年11月15日確認。各アップ条件は重複して適用されず、値段が付かない商品は対象外、査定金額はキャンペーン分を含んだ金額と記載されています。キャンペーンは変更・終了する場合があります。</p>
+            <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>
+              増額の上限は1回の申込みにつき30,000円です。値段が付かないお品物は5点に数えられず、セット商品など一括で査定額が付いたものは1点として数えられます。1〜4点の場合は通常どおりの査定です。また、ゲーム買取ページには、他社の査定結果（1,000円以上の査定が付いた商品）の画像や見積書を申込みから2週間以内に会員ページへアップロードする「ナットク査定 相見積もりキャンペーン」の条件も掲載されています（ゲーム買取のみ・他社サイトに記載の参考価格は対象外）。
+            </p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>（キャンペーン詳細）。2026年12月7日確認。各アップ条件は重複して適用されず、査定金額はキャンペーン分を含んだ金額と記載されています。キャンペーンは変更・終了する場合があります。</p>
           </div>
         </section>
 
