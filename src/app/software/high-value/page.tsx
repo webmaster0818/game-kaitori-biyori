@@ -235,6 +235,9 @@ export default function HighValueSoftwarePage() {
           <p className="text-sm leading-relaxed mb-4" style={{ color: '#E2E8F0' }}>
             ジョーシンの買取価格一覧をお探しの方へ：ジョーシンのWeb買取「買取のジョー」は2026年11月21日時点で一時停止中（復旧日は未定）のため、このページには掲載していません。店頭買取の状況と口コミ評価は<Link href="/review/joshin/" className="underline font-bold" style={{ color: '#FFFFFF' }}>ジョーシンのゲーム買取の現状</Link>にまとめています。
           </p>
+          <p className="text-sm leading-relaxed mb-4" style={{ color: '#E2E8F0' }}>
+            ゲオの買取価格表をお探しの方へ：ゲオの宅配買取「買取価格検索」で確認した機種別の高い順と本体の価格は、<Link href="/review/geo-price-list/" className="underline font-bold" style={{ color: '#FFFFFF' }}>ゲオのゲーム買取価格表</Link>にまとめています。
+          </p>
           <p className="text-xs" style={{ color: '#94A3B8' }}>最終確認日: {SURVEY_DATE_LABEL}（ブックオフ・ゲオ・駿河屋の公式ページ）</p>
           <div className="flex flex-wrap gap-3 mt-4">
             <Link href="/" className="btn-primary py-2.5 px-6">
