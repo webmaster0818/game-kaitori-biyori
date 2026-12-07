@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
+import BooksupplyCta from '@/components/BooksupplyCta';
 
 export const metadata: Metadata = {
   title: 'ブックサプライの評判・口コミは悪い？ゲーム宅配買取の手数料・実態を検証',
@@ -86,6 +87,10 @@ export default function BooksupplyReviewPage() {
               関連：<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>最も高い買取店を価格で確認する</Link>／<Link href="/review/kaitori-ouji/" style={{ color: 'var(--color-electric-green)' }}>返送料まで無料の宅配買取（買取王子）と比較する</Link>／<Link href="/compare/mercari-vs-kaitori/" style={{ color: 'var(--color-electric-green)' }}>メルカリと買取どちらが得か手取り額を試算する</Link>
             </p>
           </div>
+        </section>
+
+        <section className="mb-12">
+          <BooksupplyCta />
         </section>
 
         {/* Features */}
