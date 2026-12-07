@@ -24,7 +24,7 @@ const features = [
   { title: 'ゲーム・本・CD・DVDまとめ買取', description: 'ゲームソフト・ゲーム機だけでなく、本・CD・DVD・ブルーレイなど幅広いジャンルをまとめて買い取っています。引っ越しや大掃除で大量の不用品を処分したい方に適したサービスです。' },
   { title: '集荷・送料・手数料が無料', description: '本&ゲーム買取コースは、自宅集荷・コンビニ持込とも無料で、手数料もかかりません。買取用ダンボールは6箱まで無料で届けてもらえます（公式・2026年10月26日確認）。' },
   { title: '最短2日で入金', description: '公式サイトでは、査定後最短2日での振込と案内されています。' },
-  { title: '申込時の価格保証', description: '本&ゲーム買取コースでは、申込時の買取価格を保証するサービスがあります。会員限定の買取価格アップキャンペーン（書籍35%・ゲームソフト30%・DVD20%）も告知されています（2026年8月18日付の公式のお知らせ）。実施状況は公式サイトでご確認ください。' },
+  { title: '申込時の価格保証', description: '本&ゲーム買取コースでは、申込日から14日以内に発送すると、申込時から査定時までの最高額で買い取る「買取保証」があります（公式の買取Q&A）。ゲーム買取ページでは、会員限定でSwitch 2・Switchのソフトが全品35%UP、PS5・PS4のソフトが全品30%UPと案内されています（会員登録なし・電話申込みは対象外。2026年12月8日確認）。' },
 ];
 
 const steps = [
@@ -36,16 +36,17 @@ const steps = [
 
 const faqs = [
   { q: 'ネットオフの送料は無料ですか？', a: 'はい、本&ゲーム買取コースは送料・集荷・手数料とも無料です。ゲームソフトやDVD等のソフト類は3点以上、本のみの場合は30点以上でお送りください（公式・2026年10月26日確認）。段ボールも6箱まで無料で依頼できます。' },
-  { q: 'キャンペーンはありますか？', a: '2026年8月18日付の公式のお知らせで、本&ゲーム買取コースの会員限定キャンペーン（書籍35%UP・ゲームソフト30%UP・DVD20%UP）が告知されています。終了日はお知らせに記載がないため、申込み前に公式サイトでご確認ください（2026年10月26日確認）。' },
-  { q: 'レトロゲームも買取対象ですか？', a: 'ネットオフではPS3・Wii世代以降のゲームが主な対象です。ファミコンやスーパーファミコンなどのレトロゲームは、対象外となる傾向があります。レトロゲームは、駿河屋などの専門店での売却をおすすめします。' },
-  { q: '査定にどのくらいかかりますか？', a: '商品到着後、通常3〜7営業日で査定結果がメールで届きます。商品が大量の場合や繁忙期は、さらに時間がかかる場合があります。' },
-  { q: '査定に納得できない場合はキャンセルできますか？', a: 'キャンセルは可能です。ただし、返送を希望する場合は返送料がお客様の負担となります。また、「値段がつかない商品はネットオフで無料引取り」を選択することも可能です。' },
+  { q: 'キャンペーンはありますか？', a: 'ゲーム買取ページでは、会員限定でSwitch 2・Switchのソフトが全品35%UP、PS5・PS4のソフトが全品30%UPと案内されています。会員登録なし・電話での申込みは対象外です。公式トップのお知らせ（2026年8月18日付）では書籍35%UP・DVD20%UPも告知されています。いずれも終了日の記載はないため、申込み前に公式サイトでご確認ください（2026年12月8日確認）。' },
+  { q: 'レトロゲームも買取対象ですか？', a: 'ソフトは対象です。ゲーム買取ページの「お売りいただける商品」に、ファミコン・スーパーファミコン・NINTENDO64・ゲームボーイ等の古いハードのソフトが「ソフトのみ」として載っています。本体はSwitch 2・Switch・WiiU・3DS、PS5〜PS2・Vita・PSP、Xbox Oneが対象で、レトロ機の本体は対象に含まれていません（2026年12月8日確認）。希少なレトロソフトは、駿河屋などの専門店の掲載価格とも比べることをおすすめします。' },
+  { q: '査定にどのくらいかかりますか？', a: '公式の買取Q&A（2026年12月8日確認）には、査定にかかる日数の目安は記載されていません。支払いは、「自動承認」を選んだ場合は査定結果の案内の翌営業日に手続きされ、支払い完了メールから3営業日以内に入金されます（楽天銀行は当日）。本人確認が終わっていない場合は、完了後に支払い手続きが進みます。' },
+  { q: '査定に納得できない場合はキャンセルできますか？', a: '申込時に「査定結果通知メールを受け取り、金額を確認して承認」を選んだ場合は、査定結果の連絡から5日以内に連絡するかマイページで返送を選ぶと返却されます。返却は送った商品すべてで、一部だけの返却はできません。返送料はお客様負担で、1箱800円〜2,400円程度です。「自動承認」を選んだ場合は返却できません（公式の買取Q&A・2026年12月8日確認）。' },
+  { q: 'セーブデータは消してから送るべきですか？', a: '公式は、セーブデータはできるだけご自身で削除するよう案内しています。残っていても減額はしないと明記されています（ゲーム買取ページ・2026年12月8日確認）。' },
 ];
 
 export default function NetoffReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ネットオフの買取の評判・口コミは？ゲーム・本の一括査定の入金日数・デメリットを検証", "datePublished": "2026-03-15", "dateModified": "2026-11-17", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ネットオフの買取の評判・口コミは？ゲーム・本の一括査定の入金日数・デメリットを検証", "datePublished": "2026-03-15", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ネットオフ' }]} />
 
       {/* Hero */}
@@ -61,6 +62,7 @@ export default function NetoffReviewPage() {
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ネットオフは、ゲーム・本・CD・DVDなど幅広い品目をまとめて売却できる宅配買取サービスです。集荷・送料・手数料が無料で、公式サイトでは最短2日での入金と案内されています（2026年10月26日確認）。大量の不用品を一度に処分したい方に適しています。
           </p>
+          <p className="text-xs mb-4" style={{ color: '#94A3B8' }}>更新日：2026年12月8日</p>
           <div className="flex flex-wrap gap-3">
             <a href="https://www.netoff.co.jp/" target="_blank" rel="noopener noreferrer nofollow" className="btn-primary py-2.5 px-6">
               公式サイトで買取申込み
@@ -98,7 +100,7 @@ export default function NetoffReviewPage() {
               <h3 className="font-bold mb-3" style={{ color: 'var(--color-electric-green)' }}>メリット</h3>
               <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
                 <li>+ ゲーム・本・CD・DVDなどをまとめ売り可能</li>
-                <li>+ 申込時の買取価格を保証</li>
+                <li>+ 申込日から14日以内の発送で、申込時から査定時までの最高額を保証</li>
                 <li>+ 最短2日で入金（公式の案内）</li>
                 <li>+ 段ボール無料・集荷対応</li>
               </ul>
@@ -107,9 +109,9 @@ export default function NetoffReviewPage() {
               <h3 className="font-bold mb-3" style={{ color: 'var(--color-accent-orange)' }}>デメリット</h3>
               <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
                 <li>- 個別のゲーム査定額は専門店より低め</li>
-                <li>- レトロゲームは対象外が多い</li>
+                <li>- 旧機種・レトロゲームは本体を売れず、ソフトのみ対象</li>
                 <li>- キャンセル時の返送料は自己負担</li>
-                <li>- 査定に1週間程度かかることがある</li>
+                <li>- オンライン専用ソフト・輸入版・同一商品の複数・新品未開封品は買取不可</li>
               </ul>
             </div>
           </div>
@@ -160,7 +162,9 @@ export default function NetoffReviewPage() {
                 <tr><th>申込点数の条件</th><td className="text-sm">ソフト類だけなら3点から（本のみの場合は30点から）</td></tr>
                 <tr><th>入金</th><td className="text-sm">最短2日。自動承認は査定案内後の翌営業日に支払手続→3営業日以内（楽天銀行は当日）</td></tr>
                 <tr><th>キャンセル返送料</th><td className="text-sm">自己負担（関東800円〜北海道1,200円・沖縄2,400円）。「自動承認」を選ぶと返送不可</td></tr>
-                <tr><th>対応ハード</th><td className="text-sm">Switch 2/Switch/3DS、PS5/PS4/Vita/PSP、Xbox One ほか旧ハードも対応</td></tr>
+                <tr><th>対応ハード</th><td className="text-sm">ソフト・本体：Switch 2/Switch/WiiU/3DS、PS5/PS4/PS3/PS2/Vita/PSP、Xbox One。ソフトのみ：Wii/DS/GBA/ゲームキューブ、Xbox 360/Xbox、ファミコン・スーパーファミコン・NINTENDO64・ゲームボーイ等（2026年12月8日確認）</td></tr>
+                <tr><th>買取不可のゲーム</th><td className="text-sm">ネット環境必須・オンライン専用のソフト、輸入版、バーコードのない商品、複数の同一商品、新品未開封品</td></tr>
+                <tr><th>年齢</th><td className="text-sm">18歳以上（18歳未満・高校生は保護者の申込み）</td></tr>
                 <tr><th>本人確認</th><td className="text-sm">運転免許証・マイナンバーカード等の画像アップロード、またはオンライン本人確認</td></tr>
               </tbody>
             </table>
@@ -172,7 +176,7 @@ export default function NetoffReviewPage() {
         <section className="mb-12" id="reviews">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />ヒカカク!に掲載されているネットオフ（家電）の口コミ</h2>
           <div className="glass-card p-6 text-sm" style={{ color: 'var(--color-text-light)' }}>
-            <p className="mb-3">買取比較サイト「ヒカカク!」の「ネットオフ（家電）」のページでは、<strong>総合評価2.53点（5点満点）・口コミ393件</strong>、最新の投稿日は2025年11月2日です（2026年11月17日取得）。</p>
+            <p className="mb-3">買取比較サイト「ヒカカク!」の「ネットオフ（家電）」のページでは、<strong>総合評価2.53点（5点満点）・口コミ393件</strong>、最新の投稿日は2025年11月2日です（2026年11月17日取得。2026年12月8日に再確認し、件数・評価・比率に変化はありませんでした）。</p>
             <div className="overflow-x-auto mb-3">
               <table className="w-full text-sm">
                 <thead><tr><th className="text-left p-2">★5</th><th className="text-left p-2">★4</th><th className="text-left p-2">★3</th><th className="text-left p-2">★2</th><th className="text-left p-2">★1</th><th className="text-left p-2">「悪い・ひどい・買取が安い」の比率（ヒカカク!表示）</th></tr></thead>
@@ -180,6 +184,7 @@ export default function NetoffReviewPage() {
               </table>
             </div>
             <p className="mb-3">ヒカカク!上の掲載名は「ネットオフ（家電）」ですが、投稿の多くは本・CD・DVD・ゲームの宅配買取に関するものです。393件のうち、ゲームに触れた投稿は100件でした。本やCDと一緒にまとめて送った投稿が多く、ゲーム単独の評価ではありません。1点あたりの査定額が低かったという投稿が多い一方で、集荷・段ボールが無料で処分しやすいという投稿もあります。</p>
+            <p className="mb-3">なお、ネットオフのゲーム買取ページは、2025年のゲーム買取平均額を14,242円（2025年1月1日〜12月31日）、年間査定点数を1,350万点以上（2025年度）と表示しています（2026年12月8日確認）。どちらも同社の発表値で、算出方法（1申込あたりか、本などを含むか）は示されていません。</p>
             <p className="mb-3">ゲームだけを高く売りたい場合は、<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>公式価格を実測した買取価格インデックス</Link>でゲーム専門店の価格と比べてから判断することをおすすめします。</p>
             <p className="text-xs">出典：<a href="https://hikakaku.com/company/4/reviews/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヒカカク!「ネットオフ（家電） 買取」のクチコミ一覧</a>（2026年11月17日取得）。件数・評価・比率はヒカカク!の表示で、ゲームに触れた投稿の件数は当サイトが一覧の本文から数えたものです。口コミは個人の体験で、投稿時点の内容です。当サイトでは出典と取得日を確認できない口コミは掲載しておりません。</p>
           </div>
