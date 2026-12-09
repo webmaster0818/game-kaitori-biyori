@@ -50,7 +50,7 @@ const faqs = [
 export default function FuruichiReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "古本市場（ふるいち）のゲーム買取の評判・口コミは？店頭＋宅配買取の条件を検証", "datePublished": "2026-07-09", "dateModified": "2026-11-20", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "古本市場（ふるいち）のゲーム買取の評判・口コミは？店頭＋宅配買取の条件を検証", "datePublished": "2026-07-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}))}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: '古本市場（ふるいち）' }]} />
 
@@ -119,19 +119,19 @@ export default function FuruichiReviewPage() {
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>送料</th><td className="py-2">査定額3,000円以上で無料。<strong>3,000円未満の場合は査定額から1,000円差引いて入金</strong>（集荷時点では費用は発生しない）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返送料（キャンセル時）</th><td className="py-2"><strong>自己負担</strong></td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>段ボール</th><td className="py-2">無料段ボールあり（集荷時にヤマト運輸が持参。自前の段ボールも可）</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>集荷</th><td className="py-2">ヤマト運輸。申込当日は不可、申込日の翌々日以降で選択</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>査定日数</th><td className="py-2">具体的な日数は公式に記載なし（「到着次第査定」との案内のみ）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>集荷</th><td className="py-2">ヤマト運輸。申込当日は不可、申込日の翌々日から9日間の範囲で選択（2026年12月9日確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>査定日数</th><td className="py-2">具体的な日数は公式に記載なし（「到着次第査定」・混雑状況により時間がかかる場合ありとの案内のみ）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>入金</th><td className="py-2">査定了承後、3営業日以内に指定口座へ振込</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>本人確認</th><td className="py-2">写真付き本人確認書類が必須（免許証・マイナンバーカード・パスポート等。<strong>保険証・学生証は不可</strong>）</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返事をしない場合</th><td className="py-2">査定結果の通知後<strong>7日間以上</strong>承諾・拒否の連絡がないと、<strong>査定金額に承諾したものとみなされ</strong>支払い手続きに進む（2026年11月20日確認）</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>ゲーム機の付属品</th><td className="py-2">ストラップ・カバーなどのアクセサリー類は引き取り不可。付いたまま送ると処分されるため、外してから発送（2026年11月20日確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返事をしない場合</th><td className="py-2">査定結果の通知後<strong>7日間以上</strong>承諾・拒否の連絡がないと、<strong>査定金額に承諾したものとみなされ</strong>支払い手続きに進む（2026年12月9日再確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>ゲーム機の付属品</th><td className="py-2">ストラップ・カバーなどのアクセサリー類は引き取り不可。付いたまま送ると処分されるため、外してから発送（2026年12月9日再確認）</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>申込点数</th><td className="py-2">1点から可</td></tr>
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
-              補足：2026年8月1日〜8月31日の宅配買取申込を対象とした買取UPキャンペーンは終了しています。2026年11月20日の公式確認でも、宅配買取向けのキャンペーンの掲載はなく、店頭でSwitch 2・Switch・PS5・PS4ソフトの「ゲームソフト・まとめ売りキャンペーン」が案内されています（店頭査定金額51円以上の商品が対象・一部店舗は対象外・ふるいち宅配買取は対象外）。また、買取価格表はSwitch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に公式サイトで公開されています（2026年8月1日時点の買取上限金額として掲載）。
+              補足：2026年8月1日〜8月31日の宅配買取申込を対象とした買取UPキャンペーンは終了しています。2026年12月9日の公式確認でも、宅配買取向けのキャンペーンの掲載はなく、店頭でSwitch 2・Switch・PS5・PS4ソフトの「ゲームソフト・まとめ売りキャンペーン」が案内されています（店頭査定金額51円以上の商品が対象・一部店舗は対象外・ふるいち宅配買取は対象外）。また、買取価格表はSwitch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に公式サイトで公開されています（2026年8月1日時点の買取上限金額として掲載）。
             </p>
-            <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：ふるいち公式「ふるいち宅配買取」案内ページ・ゲーム買取価格表ページ 2026年8月4日確認。<a href="https://www.furu1.net/kaitori/post" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取のご案内</a>（送料・1,000円差引・返送料・本人確認書類・7日間のみなし承諾・付属品）と<a href="https://www.furu1.net/kaitori/sell_game/game-campaign" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト・まとめ売りキャンペーン</a>は2026年11月20日に再確認</p>
+            <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：ふるいち公式「ふるいち宅配買取」案内ページ・ゲーム買取価格表ページ 2026年8月4日確認。<a href="https://www.furu1.net/kaitori/post" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取のご案内</a>（送料・1,000円差引・返送料・本人確認書類・7日間のみなし承諾・付属品）と<a href="https://www.furu1.net/kaitori/sell_game/game-campaign" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト・まとめ売りキャンペーン</a>・<a href="https://www.furu1.net/kaitori/post/post_info" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取の詳細</a>（集荷日程・本人確認書類・1点から可・自己発送不可）は2026年12月9日に再確認</p>
           </div>
         </section>
 
@@ -148,7 +148,7 @@ export default function FuruichiReviewPage() {
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>本社</th><td className="py-2">岡山県岡山市南区豊浜町2-2</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>古物商許可</th><td className="py-2">埼玉県公安委員会 第431100002846号</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>買取方式</th><td className="py-2">店頭買取＋宅配買取（「ふるいち宅配買取」。旧「ふるいちオンライン」は2026年6月30日で終了）</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>店舗数</th><td className="py-2">170店舗以上（公式の表記。2026年11月20日確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>店舗数</th><td className="py-2">170店舗以上（公式の表記。2026年12月9日確認）</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>対応品目</th><td className="py-2">ゲーム機・ソフト（レトロ〜最新）、周辺機器、本、トレカなど</td></tr>
               </tbody>
             </table>
