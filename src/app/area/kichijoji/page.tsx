@@ -143,6 +143,7 @@ export default function KichijojiPage() {
             <ul className="text-sm space-y-2" style={{ color: 'var(--color-text-light)' }}>
               <li>・<Link href="/review/hardoff/" style={{ color: 'var(--color-electric-green)' }}>ハードオフの買取</Link>：店頭買取・出張買取の条件とジャンク品の扱い</li>
               <li>・<Link href="/review/bookoff/" style={{ color: 'var(--color-electric-green)' }}>ブックオフの宅配買取・店頭買取</Link>：ブックオフの宅配買取の条件</li>
+              <li>・<Link href="/compare/bookoff-vs-hardoff/" style={{ color: 'var(--color-electric-green)' }}>ブックオフとハードオフの違い</Link>：宅配買取の条件と店舗の取扱いの比較</li>
               <li>・<Link href="/compare/shop-vs-online/" style={{ color: 'var(--color-electric-green)' }}>店舗と宅配買取の比較</Link>：どちらが向いているかの判断材料</li>
             </ul>
           </div>

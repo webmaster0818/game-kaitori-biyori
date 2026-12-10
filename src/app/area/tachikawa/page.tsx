@@ -32,8 +32,8 @@ const shops: Shop[] = [
     area: '立川駅北口',
     address: '〒190-0012 東京都立川市曙町2-7-17',
     hours: '10:00～21:00（店舗ページに買取受付時間の別記載なし）',
-    parking: '店舗ページに記載なし',
-    game: '「売りたい商品」にゲームソフト・ゲーム機本体（取扱あり）',
+    parking: 'なし（提携駐車場：GSパーク立川曙町・立川北第1・パークアベニュー。売ったお客様は1時間無料）',
+    game: '「売りたい商品」にゲームソフト・ゲーム機本体（取扱あり）。ゲームソフトは6F',
     access: 'JR立川駅北口から国道16号「曙橋」交差点方面へ進み、下りエスカレーターを降りて直進した左手（ビックカメラ向かい）。駅から徒歩約2分',
     url: 'https://www.bookoff.co.jp/shop/shop20465.html',
   },
@@ -71,7 +71,7 @@ const shops: Shop[] = [
 
 const faqs = [
   { q: '立川駅の近くでゲームを売れる店舗はどこですか？', a: '当サイトが公式で確認した店舗のうち、駅の近くにあるのはBOOKOFF SUPER BAZAAR 立川駅北口店（JR立川駅北口から徒歩約2分）と、駿河屋 立川北口店（JR立川駅から徒歩3分・多摩モノレール立川北駅から徒歩1分）です。どちらも曙町2丁目にあり、営業時間は21:00までです（各社公式、2026年12月10日確認）。' },
-  { q: '車でゲーム機をまとめて持ち込みたい場合は？', a: 'ハードオフ立川栄店は駐車場50台、立川西砂店は62台と公式に記載されています。駿河屋 立川北口店はパークアベニュー駐車場を利用でき、お買い上げまたはお買い取りの成立が5,000円以上で1時間無料です（各社公式、2026年12月10日確認）。' },
+  { q: '車でゲーム機をまとめて持ち込みたい場合は？', a: 'ハードオフ立川栄店は駐車場50台、立川西砂店は62台と公式に記載されています。駅北口の2店舗は専用駐車場がなく、提携駐車場の無料条件が異なります。BOOKOFF SUPER BAZAAR 立川駅北口店は、売ったお客様は提携駐車場が1時間無料です。駿河屋 立川北口店はパークアベニュー駐車場で、お買い上げまたはお買い取りの成立が5,000円以上で1時間無料です（各社公式、2026年12月10日確認）。' },
   { q: '駿河屋 立川北口店では何でも買い取ってもらえますか？', a: '公式の店舗ページでは「取扱商品以外は買取対象外」と案内されています。取扱商品にはゲームのほか、フィギュア・プラモデル・トレカ（一部のタイトルのみ）などが挙げられています。成年向けの商品は取扱商品でも対象外です（2026年12月10日確認）。' },
   { q: 'ゲオの立川の店舗は載っていますか？', a: 'ゲオは当サイトの環境から公式の店舗ページを閲覧できず、内容を確認できなかったため掲載していません。ゲオの店舗は公式の店舗検索でご確認ください。' },
 ];
@@ -153,6 +153,7 @@ export default function TachikawaPage() {
             <ul className="text-sm space-y-2" style={{ color: 'var(--color-text-light)' }}>
               <li>・<Link href="/review/surugaya/" style={{ color: 'var(--color-electric-green)' }}>駿河屋の買取</Link>：店頭と同じ駿河屋の通信買取の条件</li>
               <li>・<Link href="/review/hardoff/" style={{ color: 'var(--color-electric-green)' }}>ハードオフの買取</Link>：店頭買取・出張買取の条件とジャンク品の扱い</li>
+              <li>・<Link href="/compare/bookoff-vs-hardoff/" style={{ color: 'var(--color-electric-green)' }}>ブックオフとハードオフの違い</Link>：宅配買取の条件と店舗の取扱いの比較</li>
               <li>・<Link href="/compare/shop-vs-online/" style={{ color: 'var(--color-electric-green)' }}>店舗と宅配買取の比較</Link>：どちらが向いているかの判断材料</li>
             </ul>
           </div>
@@ -161,7 +162,7 @@ export default function TachikawaPage() {
         <section className="mb-12">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />持ち込み前に確認しておきたいこと</h2>
           <div className="space-y-4">
-            <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>駐車場の無料条件</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>駿河屋 立川北口店で車を使う場合、パークアベニュー駐車場の1時間無料は、お買い上げまたはお買い取りの成立が5,000円以上のときに限られます（{CHECKED}確認）。</p></div>
+            <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>駐車場の無料条件</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>駅北口の2店舗は提携駐車場の無料条件が異なります。BOOKOFF SUPER BAZAAR 立川駅北口店は、売ったお客様は1時間無料（GSパーク立川曙町・立川北第1・パークアベニューの各駐車場）です。駿河屋 立川北口店は、パークアベニュー駐車場の1時間無料が、お買い上げまたはお買い取りの成立が5,000円以上のときに限られます（{CHECKED}確認）。</p></div>
             <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>本人確認書類</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>中古品の買取では、古物営業法にもとづいて本人確認が行われます。運転免許証などの本人確認書類をお持ちください。</p></div>
             <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>動かないゲーム機</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>ハードオフの2店舗は、取扱商品に「ジャンク」を掲載しています。動作しない本体の扱いは<Link href="/review/hardoff/" style={{ color: 'var(--color-electric-green)' }}>ハードオフの評判ページ</Link>で紹介しています。</p></div>
           </div>
