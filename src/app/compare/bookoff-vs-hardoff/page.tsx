@@ -158,6 +158,7 @@ export default function BookoffVsHardoffPage() {
             <Link href="/review/hardoff/" className="glass-card p-4 card-hover block"><p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>ハードオフのゲーム買取</p><p className="text-xs" style={{ color: 'var(--color-text-light)' }}>買取強化品目と買取できない品物</p></Link>
             <Link href="/compare/shop-vs-online/" className="glass-card p-4 card-hover block"><p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>店舗 vs 宅配買取</p><p className="text-xs" style={{ color: 'var(--color-text-light)' }}>どちらが向いているかを比較</p></Link>
           </div>
+          <p className="text-sm mt-4"><Link href="/compare/bookoff-vs-netoff/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>ブックオフとネットオフの違い（宅配買取の条件の比較）</Link></p>
         </section>
         <AuthorBox />
       </div>
