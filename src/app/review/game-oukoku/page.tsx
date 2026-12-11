@@ -6,7 +6,7 @@ import AuthorBox from '@/components/AuthorBox'
 export const metadata: Metadata = {
   title: 'ゲーム王国の評判・口コミ｜ヒカカク2,485件の94.8%が★4以上・低評価の理由と買取条件【2026年11月】',
   description:
-    'ゲーム王国の評判・口コミを、ヒカカク2,485件の星分布（★4以上94.8%・★1〜2は1.1%）と、ウリドキの低評価11件の内容で整理しています。低評価は査定額が事前の目安より低いという内容です。送料無料の条件、振込までの日数、本人確認書類、店頭買取4店舗も公式サイトで確認しています（2026年11月21日確認）。',
+    'ゲーム王国の評判・口コミを、ヒカカク2,485件の星分布（★4以上94.8%・★1〜2は1.1%）と、ウリドキの低評価11件の内容で整理しています。低評価は査定額が事前の目安より低いという内容です。送料無料の条件、振込までの日数、本人確認書類、店頭買取3店舗も公式サイトで確認しています（2026年12月11日確認）。',
   keywords: ['ゲーム王国 評判', 'ゲーム王国 口コミ', 'ゲーム王国 買取', 'ゲーム王国 買取 評判', 'ゲーム王国 査定'],
   openGraph: {
     images: ['/og.png'],
@@ -26,8 +26,8 @@ const features = [
 ];
 
 const campaigns = [
-  { name: '初回利用の買取価格10%アップ', cond: '初めて宅配買取を利用する方が対象（自動適用）。条件の詳細ページは2026年11月21日時点で表示されず、公式トップのバナー表示のみ確認' },
-  { name: 'Switch全商品買取10%アップ', cond: '2026年8月1日〜11月30日の申込みが対象。査定10円以上のSwitch本体・ソフト・周辺機器に自動適用。Switch 2・店舗買取・同業他社は対象外' },
+  { name: '初回利用の買取価格10%アップ', cond: '初めて宅配買取を利用する方が対象（申込みで自動適用・買取価格1円以上の商品すべて）。同業他社・大破品、発送後のキャンセルで返送した場合は対象外（公式詳細ページ・2026年12月11日確認）' },
+  { name: 'ゲームソフトまとめ売り', cond: '2026年12月1日〜2027年1月31日。買取価格10円以上のソフトの本数に応じて、3〜5本＋5%・6〜9本＋8%・10〜19本＋10%・20本以上＋20%。全機種のソフトが対象・宅配買取のみ（店舗買取は対象外）・自動適用。同業他社は対象外' },
   { name: 'ゲーム機本体の買取価格保証', cond: '付属品・状態・動作にかかわらず、対象機種は一定額以上で買取（例：PS5 10,000円、Switch 2 8,000円、PS4 3,000円、Switch 2,000円）。大破品・同業他社は対象外。保証額は毎日更新' },
   { name: 'ゲームソフト10円価格保証／自分で箱を用意すると査定額200円アップ', cond: '公式サービス一覧に掲載（更新日はそれぞれ2026年10月1日・2026年7月9日）。条件は公式ページでご確認ください' },
 ];
@@ -50,14 +50,14 @@ const faqs = [
   { q: 'ゲーム機本体も買取対象ですか？', a: 'はい、ゲーム機本体も買取対象です。公式の参考買取価格は付属品が揃い動作に問題がない状態を前提としており、欠品や状態によって減額されます。対象機種には「買取価格保証」があり、付属品・状態・動作にかかわらず一定額以上で買い取るとされています（例：PS5 10,000円、Switch 2 8,000円。2026年11月21日確認）。' },
   { q: '壊れたゲーム機や箱なしソフトは買取できますか？', a: 'はい、故障品・箱なし・付属品欠品でも買取対応と公式に明記されています。ただし参考買取価格は完品基準のため、状態に応じた減額があります。大きく割れている、内部基盤がむき出しになっているなどの大破品は買取できません。' },
   { q: '送料は本当に無料ですか？', a: '送料・査定料・振込手数料は無料ですが、送料無料は佐川急便の集荷を利用した場合に限られます。佐川急便の元払いや他社便で送った場合は自己負担、他社の着払いは送料が買取金額から差し引かれます（公式「買取の流れ」）。梱包キットは1申込につき2箱まで無料です。' },
-  { q: '店舗に持ち込んで売ることはできますか？', a: '店頭買取は茨城県の小美玉店・石岡店、兵庫県の明石店・稲美店の4店舗で行っています。それ以外の地域の方は宅配買取の利用が案内されています。なお、佐川急便の営業所への持ち込み発送は受け付けていません（公式FAQ・店舗一覧、2026年11月21日確認）。' },
+  { q: '店舗に持ち込んで売ることはできますか？', a: '公式の店舗一覧とFAQ（2026年12月11日確認）では、店頭買取は茨城県の小美玉店・石岡店、兵庫県の明石店の3店舗です。それ以外の地域の方は宅配買取の利用が案内されています。なお、佐川急便の営業所への持ち込み発送は受け付けていません（公式FAQ・店舗一覧）。' },
   { q: 'ゲーム王国の運営会社はどこですか？', a: '大阪市東成区の株式会社Ultimate Life（2013年10月設立、大阪府公安委員会 古物商許可 第621180142468号）が運営しています（公式 会社概要、2026年11月21日確認）。' },
 ];
 
 export default function GameOukokuReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム王国の評判・口コミ｜ヒカカク2,485件の94.8%が★4以上・低評価の理由と買取条件【2026年11月】", "datePublished": "2026-03-15", "dateModified": "2026-11-21", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム王国の評判・口コミ｜ヒカカク2,485件の94.8%が★4以上・低評価の理由と買取条件【2026年11月】", "datePublished": "2026-03-15", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ゲーム王国' }]} />
 
       {/* Hero */}
@@ -129,7 +129,7 @@ export default function GameOukokuReviewPage() {
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>送料・手数料</th><td className="py-2">送料・査定料・振込手数料無料（送料無料は佐川急便の集荷限定）。梱包キットは1申込2箱まで無料</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>査定・入金</th><td className="py-2">到着後3営業日以内にメールで査定連絡。振込情報の確認後、最短当日〜翌営業日に入金（土日除く）。受取は本人名義の銀行口座への振込のみ</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>本人確認書類</th><td className="py-2">運転免許証・マイナンバーカード・健康保険資格確認書・住民票（発行3か月以内）のいずれか1点をマイページから提出。学生証・パスポートは不可</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>店頭買取</th><td className="py-2">茨城県（小美玉店・石岡店）と兵庫県（明石店・稲美店）の4店舗のみ。その他の地域は宅配買取</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>店頭買取</th><td className="py-2">公式の店舗一覧（2026年12月11日確認）では茨城県（小美玉店・石岡店）と兵庫県（明石店）の3店舗。その他の地域は宅配買取</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>利用できる年齢</th><td className="py-2">18歳以上（高校生を含む）。18歳未満の方は保護者の方の申込が必要</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>キャンセル</th><td className="py-2">査定後キャンセルの返送料はゲーム王国負担（無料）。一部商品のみの返送も可能。返送までに1〜3営業日ほど。商品の保管は査定結果の連絡から2週間。買取成立後のキャンセルは不可</td></tr>
               </tbody>
@@ -144,7 +144,7 @@ export default function GameOukokuReviewPage() {
           <div className="glass-card p-6 overflow-x-auto">
             <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
               <tbody>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>出張費</th><td className="py-2">－（公式サイトで出張買取の案内は確認できず。宅配買取と4店舗での店頭買取）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>出張費</th><td className="py-2">－（公式サイトで出張買取の案内は確認できず。宅配買取と3店舗での店頭買取）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>査定料</th><td className="py-2">無料</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>キャンセル料</th><td className="py-2">無料</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返送料（売らない場合）</th><td className="py-2">無料（ゲーム王国負担）。一部商品のみの返送も可能</td></tr>
@@ -174,7 +174,7 @@ export default function GameOukokuReviewPage() {
 
         {/* Campaigns */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />実施中のキャンペーン・サービス（2026年11月21日確認）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />実施中のキャンペーン・サービス（2026年12月11日確認）</h2>
           <div className="glass-card p-6 overflow-x-auto">
             <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
               <thead>
@@ -186,7 +186,7 @@ export default function GameOukokuReviewPage() {
                 ))}
               </tbody>
             </table>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ゲーム王国公式トップ、公式コラム「Switch全商品買取10%UPキャンペーン」（2026年9月26日更新）、「ゲーム機本体『買取価格保証』サービス」（2026年2月2日更新）、公式サービス一覧。いずれも2026年11月21日確認。併用の可否は公式ページに記載がないため確認できていません。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ゲーム王国公式トップ、公式コラム「初回利用で買取価格10%アップ」（2026年10月1日更新）・「ゲームソフトまとめ売り」・「ゲームソフト10円価格保証」、「ゲーム機本体『買取価格保証』サービス」（2026年2月2日更新）、公式サービス一覧。いずれも2026年12月11日確認。Switch全商品買取10%アップは2026年11月30日で終了しています（公式コラム 2026年12月1日更新）。10円価格保証は他のキャンペーンと併用でき、各サービスページに「同時にお申込みいただけるサービス一覧」が掲載されています。</p>
           </div>
         </section>
 
@@ -226,7 +226,7 @@ export default function GameOukokuReviewPage() {
               <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
                 <li>- 送料無料は佐川急便の集荷のみ（営業所持ち込み・他社便は対象外）</li>
                 <li>- LINE仮査定は価格保証ではなく、参考買取価格も完品・動作良好が前提</li>
-                <li>- 店頭買取は茨城・兵庫の4店舗のみ（その他の地域は宅配買取）</li>
+                <li>- 店頭買取は茨城・兵庫の3店舗のみ（その他の地域は宅配買取）</li>
                 <li>- 宅配買取の対象はゲーム関連商品のみ</li>
               </ul>
             </div>
@@ -258,7 +258,7 @@ export default function GameOukokuReviewPage() {
             <ul className="space-y-3 text-sm" style={{ color: 'var(--color-text-light)' }}>
               <li>・故障品・箱なし・レトロゲームを含めてまとめて売りたい方</li>
               <li>・初めて利用して初回10%アップを適用したい方</li>
-              <li>・2026年11月30日までにSwitch本体・ソフト・周辺機器を宅配で売りたい方（Switch全商品10%アップの対象。Switch 2は対象外）</li>
+              <li>・2027年1月31日までにゲームソフトを3本以上まとめて宅配で売りたい方（ゲームソフトまとめ売りの対象）</li>
               <li>・査定後、最短当日〜翌営業日の振込手続きを希望する方</li>
             </ul>
             <p className="text-sm leading-relaxed mt-3" style={{ color: 'var(--color-text-light)' }}>
