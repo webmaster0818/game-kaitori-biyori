@@ -3,14 +3,14 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 
-const PAGE_TITLE = 'ヒカカク！の評判・口コミは怪しい？メール停止・退会の方法と口コミ1,083件の星分布、利用規約で検証【2026年11月】';
+const PAGE_TITLE = 'ヒカカク！の評判・口コミは怪しい？メール停止・退会の方法と口コミ1,083件の星分布、利用規約で検証【2026年12月】';
 const PAGE_DESCRIPTION =
-  'ヒカカク！の申込後のメールは公式FAQで「配信停止の手続きなし」とされ、業者からの連絡は各業者への直接連絡、個人情報の利用停止は運営会社の窓口への請求で対応します。退会手順と、公式クチコミ1,083件・評価3.4の星分布も11月20日に確認して解説します。';
+  'ヒカカク！は株式会社じげんが運営する一括査定サイトです。怪しいかどうかの根拠、申込後のメールが止められない仕組みと退会手順、公式クチコミ1,083件・評価3.4の星分布、買取ボーナスキャンペーンの対象を12月13日に公式で確認して解説します。';
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
   description: PAGE_DESCRIPTION,
-  keywords: ['ヒカカク 評判', 'ヒカカク 口コミ', 'ヒカカク メール 停止', 'ヒカカク 迷惑メール', 'ヒカカク 退会', 'ヒカカク 怪しい', 'ヒカカク ゲーム買取', 'ゲーム 一括査定', 'ゲーム買取 比較'],
+  keywords: ['ヒカカク 評判', 'ヒカカク 口コミ', 'ヒカカク メール 停止', 'ヒカカク 迷惑メール', 'ヒカカク 退会', 'ヒカカク 怪しい', 'ヒカカク 危険', 'ヒカカク キャンペーン', 'ヒカカク ゲーム買取', 'ゲーム 一括査定', 'ゲーム買取 比較'],
   openGraph: {
     images: ['/og.png'],
     title: PAGE_TITLE,
@@ -43,6 +43,8 @@ const targets = [
 
 const faqs: { q: string; a: string; url?: string }[] = [
   { q: 'ヒカカク！の利用に料金はかかりますか？', a: 'いいえ、無料です。査定の申込みから結果の受取りまで、利用料・手数料はかかりません。何度利用しても無料です。' },
+  { q: 'ヒカカク！は怪しい・危険なサービスですか？', a: '運営は株式会社じげん（東京都港区虎ノ門3-4-8）で、公式サイトに「特定商取引法及び古物営業法に基づく表記」とプライバシーポリシーが掲載されています。公式コラムでは累計の査定商品数250万件・累計会員登録数97万人以上（2026年8月調べ）と案内されていますが、これは運営会社自身の数字です。表記ページには古物商の許可番号の記載がないため（2026年12月13日当サイト確認）、実際に取引する買取業者の会社名と許可番号を、業者側のサイトで確認することをおすすめします。', url: 'https://hikakaku.com/pages/kobutsu_hyoki/' },
+  { q: 'ゲームを売るときに「買取ボーナスキャンペーン」は使えますか？', a: '2026年10月1日〜12月31日の「買取ボーナスキャンペーン」は、ハイブランド腕時計カテゴリーからの査定申込みが対象です。ゲーム機・ゲームソフトの申込みは対象外です。特典はデジタルギフト10,000円分で、30日以内の買取成立、業者へのクチコミ投稿、Xでのフォローとハッシュタグ投稿、売買契約書の添付などすべての条件を満たし、審査を通過した場合に翌月末に送付されます（2026年12月13日公式確認）。', url: 'https://hikakaku.com/lp/kaitori_bonusCP/' },
   { q: '査定結果はどのくらいで届きますか？', a: 'ヒカカク！公式のよくあるご質問では、申込後およそ数日以内に、各買取業者から買取の可否や見積額を記載した査定結果メールが届くと案内されています。商品の状態や年代によっては値段が付かず、1社も査定結果が返信されない場合もあるとされています（2026年10月31日公式確認）。' },
   { q: '査定後にキャンセルできますか？', a: '査定フォームには「査定価格に納得しない場合は買取依頼しなくてもOK」と記載されています。ただし申込後は買取業者とお客様の直接取引となるため、キャンセルを希望する場合は各業者へ直接連絡する必要があります。申込後に商品情報や個人情報を変更することもできません（2026年10月31日公式確認）。' },
   { q: 'ヒカカク！に申し込むと電話がかかってきますか？', a: '査定フォームでは電話番号の入力が必須で、申込時にSMSで届く6桁の認証コードを入力します。査定や買取の連絡は、ヒカカク！ではなく各買取業者から直接届く仕組みです。公式には業者からの連絡手段（メール・電話）の内訳は示されていませんが、公式クチコミには業者から電話が来たという声があります。なお、ヒカカク！自体は電話での問い合わせに対応しておらず、問い合わせはフォームまたは公式LINEで受け付けています（2026年10月31日公式確認）。', url: 'https://hikakaku.com/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%94%E8%B3%AA%E5%95%8F/' },
@@ -58,7 +60,7 @@ const faqs: { q: string; a: string; url?: string }[] = [
 export default function HikakakuReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": PAGE_TITLE, "description": PAGE_DESCRIPTION, "datePublished": "2026-03-15", "dateModified": "2026-12-03", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": PAGE_TITLE, "description": PAGE_DESCRIPTION, "datePublished": "2026-03-15", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ヒカカク！' }]} />
 
       {/* Hero */}
@@ -79,7 +81,7 @@ export default function HikakakuReviewPage() {
               <li>・<strong>個人情報の利用停止</strong>：プライバシーポリシー第5条にもとづき、運営会社（株式会社じげん）の個人情報相談窓口へ書面または電子メールで請求できます。</li>
               <li>・<strong>退会</strong>：マイページ→設定→お客様情報編集→「退会ご希望の方」から手続きします。送信済みの個人情報は削除できないとされています。</li>
             </ul>
-            <p className="mt-2"><a href="#mail-stop" className="underline">手順と根拠の詳細はこちら</a>／公式クチコミは総合評価3.4・星別件数の合計1,083件（12月3日確認）</p>
+            <p className="mt-2"><a href="#mail-stop" className="underline">手順と根拠の詳細はこちら</a>／公式クチコミは総合評価3.4・星別件数の合計1,083件（12月13日確認）</p>
           </div>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ヒカカク！は、最大20社に一括で査定を依頼できる買取比較サイトです。ゲーム機・レトロゲーム・ゲームソフトも申し込めて、無料で複数社の買取価格を比較できます。一方で、申込内容は複数の買取業者に提供されるため、申込後は各業者から個別に連絡が届きます。当サイトでは、公式のよくあるご質問・利用規約・プライバシーポリシーをもとに、連絡の仕組みと止め方を整理しています。
@@ -107,6 +109,34 @@ export default function HikakakuReviewPage() {
               関連：<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>現在最も高い業者を買取価格DBで確認する</Link>／<Link href="/condition-guide/" style={{ color: 'var(--color-electric-green)' }}>箱なし・傷ありの商品の売却可否を状態別マップで確認する</Link>／<Link href="/compare/mercari-vs-kaitori/" style={{ color: 'var(--color-electric-green)' }}>メルカリと買取の手取り額をシミュレーションで比較する</Link>
             </p>
           </div>
+        </section>
+
+        {/* 怪しい？の根拠（12/13 公式確認） */}
+        <section className="mb-12" id="safety">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ヒカカク！は怪しい？公式が示す根拠と当サイトの確認（2026年12月13日）</h2>
+          <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
+            ヒカカク！の公式コラム「ヒカカク！は信頼できる？」（2026年12月2日更新）は、運営会社の表記と個人情報の取り扱い方針を公開していることを根拠に「怪しいサービスではない」と結論づけています。これは運営会社自身の説明であるため、当サイトでは公式の各ページを確認し、確認できたことと確認できなかったことを分けて整理しました。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="comparison-table text-sm">
+              <thead><tr><th>確認項目</th><th>確認した内容（2026年12月13日）</th><th>読み取り方</th></tr></thead>
+              <tbody>
+                <tr><th>運営会社</th><td>株式会社じげん（代表責任者 平尾 丈・東京都港区虎ノ門3-4-8）。「特定商取引法及び古物営業法に基づく表記」に記載</td><td>運営主体と所在地は公開されています</td></tr>
+                <tr><th>古物営業の許可</th><td>表記ページに「都道府県公安委員会の許可を得て営業」とあります。許可番号・許可した公安委員会名は記載されていません</td><td>ヒカカク！は買い取らず業者を仲介する立場です。実際に品物を送る相手は各買取業者のため、業者側の古物商許可番号を確認します</td></tr>
+                <tr><th>利用実績</th><td>累計の査定商品数250万件・累計会員登録数97万人以上（2026年8月調べ）、30以上のカテゴリーを扱うと公式コラムに記載</td><td>運営会社が公表した数字で、第三者による検証は確認できません</td></tr>
+                <tr><th>公式クチコミ</th><td>総合評価3.4、星別件数の合計1,083件、低評価の比率32.5%（10月15日から件数の変化なし）。ページの見出しは「2026年12月最新」ですが、表示されている最新の投稿は2026年3月19日です</td><td>見出しの「最新」は投稿の新しさを示すものではありません。最近の利用状況は第三者の口コミも合わせて確認します</td></tr>
+                <tr><th>アフィリエイトの表記</th><td>表記ページに「アフィリエイトプログラムを利用したサービス紹介を行っています」と記載</td><td>サイト内のサービス紹介には広告が含まれます</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="glass-card p-5 mt-4">
+            <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>買取ボーナスキャンペーン：ゲームは対象外、業者へのクチコミ投稿が応募条件</h3>
+            <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
+              2026年10月1日〜12月31日の「買取ボーナスキャンペーン」は、<strong>ハイブランド腕時計カテゴリーからの査定申込みだけが対象</strong>で、ゲーム機・ゲームソフトの売却では利用できません。特典はデジタルギフト10,000円分で、査定申込みから30日以内の買取成立、買取が成立した業者へのクチコミ投稿と公開、X（旧Twitter）でのフォローとハッシュタグ投稿、売買契約書の添付をすべて満たし、審査を通過した場合に翌月末に送られます。
+              <strong>業者へのクチコミ投稿が応募条件に含まれている</strong>ため、ヒカカク！上の業者クチコミを読む際は、投稿の時期や内容の具体性もあわせてご確認ください。公式ページからは、どの投稿がキャンペーン応募に伴うものかを区別できません。
+            </p>
+          </div>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/pages/kobutsu_hyoki/" target="_blank" rel="nofollow noopener" className="underline">ヒカカク！公式 特定商取引法及び古物営業法に基づく表記</a>、公式コラム<a href="https://hikakaku.com/blog/all-category/10727/" target="_blank" rel="nofollow noopener" className="underline">「ヒカカク！は信頼できる？安全性と口コミを徹底解説！」</a>（更新日 2026年12月2日）、<a href="https://hikakaku.com/hikakaku_reviews/" target="_blank" rel="nofollow noopener" className="underline">公式クチコミページ</a>、<a href="https://hikakaku.com/lp/kaitori_bonusCP/" target="_blank" rel="nofollow noopener" className="underline">買取ボーナスキャンペーン</a>（いずれも2026年12月13日閲覧）。キャンペーンの内容は予告なく変更・終了する場合があると公式に記載されています。</p>
         </section>
 
         {/* メール停止・迷惑メール・退会（公式FAQ・規約・プライバシーポリシー） */}
@@ -245,7 +275,7 @@ export default function HikakakuReviewPage() {
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />口コミ・評判の傾向と営業電話の実態</h2>
           <div className="glass-card p-6">
             <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
-              ヒカカク!公式のクチコミページでは、総合評価<strong>3.4点（5点満点）・星別件数の合計1,083件</strong>、「悪い・ひどい・買取が安い」というクチコミが<strong>32.5%</strong>です（2026年10月15日閲覧・11月20日と12月3日の再確認でも件数・割合は同じ。公式ページに総件数の表示はなく、星別件数を当サイトが合計）。評価が星5と星1に分かれる<strong>二極化</strong>が特徴です。また「最大20社に一括で依頼する」仕組みのため、<strong>複数業者からの営業電話が集中しやすい</strong>点に最も注意が必要です。
+              ヒカカク!公式のクチコミページでは、総合評価<strong>3.4点（5点満点）・星別件数の合計1,083件</strong>、「悪い・ひどい・買取が安い」というクチコミが<strong>32.5%</strong>です（2026年10月15日閲覧・11月20日、12月3日、12月13日の再確認でも件数・割合は同じ。公式ページに総件数の表示はなく、星別件数を当サイトが合計）。評価が星5と星1に分かれる<strong>二極化</strong>が特徴です。また「最大20社に一括で依頼する」仕組みのため、<strong>複数業者からの営業電話が集中しやすい</strong>点に最も注意が必要です。
             </p>
             <div className="overflow-x-auto mb-4">
               <table className="comparison-table text-sm">
@@ -259,7 +289,7 @@ export default function HikakakuReviewPage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-xs mb-4" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/hikakaku_reviews/" target="_blank" rel="nofollow noopener" className="underline">ヒカカク!公式 クチコミページ</a>の星別件数（2026年10月15日閲覧・11月20日と12月3日の再確認で同じ件数。割合は当サイトが件数から計算）。12月3日時点でも最新の投稿は2026年3月19日です。同日にクチコミページに表示されていた投稿を当サイトが年別に数えたところ、2026年は3件（2月12日・2月15日・3月19日）、2025年は33件でした。第三者の口コミサイト「みん評」では平均2.73（7件・カテゴリ平均と同じ）と表示されています（検索結果の表示で確認。ページ本体は当サイトの環境から閲覧できませんでした）。</p>
+            <p className="text-xs mb-4" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/hikakaku_reviews/" target="_blank" rel="nofollow noopener" className="underline">ヒカカク!公式 クチコミページ</a>の星別件数（2026年10月15日閲覧・11月20日、12月3日、12月13日の再確認で同じ件数。割合は当サイトが件数から計算）。12月13日時点でも最新の投稿は2026年3月19日です。同日にクチコミページに表示されていた投稿を当サイトが年別に数えたところ、2026年は3件（2月12日・2月15日・3月19日）、2025年は33件でした。第三者の口コミサイト「みん評」では平均2.73（7件・カテゴリ平均と同じ）と表示されています（検索結果の表示で確認。ページ本体は当サイトの環境から閲覧できませんでした）。</p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
               <div>
                 <p className="font-bold mb-1" style={{ color: 'var(--color-electric-green)' }}>良い評価の傾向</p>
