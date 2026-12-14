@@ -83,7 +83,7 @@ const yen = (n: number) => n.toLocaleString('ja-JP') + '円';
 export default function SurugayaReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "駿河屋のゲーム買取の評判・口コミ｜Switch 2・PS5・レトロゲームの買取価格と手数料を公式で検証", "datePublished": "2026-03-15", "dateModified": "2026-11-25", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "駿河屋のゲーム買取の評判・口コミ｜Switch 2・PS5・レトロゲームの買取価格と手数料を公式で検証", "datePublished": "2026-03-15", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: '駿河屋' }]} />
 
       {/* Hero */}
@@ -246,7 +246,7 @@ export default function SurugayaReviewPage() {
 
         {/* 公式仕様・会社情報 */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />駿河屋の公式仕様・会社情報（2026年11月15日再確認）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />駿河屋の公式仕様・会社情報（2026年12月14日再確認）</h2>
           <div className="overflow-x-auto">
             <table className="comparison-table">
               <tbody>
@@ -255,7 +255,7 @@ export default function SurugayaReviewPage() {
                 <tr><th>所在地</th><td className="text-sm">静岡県静岡市葵区伝馬町5-4</td></tr>
                 <tr><th>送料無料の条件</th><td className="text-sm">「あんしん買取」＝見積金額3,000円以上で無料（着払い）／「かんたん買取」＝買取点数30点以上で無料（ゆうパック着払い）。1箱あたり買取金額1,500円未満は別途送料の場合あり</td></tr>
                 <tr><th>通信買取手数料</th><td className="text-sm">かんたん買取：銀行振込660円・現金書留880円／あんしん買取：銀行振込880円・現金書留990円（買取合計額から差引）</td></tr>
-                <tr><th>査定日数</th><td className="text-sm">あんしん買取の見積もり連絡は2〜4日。商品到着後の査定は通常4〜14日程度</td></tr>
+                <tr><th>査定日数</th><td className="text-sm">あんしん買取の見積もり連絡は2〜4日（見積もり依頼のメールは毎朝8時に受信するため、8時以降の依頼は翌日の処理）。商品到着後の査定は通常4〜14日程度</td></tr>
                 <tr><th>返答期限</th><td className="text-sm">査定結果の連絡から5日以内に返答がない場合は承諾とみなされる</td></tr>
                 <tr><th>入金</th><td className="text-sm">承諾の確認後、金融機関の3営業日以内に送金（土日祝は送金なし）。初回は住所確認の簡易書留の受け取りが必要。買取金額が5万円を超える場合は現金書留を利用できない</td></tr>
                 <tr><th>キャンセル</th><td className="text-sm">承諾前はキャンセル可（返送料は自己負担）。一部商品のみのキャンセルは、あんしん買取で見積もり済みの商品を自動承諾なしで申し込んだ場合のみ。かんたん買取・追加同梱品は一部キャンセル不可。自動承諾を選ぶと荷物到着後のキャンセル・返送不可。承諾後のキャンセル不可</td></tr>
@@ -267,7 +267,7 @@ export default function SurugayaReviewPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：駿河屋公式の<a href="https://www.suruga-ya.jp/man/kaitoriqa/kaitoriqa.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">買取Q&A</a>・<a href="https://www.suruga-ya.jp/man/kaitori/ansin.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">あんしん買取</a>・<a href="https://www.suruga-ya.jp/man/kaitori/kantan.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">かんたん買取</a>・<a href="https://www.suruga-ya.jp/man/hyou/kaitorihin.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">減額基準リスト</a>（2026年11月15日閲覧）、特定商取引法表記・店舗一覧（2026年10月18日閲覧）。運営会社・古物商許可・店舗数は10月18日時点の確認です。11月15日時点で、「かんたん買取の一時停止」「買取処理遅延」の告知は表示されていません。また、公式の買取ページには「平日の店頭持込で買取価格10％アップ」の案内文がHTML上に残っていますが、表示期間が2025年1月22日から2月4日までに設定されたもので、11月15日時点では表示されていません。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：駿河屋公式の<a href="https://www.suruga-ya.jp/man/kaitoriqa/kaitoriqa.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">買取Q&A</a>・<a href="https://www.suruga-ya.jp/man/kaitori/ansin.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">あんしん買取</a>・<a href="https://www.suruga-ya.jp/man/kaitori/kantan.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">かんたん買取</a>・<a href="https://www.suruga-ya.jp/man/hyou/kaitorihin.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">減額基準リスト</a>（2026年11月15日閲覧・12月14日に買取Q&A・あんしん買取・かんたん買取で再確認し、表の内容に変更はありませんでした）、特定商取引法表記・店舗一覧（2026年10月18日閲覧）。運営会社・古物商許可・店舗数は10月18日時点の確認です。12月14日時点で、「かんたん買取の一時停止」「買取処理遅延」の告知は表示されていません。また、公式の買取ページには「平日の店頭持込で買取価格10％アップ」の案内文がHTML上に残っていますが、表示期間が2025年1月22日から2月4日までに設定されたもので、12月14日時点でも表示されていません。</p>
         </section>
 
         {/* 口コミ傾向（出典付き） */}
@@ -275,7 +275,7 @@ export default function SurugayaReviewPage() {
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />口コミ・評判の傾向</h2>
           <div className="glass-card p-6">
             <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
-              買取比較サイト「ヒカカク!」での駿河屋の総合評価は<strong>2.57点（5点満点）・口コミ493件</strong>（2026年11月15日再確認。10月18日の確認時から件数・星別件数とも変化はありませんでした）です。星別の件数は次のとおりで、★1が全体の43.2%を占める一方、★4以上も36.3%あり<strong>評価が二極化</strong>しています。ヒカカクのページでは「悪い・ひどい・買取が安いというクチコミの比率は55.4%」と表示されており、★1と★2の合計（273件）の割合と一致します。
+              買取比較サイト「ヒカカク!」での駿河屋の総合評価は<strong>2.57点（5点満点）・口コミ493件</strong>（2026年12月14日再確認。10月18日の確認時から件数・総合点とも変化はありませんでした）です。星別の件数は次のとおりで、★1が全体の43.2%を占める一方、★4以上も36.3%あり<strong>評価が二極化</strong>しています。ヒカカクのページでは「悪い・ひどい・買取が安いというクチコミの比率は55.4%」と表示されており、★1と★2の合計（273件）の割合と一致します。
             </p>
             <div className="overflow-x-auto mb-4">
               <table className="comparison-table">
