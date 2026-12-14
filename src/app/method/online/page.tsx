@@ -429,6 +429,10 @@ export default function OnlinePage() {
               <p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>高く売るコツ</p>
               <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>買取価格を最大化する10のテクニック</p>
             </Link>
+            <Link href="/review/goods-king/" className="glass-card p-4 card-hover block">
+              <p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>グッズキング（旧ジャニキング）</p>
+              <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>ゲームとグッズをまとめて送る宅配買取</p>
+            </Link>
           </div>
         </section>
         <KaitoriWorldCta />

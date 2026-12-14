@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
+import MediaWorldCta from '@/components/MediaWorldCta';
 
 export const metadata: Metadata = {
   title: 'カイトリワールド（買取ワールド）の評判・口コミは怪しい？ウリドキ3.9（168件）・11月キャンペーン・減額を検証【2026年11月】',
@@ -56,7 +57,7 @@ const faqs = [
 export default function KaitoriWorldReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "カイトリワールドの評判・口コミは怪しい？運営会社メディアワールドの実態・送料・入金日数・減額条件を解説", "datePublished": "2026-03-15", "dateModified": "2026-12-04", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "カイトリワールドの評判・口コミは怪しい？運営会社メディアワールドの実態・送料・入金日数・減額条件を解説", "datePublished": "2026-03-15", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'カイトリワールド' }]} />
 
       {/* Hero */}
@@ -64,7 +65,7 @@ export default function KaitoriWorldReviewPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="tag-pill text-xs" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>ホビー総合</span>
-            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月4日 更新</span>
+            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月14日 更新</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             カイトリワールドの評判・口コミ<span className="text-base md:text-lg font-normal ml-2" style={{ color: '#CBD5E1' }}>「怪しい」と言われる理由の検証</span>
@@ -134,6 +135,35 @@ export default function KaitoriWorldReviewPage() {
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：カイトリワールド公式サイト（「カイトリワールドについて」・特定商取引法に基づく表記）2026年11月23日確認</p>
           </div>
+        </section>
+
+        {/* Sales site (2026-12-14 追記・felmat 12045) */}
+        <section className="mb-12">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />同社の販売サイト「メディアワールド公式通販」</h2>
+          <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>
+            カイトリワールドを運営するメディアワールド株式会社は、フィギュア・ゲーム・ホビーの新品・中古を販売する通販サイト「メディアワールド公式通販」も運営しています。カイトリワールドの公式サイトには「メディアワールド購入サイト」へのリンクがあり、通販サイトのメニューからもカイトリワールドの買取ページへ移動できます。売るだけでなく、買い替えや欲しい商品の購入も同じ会社で済ませたい方は、あわせてご確認ください。公式サイトに記載の内容は以下のとおりです。
+          </p>
+          <div className="glass-card p-6 overflow-x-auto">
+            <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
+              <tbody>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>サイト名</th><td className="py-2">メディアワールド公式通販（mediaworld.co.jp）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>販売業者</th><td className="py-2">メディアワールド株式会社（屋号：Mediaworld）・東京都足立区竹の塚7-6-1</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>取扱商品</th><td className="py-2">フィギュア・ドール・ゲーム（Nintendo Switch2／Switch／PS5／PS4／レトロゲームなど）・プラモデル・ホビーの新品・中古</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>送料（宅配便）</th><td className="py-2">全国一律580円。お買上金額2,000円未満は880円、3,980円以上で無料</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>出荷</th><td className="py-2">13時までの注文で当日出荷（公式トップの表示）。特定商取引法に基づく表記では、注文の翌日〜10日以内のお届け</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>支払い方法</th><td className="py-2">クレジットカード・銀行振込（前払い）・キャリア決済・楽天ペイ・PayPay／PayPal・あと払い（ペイディ）。商品により使えない決済方法あり</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返品・交換</th><td className="py-2">初期不良以外は不可。商品到着日から7日以内の初期不良は交換または修理で対応</td></tr>
+                <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>問い合わせ</th><td className="py-2">メール（info@mediaworld.co.jp）。お買い物についての電話での問い合わせは受け付けていないと記載</td></tr>
+              </tbody>
+            </table>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
+              出典：<a href="https://mediaworld.co.jp/" target="_blank" rel="nofollow noopener" style={{ color: 'var(--color-electric-green)' }}>メディアワールド公式通販 トップページ</a>・<a href="https://mediaworld.co.jp/policies/legal-notice" target="_blank" rel="nofollow noopener" style={{ color: 'var(--color-electric-green)' }}>特定商取引法に基づく表記</a>（2026年12月14日確認）
+            </p>
+          </div>
+          <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>
+            また、カイトリワールドの公式トップには、通販でお買い物をすると買取で使える「買取金額+3%UPクーポン」がもらえる「メディアワールド通販連動企画 買って売ってキャンペーン」（開催期間 2024年1月15日〜終了日未定）が掲載されています（2026年12月14日確認）。同じ欄には終了した過去のキャンペーンも残っているため、実施状況とクーポンの条件は申し込み前に公式サイトでご確認ください。
+          </p>
+          <MediaWorldCta />
         </section>
 
         {/* Fee 4-point */}
