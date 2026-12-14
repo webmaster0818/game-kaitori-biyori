@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import RetrogCta from '@/components/RetrogCta';
 import AuthorBox from '@/components/AuthorBox'
 
 export const metadata: Metadata = {
@@ -80,6 +81,10 @@ export default function RetrogReviewPage() {
               レトログは、古物商許可を持つ株式会社山徳（1990年設立）が運営するレトロゲーム専門の宅配買取で、<strong>36機種の買取価格表を公式公開</strong>し、<strong>箱なし・説明書なし・電源が入らない品も買取可と明記</strong>している点が強みです。送料・宅配キット無料、査定1〜3営業日・入金2営業日以内と所要日数も明記されています。一方、<strong>キャンセル時の返却は全点のみ（返却の送料は2026年11月から当社負担）</strong>のため、手放すか迷うレア品は最初から送らず、<Link href="/review/surugaya/" style={{ color: 'var(--color-electric-green)' }}>駿河屋</Link>など単品査定の専門店と比較することをおすすめします。
             </p>
           </div>
+        </section>
+
+        <section className="mb-12">
+          <RetrogCta />
         </section>
 
         {/* Features */}
