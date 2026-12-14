@@ -11,15 +11,27 @@ const SHIP_URL = 'https://www.aobado.net/sell/ship/';
 const SELL_URL = 'https://www.aobado.net/sell/sell/';
 const COMPANY_URL = 'https://www.aobado.net/company/';
 const ASK_URL = 'https://www.aobado.net/ask/';
+// 口コミ節：2026年12月14日に公式「お客様の感想」2026年版・ウリドキ・ヒカカク！の口コミページを開いて数えた値
+const REVIEW_CHECKED = '2026年12月14日';
+const VOICE_URL = 'https://www.aobado.net/th/book-cd-dvd-game/impression.htm';
+const URIDOKI_URL = 'https://uridoki.net/shops/45/reviews';
+const HIKAKAKU_URL = 'https://hikakaku.com/company/65/reviews/';
+
+const reviewSources = [
+  { src: 'あおば堂公式「お客様の感想」2026年版', href: VOICE_URL, count: '20件（公式は累計1,600件以上から各年20件を掲載と記載）', score: '点数なし', latest: '2026年9月7日', note: '運営会社が選んで掲載。内訳の品目は本・CD・DVDのみで、ゲームを含む感想は0件' },
+  { src: 'ウリドキ', href: URIDOKI_URL, count: '28件', score: '総合評価3.8', latest: '—（ページ上で本文を確認できたのは2件）', note: '本文を確認できた2件はゲームの投稿（2017年4月 ★5.0・2018年6月 ★1.0）' },
+  { src: 'ヒカカク！', href: HIKAKAKU_URL, count: '10件', score: '総合評価2.7（★1〜2の比率50.0%）', latest: '2018年2月11日', note: '投稿は2016年7月〜2018年2月で、見出しの「2021年5月最新」以降の投稿はありません' },
+];
+
 
 export const metadata: Metadata = {
-  title: 'あおば堂のゲーム買取は20点以上で送料無料？査定日数・振込手数料・買取できないゲームを公式情報で確認',
+  title: 'あおば堂の口コミ・評判は？公式「お客様の感想」20件と口コミサイトの評価、送料無料・査定日数の条件を確認',
   description:
-    'あおば堂のゲーム宅配買取を公式サイト（2026年12月2日確認）で整理しています。送料無料は本・CD・DVD・ゲーム合わせて20点以上、査定は混雑時1〜4週間、振込手数料は楽天銀行以外で176円です。ケース・説明書のないゲームは買取対象外です。',
-  keywords: ['あおば堂', 'あおば堂 買取', 'あおば堂 ゲーム 買取', 'あおば堂 評判', 'あおば堂 送料', 'あおば堂 査定 遅い'],
+    'あおば堂の口コミ・評判を、公式「お客様の感想」2026年版20件（7件が査定・入金までの時間に言及）とウリドキ・ヒカカク！の評価で整理しました（2026年12月14日確認）。送料無料は合わせて20点以上、査定は混雑時1〜4週間、振込手数料は楽天銀行以外176円です。',
+  keywords: ['あおば堂', 'あおば堂 口コミ', 'あおば堂 買取', 'あおば堂 ゲーム 買取', 'あおば堂 評判', 'あおば堂 送料', 'あおば堂 査定 遅い'],
   openGraph: {
     images: ['/og.png'],
-    title: 'あおば堂のゲーム買取は20点以上で送料無料？査定日数・振込手数料を公式情報で確認',
+    title: 'あおば堂の口コミ・評判は？公式「お客様の感想」20件と口コミサイトの評価を確認',
     description: 'あおば堂のゲーム宅配買取の送料無料条件・査定日数・振込手数料・買取できないゲームの条件を公式サイトで確認して整理しています。',
     type: 'article',
     locale: 'ja_JP',
@@ -62,6 +74,7 @@ const bulkCompare = [
 ];
 
 const faqs = [
+  { q: 'あおば堂の口コミ・評判はどうですか？', a: '公式「お客様の感想」2026年版の20件では、1点ごとの査定明細を評価する声が多い一方、7件が査定や入金までの時間（3週間程度・1か月以上・約2か月近くなど）に触れています。第三者の口コミサイトでは、ウリドキが28件・総合評価3.8、ヒカカク！が10件・総合評価2.7です。ヒカカク！の投稿は2018年2月が最新で、現在のサービスとは条件が異なる可能性があります（2026年12月14日確認）。' },
   { q: 'あおば堂の送料は無料ですか？', a: '本・CD・DVD・ゲームソフトを合わせて20点以上で、佐川急便の着払いを使う場合に無料です。20点未満の場合は元払い（お客様負担）で送ります。コミック・ライトノベル・雑誌などは、それだけで20点あっても送料無料にならない場合があると記載されています（公式トップ・集荷発送や代金受取、2026年12月2日確認）。' },
   { q: 'あおば堂の査定は遅いのですか？', a: '公式の「集荷発送や代金受取」では、到着順に1点ずつ査定するため、平常時は数日〜1週間程度、混雑時は1〜4週間程度かかると案内されています。集荷を依頼した場合は、荷物の到着時に査定完了までの目安日数が案内されます。急いで現金化したい場合は、査定日数を明示している他社と比べてから申し込むことをおすすめします。' },
   { q: '振込手数料はかかりますか？', a: '振込先に楽天銀行を指定した場合は無料、それ以外の金融機関では176円（税込）が差し引かれます（2026年12月2日確認）。' },
@@ -73,7 +86,7 @@ const faqs = [
 export default function AobadoReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あおば堂のゲーム買取は20点以上で送料無料？査定日数・振込手数料・買取できないゲームを公式情報で確認", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あおば堂の口コミ・評判は？公式「お客様の感想」20件と口コミサイトの評価、送料無料・査定日数の条件を確認", "datePublished": "2026-12-02", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}))}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'あおば堂' }]} />
 
@@ -105,6 +118,9 @@ export default function AobadoReviewPage() {
             <h2 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>本・CD・DVDとゲームを合わせて20点以上、急がずにまとめて売る方に適したサービスです</h2>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
               あおば堂は株式会社あおば堂（2006年創業・神奈川県公安委員会 古物商許可 第452780009808号）が運営しています。査定結果は1点ごとの金額と理由が示され、納得できない商品だけを選んで返品できる点が特徴です。一方、<strong>送料無料は本・CD・DVD・ゲームソフト合わせて20点以上</strong>が条件で、<strong>査定は混雑時に1〜4週間</strong>かかる場合があります。また、<strong>ケース・説明書のないゲームは買取対象外</strong>です。ゲームを数点だけ売りたい方や、箱なしのソフトを売りたい方は、他社を検討することをおすすめします。
+            </p>
+            <p className="text-sm leading-relaxed mt-2" style={{ color: 'var(--color-text-light)' }}>
+              口コミ・評判では、公式「お客様の感想」2026年版20件のうち7件が査定・入金までの時間に触れており、第三者の口コミサイトはウリドキ28件・総合評価3.8、ヒカカク！10件・総合評価2.7です（{REVIEW_CHECKED}確認）。詳しくは<a href="#reviews" className="underline">口コミ・評判の集計</a>をご覧ください。
             </p>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
               関連：<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>売る前に人気ソフトの買取相場を確認する（当サイト実測）</Link>／<Link href="/knowledge/boxless/" style={{ color: 'var(--color-electric-green)' }}>箱なしゲームの買取</Link>
@@ -149,6 +165,47 @@ export default function AobadoReviewPage() {
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：あおば堂公式（トップ・<a href={SHIP_URL} target="_blank" rel="noopener noreferrer nofollow" className="underline">集荷発送や代金受取</a>、{CHECKED}確認）。佐川急便以外で着払い発送した場合は、受取拒否または到着後に送料が別途請求されると記載されています。</p>
+          </div>
+        </section>
+
+        {/* Reviews */}
+        <section className="mb-12" id="reviews">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />口コミ・評判（公式「お客様の感想」と口コミサイト2件を集計）</h2>
+          <div className="glass-card p-6 overflow-x-auto">
+            <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>
+              当サイトは、あおば堂を実際に利用した体験談を持っていません。そのため、{REVIEW_CHECKED}に次の3つの口コミ掲載元を開き、件数・評価・投稿時期を数えた結果のみを掲載しています。
+            </p>
+            <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
+              <thead>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.1)' }}>
+                  <th className="text-left p-2" style={{ color: 'var(--color-deep-blue)' }}>掲載元</th>
+                  <th className="text-left p-2" style={{ color: 'var(--color-deep-blue)' }}>件数</th>
+                  <th className="text-left p-2" style={{ color: 'var(--color-deep-blue)' }}>評価</th>
+                  <th className="text-left p-2" style={{ color: 'var(--color-deep-blue)' }}>最新の投稿</th>
+                  <th className="text-left p-2" style={{ color: 'var(--color-deep-blue)' }}>注意点</th>
+                </tr>
+              </thead>
+              <tbody>
+                {reviewSources.map((r, i) => (
+                  <tr key={r.src} className={i < reviewSources.length - 1 ? 'border-b' : ''} style={{ borderColor: 'rgba(0,0,0,0.06)' }}>
+                    <td className="p-2"><a href={r.href} target="_blank" rel="noopener noreferrer nofollow" className="underline">{r.src}</a></td>
+                    <td className="p-2">{r.count}</td>
+                    <td className="p-2">{r.score}</td>
+                    <td className="p-2">{r.latest}</td>
+                    <td className="p-2">{r.note}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <h3 className="font-bold mt-6 mb-2" style={{ color: 'var(--color-deep-blue)' }}>公式「お客様の感想」2026年版20件で多かった内容</h3>
+            <ul className="text-sm leading-relaxed list-disc pl-5 space-y-1" style={{ color: 'var(--color-text-light)' }}>
+              <li><strong>査定・入金までの時間に触れた感想が20件中7件</strong>ありました（「到着から査定結果連絡まで3週間程度」「1ヶ月以上待つ間不安もありました」「申込・発送から入金まで約2か月近く」「査定の進捗が見えない」など）。公式の案内（混雑時1〜4週間）を超える例も掲載されています。</li>
+              <li>一方で、1点ごとの査定明細や理由の説明を評価する感想も多く掲載されています（「他店はほとんど査定がブラックボックスなので、それに比べると納得感が強い」など）。</li>
+              <li>20件の内訳の品目は本・CD・DVDのみで、<strong>ゲームを売った方の感想は2026年版にはありませんでした</strong>。ゲームの買取価格の傾向は、この感想からは判断できません。</li>
+            </ul>
+            <p className="text-xs mt-4 leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
+              ※公式の感想は運営会社が選んで掲載しているもので（公式は「厳しいご指摘や改善のご要望も含め、原則そのまま掲載」と記載）、利用者全体の評価を表すものではありません。ウリドキ・ヒカカク！の評価は投稿数が少なく、投稿時期も古いため、目安としてご覧ください。件数・評価は{REVIEW_CHECKED}時点の値です。
+            </p>
           </div>
         </section>
 
