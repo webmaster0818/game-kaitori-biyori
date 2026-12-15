@@ -150,6 +150,14 @@ export default function FuruichiCampaignPage() {
               <p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>ゲオ買取キャンペーン</p>
               <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>本体10%UP・ソフトの本数別UP</p>
             </Link>
+            <Link href="/compare/furuichi-vs-bookoff/" className="glass-card p-4 card-hover block">
+              <p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>古本市場とブックオフの比較</p>
+              <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>Switchソフト20本の価格差</p>
+            </Link>
+            <Link href="/review/furuichi-kaitori-time/" className="glass-card p-4 card-hover block">
+              <p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>古本市場の買取時間</p>
+              <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>179店舗の閉店時刻と年末年始</p>
+            </Link>
             <Link href="/knowledge/bulk/" className="glass-card p-4 card-hover block">
               <p className="font-bold text-sm" style={{ color: 'var(--color-deep-blue)' }}>ゲームの大量売却</p>
               <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>まとめて売る方法</p>
