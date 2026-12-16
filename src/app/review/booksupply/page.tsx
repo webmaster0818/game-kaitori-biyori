@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 const features = [
   { title: '本・CD・DVDに加えゲームも対象', description: 'Nintendo Switch・PS5・PS4・Xboxなどのゲーム機本体、バーコードのあるゲームソフトが買取対象です。本・漫画・CD・DVDとまとめて1回の宅配で売れるため、断捨離・引っ越しでまとめて処分したい方に適しています。' },
-  { title: '査定料・振込手数料・段ボール（初回）が無料', description: '査定手数料と振込手数料は無料で、初回申込の方には梱包用の段ボールが無料で届きます（公式FAQ。1回の申込は10箱まで）。宅配買取で気になる細かな手数料が少なく、始めやすいのが特徴です。' },
+  { title: '査定料・振込手数料・段ボール（初回）が無料', description: '査定手数料と振込手数料は無料で、初回申込の方には梱包用の段ボールが無料で届きます（公式FAQ。無料の段ボールは10箱まで・1回に送れるのは20箱まで）。宅配買取で気になる細かな手数料が少なく、始めやすいのが特徴です。' },
   { title: 'リアルタイムお試し査定', description: '送る前にバーコードや商品名を入力すると、その時点の目安査定額を確認できる「お試し査定」機能があります。梱包前におおよその金額感をつかめるため、送るかどうかの判断に使えます。' },
   { title: '2000年創業の老舗宅配買取', description: '運営は株式会社ブックサプライ（2000年設立・大阪府吹田市）。古物商許可を持つ正規の買取事業者で、宅配買取を長く手がけている点は安心材料の一つです。' },
 ];
@@ -41,9 +41,9 @@ const targets = [
 
 const faqs = [
   { q: 'ブックサプライは「悪い」「怪しい」という評判は本当ですか？', a: '運営元は株式会社ブックサプライ（大阪府公安委員会 古物商許可 第622271206036号・2000年設立）で、公式サイトに会社概要・利用ガイドラインを掲載した正規の宅配買取事業者です。「悪い・怪しい」と言われる背景には、宅配買取全般で起こりやすい「事前のお試し査定より最終査定額が低く感じる」「本の査定額が想定より安い」といった不満が挙げられます（断定ではなく確認項目ベースの評価）。ゲーム機・DVDなどは相対的に評価が良いという声が多く、査定料・振込手数料は無料のため、承認前であれば費用なくキャンセルして判断できます。' },
-  { q: '送料は無料ですか？条件はありますか？', a: '公式のガイドラインでは、査定合計金額が2,000円以上の場合は送料無料です。2,000円未満の場合は1箱につき500円が査定額から差し引かれる扱いとなっているため、少量だけ送ると実質的な負担が生じることがあります。500円を差し引いて不足する分は、ブックサプライへ振り込む必要があります。まとめて送るほど条件を満たしやすくなります（2026年11月16日時点の公式FAQ）。' },
-  { q: '査定に納得できなかったら返してもらえますか？費用はかかりますか？', a: '申込時に「自動承認不可」を選んだ場合に限り、査定結果に納得できなければ返送してもらえます。返送は佐川急便の着払いで、送料はお客様負担です。一部の商品だけを選んで返すことはできず、全品を売るか全品を返すかの選択になります。値段が付かなかった商品は返送されず廃棄となります（買取対象外の品が多数を占める場合は着払いで返送されることがあります）。「スピード振込コース（自動承認）」で申し込んだ場合は返却できません。受取拒否・長期保管切れの場合はキャンセル料が発生します（公式FAQ・2026年11月16日確認）。金銭リスクを避けたい場合は、返送料まで無料の他社（買取王子など）と比較検討するのも一つの方法です。' },
-  { q: '振込手数料はかかりますか？', a: '現在の公式トップページでは「振込＆査定手数料も無料」と明記されています。過去の一部情報では振込手数料が有料と紹介されていたケースもありますが、2026年11月16日時点の公式表記も無料です（振込先の入力誤りによる再振込の場合のみ400円）。料金は改定される場合があるため、申込前に公式サイトで最新の条件をご確認ください。' },
+  { q: '送料は無料ですか？条件はありますか？', a: '公式のガイドラインでは、査定合計金額が2,000円以上の場合は送料無料です。2,000円未満の場合は1箱につき500円が査定額から差し引かれる扱いとなっているため、少量だけ送ると実質的な負担が生じることがあります。500円を差し引いて不足する分は、ブックサプライへ振り込む必要があります。まとめて送るほど条件を満たしやすくなります（2026年12月16日時点の公式FAQ）。' },
+  { q: '査定に納得できなかったら返してもらえますか？費用はかかりますか？', a: '申込時に「自動承認不可」を選んだ場合に限り、査定結果に納得できなければ返送してもらえます。返送は佐川急便の着払いで、送料はお客様負担です。一部の商品だけを選んで返すことはできず、全品を売るか全品を返すかの選択になります。値段が付かなかった商品は返送されず廃棄となります（買取対象外の品が多数を占める場合は着払いで返送されることがあります）。「スピード振込コース（自動承認）」で申し込んだ場合は返却できません。受取拒否・長期保管切れの場合はキャンセル料が発生します（公式FAQ・2026年12月16日確認）。金銭リスクを避けたい場合は、返送料まで無料の他社（買取王子など）と比較検討するのも一つの方法です。' },
+  { q: '振込手数料はかかりますか？', a: '現在の公式トップページでは「振込＆査定手数料も無料」と明記されています。過去の一部情報では振込手数料が有料と紹介されていたケースもありますが、2026年12月16日時点の公式表記も無料です（振込先の入力誤りによる再振込の場合のみ400円）。料金は改定される場合があるため、申込前に公式サイトで最新の条件をご確認ください。' },
   { q: 'ゲームソフトやゲーム機はどのくらいの値段が付きますか？', a: '個別タイトルの固定価格表は公開されておらず、送る前の「お試し査定」で目安額を確認する形です。買取価格は時期や在庫状況で変動します。ゲームを少しでも高く売りたい場合は、当サイトの公式価格を実測した買取価格インデックスで専門店の価格と比べてから判断することをおすすめします。' },
   { q: '箱や付属品がなくても買取してもらえますか？', a: '一般に宅配買取では、箱・説明書・付属品がなくても買取対象になりますが、揃っている方が査定額は高くなります。特にゲーム機本体は付属品の有無が査定額に影響しやすいため、可能な範囲で揃えて送ることをおすすめします。詳細な可否は公式のガイドラインをご確認ください。' },
 ];
@@ -51,7 +51,7 @@ const faqs = [
 export default function BooksupplyReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ブックサプライの評判・口コミは悪い？ゲーム宅配買取の手数料・実態を検証", "datePublished": "2026-07-10", "dateModified": "2026-11-22", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ブックサプライの評判・口コミは悪い？ゲーム宅配買取の手数料・実態を検証", "datePublished": "2026-07-10", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}))}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ブックサプライ' }]} />
 
@@ -120,7 +120,7 @@ export default function BooksupplyReviewPage() {
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>費用</th><td className="py-2">査定料・振込手数料・段ボール（初回）無料。送料は査定合計2,000円以上で無料（未満は1箱500円差引）</td></tr>
               </tbody>
             </table>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックサプライ公式サイト（トップ・買取ガイドライン・よくあるご質問）・運営会社サイトの会社概要（booksupply.co.jp）2026年11月16日確認</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックサプライ公式サイト（トップ・買取ガイドライン・よくあるご質問）・運営会社サイトの会社概要（booksupply.co.jp）2026年12月16日確認</p>
           </div>
         </section>
 
@@ -136,7 +136,29 @@ export default function BooksupplyReviewPage() {
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>振込手数料</th><td className="py-2">無料（現行公式表記。旧情報で有料の記載があるため申込前に要確認）</td></tr>
               </tbody>
             </table>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックサプライ公式サイト（トップ・買取ガイドライン・よくあるご質問）2026年11月16日確認。振込先の入力誤りで再振込となる場合は振込手数料400円がかかります。返送料まで無料を求める場合は、返送料無料を明記する他社と比較することをおすすめします。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックサプライ公式サイト（トップ・買取ガイドライン・よくあるご質問）2026年12月16日確認。振込先の入力誤りで再振込となる場合は振込手数料400円がかかります。返送料まで無料を求める場合は、返送料無料を明記する他社と比較することをおすすめします。</p>
+          </div>
+        </section>
+
+        {/* 開催中のキャンペーン（公式・2026-12-16 確認）。終了：29%UP 12/24・ゲームソフト 2027-01-04 */}
+        <section className="mb-12">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ゲームソフトに使える開催中のキャンペーン2種（2026年12月16日確認）</h2>
+          <div className="glass-card p-6 overflow-x-auto">
+            <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>ゲームソフトの買取では、本数に応じた上乗せ（コード GTOKU2612・2026年12月4日〜2027年1月4日）と、買取金額29%アップ（コード THX29UP・2026年11月25日〜12月24日）の2種類が開催されています。<strong>2つは併用できず、申込時にどちらか一方のコードを入力します</strong>。安いソフトを本数多く送る場合は上乗せ、高額なソフトが中心の場合は29%アップが有利になりやすい仕組みです。</p>
+            <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
+              <thead>
+                <tr className="border-b text-left" style={{ borderColor: 'rgba(0,0,0,0.12)', color: 'var(--color-deep-blue)' }}><th className="py-2 pr-3">対象ソフトの本数</th><th className="py-2 pr-3">本数の上乗せ額</th><th className="py-2 pr-3">29%アップの方が高くなる査定合計の目安（当サイト計算）</th></tr>
+              </thead>
+              <tbody>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">3本以上</td><td className="py-2 pr-3">+1,000円</td><td className="py-2 pr-3">約3,448円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">5本以上</td><td className="py-2 pr-3">+1,800円</td><td className="py-2 pr-3">約6,207円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">10本以上</td><td className="py-2 pr-3">+3,700円</td><td className="py-2 pr-3">約12,759円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">15本以上</td><td className="py-2 pr-3">+6,000円</td><td className="py-2 pr-3">約20,690円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">25本以上</td><td className="py-2 pr-3">+10,000円</td><td className="py-2 pr-3">約34,483円</td></tr>
+              </tbody>
+            </table>
+            <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>例：1本300円のソフトを10本（合計3,000円）送る場合、上乗せは3,700円、29%アップは870円です。上乗せの対象は Switch2・Switch・PS5・PS4 のソフトで、買取金額150円以上のものだけが本数に数えられます。ゲーム機本体や周辺機器、本・CD・DVD は本数に含まれません。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックサプライ公式「<a href="https://www.booksupply.jp/news/71797" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト買取キャンペーン</a>」「<a href="https://www.booksupply.jp/news/29740" target="_blank" rel="noopener noreferrer nofollow" className="underline">買取UPキャンペーンまとめ情報</a>」（2026年12月16日確認）。3列目は上乗せ額を0.29で割った値です。公式には、予告なく終了する場合があると記載されています。</p>
           </div>
         </section>
 
