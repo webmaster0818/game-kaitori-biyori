@@ -8,19 +8,19 @@ import HobbyCollectCta from '@/components/HobbyCollectCta';
 export const metadata: Metadata = {
   title: 'ホビーコレクトの買取不可の品目と評判｜怪しい？運営会社・古物商許可を公式で確認【2026年11月】',
   description:
-    'ホビーコレクトの買取不可の品目（公式2ページの一覧）、運営会社・所在地・古物商許可（石川・愛知・東京の3公安委員会）、送料・返送料・入金の条件、ヒカカク！の評価4.13点（1,825件）を、2026年11月15日に公式サイトで確認して整理しています。',
+    'ホビーコレクトの買取不可の品目（公式2ページの一覧）、運営会社・所在地・古物商許可（石川・愛知・東京の3公安委員会）、送料・返送料・入金の条件、ヒカカク！の評価4.13点（1,835件）を、2026年12月17日に公式サイトで確認して整理しています。',
   keywords: ['ホビーコレクト', 'ホビーコレクト 評判', 'ホビーコレクト 買取不可', 'ホビーコレクト 怪しい', 'ホビーコレクト 口コミ', 'ホビーコレクト ゲーム買取'],
   openGraph: {
     images: ['/og.png'],
     title: 'ホビーコレクトの買取不可の品目と評判｜怪しい？運営会社・古物商許可を公式で確認【2026年11月】',
-    description: 'ホビーコレクトの買取不可の品目・運営会社・古物商許可・返送料の条件を公式サイトで確認し、ヒカカク！の評価とあわせて整理しています（2026年11月15日確認）。',
+    description: 'ホビーコレクトの買取不可の品目・運営会社・古物商許可・返送料の条件を公式サイトで確認し、ヒカカク！の評価とあわせて整理しています（2026年12月17日確認）。',
     type: 'article',
     locale: 'ja_JP',
     siteName: 'ゲーム買取びより',
   },
 };
 
-// 公式サイト（recycle-net.jp/game/・/hobby/・/figure/・/nagare.php・/how-to/）で2026年11月15日に確認した内容
+// 公式サイト（recycle-net.jp/game/・/hobby/・/figure/・/nagare.php・/how-to/）で2026年12月17日に確認した内容
 const quickAnswers = [
   {
     q: '怪しい業者ですか？',
@@ -40,7 +40,7 @@ const quickAnswers = [
   },
   {
     q: '評判は？',
-    a: '買取比較サイト「ヒカカク！」では総合評価4.13点・口コミ1,825件（星5が930件、星1が44件）と表示されています（2026年11月15日確認）。ただし同サイトは星3が561件と多く、広告パートナーを含む場合があると注記しているため、目安としてご覧ください。当サイトが2026年11月26日に一覧の最新60件を集計したところ、すべて星4以上で、ゲーム関連は4件、ほぼ同じ文面の口コミが18件ありました。本文つきの星1（3件）は、いずれも合計が数百円だったという内容です。',
+    a: '買取比較サイト「ヒカカク！」では総合評価4.13点・口コミ1,835件（星5が933件、星1が44件）と表示されています（2026年12月17日確認）。ただし同サイトは星3が561件と多く、広告パートナーを含む場合があると注記しているため、目安としてご覧ください。当サイトが2026年11月26日に一覧の最新60件を集計したところ、すべて星4以上で、ゲーム関連は4件、ほぼ同じ文面の口コミが18件ありました。本文つきの星1（3件）は、いずれも合計が数百円だったという内容です。',
   },
 ];
 
@@ -54,9 +54,9 @@ const ngItems = [
 ];
 
 const features = [
-  { title: '箱なし・動作未確認品も査定対象', description: '公式のゲーム買取ページに「箱なし・古い・バラ・他店NG・汚れ有・動作未確認など、他店で買取不可となったお品物でも査定可能」と記載されています（2026年11月15日確認）。ただし、使用できないもの・著しく破損しているものは買取不可の一覧に含まれます。また、公式FAQでは付属品がすべて揃っているものほど高く査定するとしています。' },
+  { title: '箱なし・動作未確認品も査定対象', description: '公式のゲーム買取ページに「箱なし・古い・バラ・他店NG・汚れ有・動作未確認など、他店で買取不可となったお品物でも査定可能」と記載されています（2026年12月17日確認）。ただし、使用できないもの・著しく破損しているものは買取不可の一覧に含まれます。また、公式FAQでは付属品がすべて揃っているものほど高く査定するとしています。' },
   { title: '送料・梱包キット・手数料が無料', description: '送料・梱包材・査定料・取引手数料・振込手数料はいずれも無料と公式に記載されています。梱包キットは最短当日発送で、佐川急便が自宅まで集荷に来ます。費用がかかるのは、キャンセル時と買取不可品の返送料（着払い）です。' },
-  { title: 'ゲームの目安金額を公開', description: 'ゲーム買取ページに「2026年12月時点・良品時の目安金額」（12月7日確認）として、レトロゲーム機・ソフトや現行機の最大買取額が掲載されています。事前査定（見積もり）の受付は、当サイトが確認した公式ページでは案内を確認できませんでした。' },
+  { title: 'ゲームの目安金額を公開', description: 'ゲーム買取ページに「2026年12月時点・良品時の目安金額」（12月17日確認）として、レトロゲーム機・ソフトや現行機の最大買取額が掲載されています。事前査定（見積もり）の受付は、当サイトが確認した公式ページでは案内を確認できませんでした。' },
   { title: '入金は買取承諾後 最短24時間以内に手続き', description: '公式の案内では、到着後最短当日〜7日を目安に査定し、宅配買取は買取承諾後、最短24時間以内にお振込み手続きを行うとしています。フィギュア買取ページのご利用ガイドでは「ダンボール発送から約1週間以内で査定は終わります」と案内されています。' },
 ];
 
@@ -68,13 +68,13 @@ const steps = [
 ];
 
 const faqs = [
-  { q: 'ホビーコレクトは怪しい業者ですか？', a: '公式サイトに運営会社（株式会社JUSTY）、代表者名、所在地、電話番号、古物商許可番号（石川県公安委員会 第511010011942号、愛知県公安委員会 第541161603800号、東京都公安委員会 第301031705748号）が掲載されています（2026年11月15日確認）。当サイトでは詐欺をうかがわせる事実は確認できませんでした。「怪しい」と検索される背景には、宅配買取全般への警戒感や、キャンセル時の返送料が自己負担である点があると考えられます。' },
+  { q: 'ホビーコレクトは怪しい業者ですか？', a: '公式サイトに運営会社（株式会社JUSTY）、代表者名、所在地、電話番号、古物商許可番号（石川県公安委員会 第511010011942号、愛知県公安委員会 第541161603800号、東京都公安委員会 第301031705748号）が掲載されています（2026年12月17日確認）。当サイトでは詐欺をうかがわせる事実は確認できませんでした。「怪しい」と検索される背景には、宅配買取全般への警戒感や、キャンセル時の返送料が自己負担である点があると考えられます。' },
   { q: 'ホビーコレクトで買取不可の品目は何ですか？', a: '公式の「買取不可能な商品」では、著しく汚れているもの・破損しているもの、使用出来ないもの、成人向け商品、食器・陶器、サイン入りの商品、日用品、飲食物、非公式のグッズ、宅配買取で620×380×360mm以上の大型商品、改造品・オリジナル作成の物、同人グッズが挙げられています。ゲーム買取ページでは、盗品・偽物、ガス・スプレー缶、雑誌・雑誌の切り抜き、ポスター、同一タイトルCDも査定対象外とされています。買取不可品は送料お客様負担での返送となります。' },
-  { q: '壊れたゲーム機やジャンク品は買い取ってもらえますか？', a: '公式のゲーム買取ページには「動作未確認」のお品物でも査定可能と記載されていますが、買取不可の一覧には「使用出来ないもの」「破損しているもの」が含まれています。故障品が買取対象になるという記載は確認できませんでした（2026年11月15日確認）。動作しないことが分かっている機器は、送る前に問い合わせることをおすすめします。' },
+  { q: '壊れたゲーム機やジャンク品は買い取ってもらえますか？', a: '公式のゲーム買取ページには「動作未確認」のお品物でも査定可能と記載されていますが、買取不可の一覧には「使用出来ないもの」「破損しているもの」が含まれています。故障品が買取対象になるという記載は確認できませんでした（2026年12月17日確認）。動作しないことが分かっている機器は、送る前に問い合わせることをおすすめします。' },
   { q: '箱や説明書がなくても買い取ってもらえますか？', a: 'ゲーム買取ページに「箱なし」のお品物でも査定可能と記載されています。ただし公式FAQでは、付属品などがすべて揃っているものは高く査定するとしており、説明書・保証書も査定のポイントとされています。箱なしの場合の減額率は公開されていません。' },
   { q: '査定に納得できない場合はキャンセルできますか？', a: 'キャンセルは可能です。公式FAQでは、商品を発送した後にキャンセルする場合の返送料金はお客様負担で、キャンセルは電話（0120-213-532）で受け付けるとされています。また、フィギュア等の包装紙は査定時に開封し、キャンセル時に包装紙は返却できないと案内されています。' },
   { q: '入金はいつですか？手数料はかかりますか？', a: '宅配買取は、買取承諾後、最短24時間以内に振込手続きを行うと公式に記載されています。振込手数料は無料です。商品の到着から査定完了までは最短当日〜7日が目安とされています。' },
-  { q: '送る前に買取金額は分かりますか？', a: 'ゲーム買取ページに良品時の目安金額（最大額）が掲載されています。当サイトが確認した公式ページでは、写真やLINEによる事前査定の案内は確認できませんでした（2026年11月15日確認）。' },
+  { q: '送る前に買取金額は分かりますか？', a: 'ゲーム買取ページに良品時の目安金額（最大額）が掲載されています。当サイトが確認した公式ページでは、写真やLINEによる事前査定の案内は確認できませんでした（2026年12月17日確認）。' },
   { q: 'ゲーム以外のホビー商品も買取対象ですか？', a: 'はい。公式サイトではフィギュア・超合金・ドール・鉄道模型・プラモデル・ラジコン・ミニカー・LEGO・ソフビ・レトロ玩具・トレカなども買取ジャンルとして案内されており、ゲームとまとめて送ることができます。' },
 ];
 
@@ -89,13 +89,13 @@ export default function HobbyCollectReviewPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="tag-pill text-xs" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>箱なし・動作未確認も査定可</span>
-            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月7日 更新</span>
+            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月17日 更新</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ホビーコレクトの評判・買取不可の品目<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>「怪しい」は本当か、運営会社・古物商許可を公式サイトで確認</span>
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            「ホビーコレクト」は、石川県金沢市の株式会社JUSTYが運営する宅配買取サービスです。当サイトでは、運営会社・古物商許可番号・買取不可の品目・送料と返送料・入金の条件を2026年11月15日に公式サイトで確認し、買取比較サイト「ヒカカク！」の評価とあわせて整理しています。
+            「ホビーコレクト」は、石川県金沢市の株式会社JUSTYが運営する宅配買取サービスです。当サイトでは、運営会社・古物商許可番号・買取不可の品目・送料と返送料・入金の条件を2026年12月17日に公式サイトで確認し、買取比較サイト「ヒカカク！」の評価とあわせて整理しています。
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" className="btn-primary py-2.5 px-6">
@@ -121,7 +121,7 @@ export default function HobbyCollectReviewPage() {
                 </div>
               ))}
             </dl>
-            <p className="text-xs mt-4" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ（買取不可能な商品）</a>、<a href="https://recycle-net.jp/hobby/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要</a>、<a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>、<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！</a>。いずれも2026年11月15日確認。</p>
+            <p className="text-xs mt-4" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ（買取不可能な商品）</a>、<a href="https://recycle-net.jp/hobby/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要</a>、<a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>、<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！</a>。いずれも2026年12月17日確認。</p>
           </div>
         </section>
 
@@ -183,7 +183,7 @@ export default function HobbyCollectReviewPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ（買取不可能な商品）</a>、<a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/figure/guide.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>フィギュア買取 ご利用ガイド</a>。2026年11月15日確認。買取の流れページはリサイクルネット（同じ株式会社JUSTYの総合買取サイト）の共通ページで、ホビー買取ページの「買取不可な商品」リンクの遷移先です。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ（買取不可能な商品）</a>、<a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/figure/guide.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>フィギュア買取 ご利用ガイド</a>。2026年12月17日確認。買取の流れページはリサイクルネット（同じ株式会社JUSTYの総合買取サイト）の共通ページで、ホビー買取ページの「買取不可な商品」リンクの遷移先です。</p>
           <div className="glass-card p-5 mt-4">
             <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>「ジャンク品も買取可」という以前の記載を訂正しました</h3>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
@@ -205,7 +205,7 @@ export default function HobbyCollectReviewPage() {
           </div>
         </section>
 
-        {/* キャンペーン（12/7 公式で更新） */}
+        {/* キャンペーン（12/17 公式で再確認） */}
         <section className="mb-12" id="campaign">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />2026年12月〜2027年1月のキャンペーン（5点以上で最大30%アップ）</h2>
           <div className="glass-card p-6">
@@ -230,7 +230,7 @@ export default function HobbyCollectReviewPage() {
             <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>
               増額の上限は1回の申込みにつき30,000円です。値段が付かないお品物は5点に数えられず、セット商品など一括で査定額が付いたものは1点として数えられます。1〜4点の場合は通常どおりの査定です。また、ゲーム買取ページには、他社の査定結果（1,000円以上の査定が付いた商品）の画像や見積書を申込みから2週間以内に会員ページへアップロードする「ナットク査定 相見積もりキャンペーン」の条件も掲載されています（ゲーム買取のみ・他社サイトに記載の参考価格は対象外）。
             </p>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>（キャンペーン詳細）。2026年12月7日確認。各アップ条件は重複して適用されず、査定金額はキャンペーン分を含んだ金額と記載されています。キャンペーンは変更・終了する場合があります。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>（キャンペーン詳細）。2026年12月17日確認。各アップ条件は重複して適用されず、査定金額はキャンペーン分を含んだ金額と記載されています。キャンペーンは変更・終了する場合があります。</p>
           </div>
         </section>
 
@@ -254,7 +254,7 @@ export default function HobbyCollectReviewPage() {
                 <li>- キャンセル時・買取不可品の返送料はお客様負担（着払い）</li>
                 <li>- 使用できないもの・著しく破損したものは買取不可</li>
                 <li>- 事前査定の案内は公式ページで確認できない</li>
-                <li>- 店頭買取の案内はなく、出張買取は関東・北陸のみ</li>
+                <li>- 店頭買取の案内はなく、出張買取は関東・中部・北陸のみ</li>
               </ul>
             </div>
           </div>
@@ -276,12 +276,12 @@ export default function HobbyCollectReviewPage() {
               </div>
             ))}
           </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>、<a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/figure/qa.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>よくある質問</a>。2026年11月15日確認。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>、<a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/figure/qa.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>よくある質問</a>。2026年12月17日確認。</p>
         </section>
 
         {/* 公式仕様・会社情報 */}
         <section className="mb-12" id="company">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />運営会社・古物商許可と公式仕様（2026年11月15日確認）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />運営会社・古物商許可と公式仕様（2026年12月17日確認）</h2>
           <div className="overflow-x-auto">
             <table className="comparison-table">
               <tbody>
@@ -295,11 +295,11 @@ export default function HobbyCollectReviewPage() {
                 <tr><th>キャンセル返送料</th><td className="text-sm">お客様負担（着払い）。キャンセルは電話で受付</td></tr>
                 <tr><th>本人確認</th><td className="text-sm">運転免許証・マイナンバーカード等のコピーを同梱、または会員ページでアップロード。18歳未満は保護者の同意と保護者の本人確認書類が必要</td></tr>
                 <tr><th>対応品目（ゲーム）</th><td className="text-sm">Nintendo Switch 2・Switch・PS5・PS4・Xbox Series X|Sなどの現行機から、ファミコン・スーパーファミコン・ゲームボーイ・セガサターン・PCエンジン・ネオジオなどのレトロゲームまで</td></tr>
-                <tr><th>買取方法</th><td className="text-sm">宅配買取（全国）・直送買取（自分で用意した箱で着払い発送）・出張買取（関東・北陸エリアのみ）。店頭買取の案内は確認できませんでした</td></tr>
+                <tr><th>買取方法</th><td className="text-sm">宅配買取（全国）・直送買取（自分で用意した箱で着払い発送）・出張買取（関東・中部・北陸エリアのみ）。店頭買取の案内は確認できませんでした</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/hobby/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要（ホビー買取）</a>、<a href="https://recycle-net.jp/figure/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要（フィギュア買取）</a>、<a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>。2026年11月15日確認。古物商許可番号は公式サイトの表記を転記したもので、当サイトは公安委員会への照会は行っていません。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/hobby/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要（ホビー買取）</a>、<a href="https://recycle-net.jp/figure/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要（フィギュア買取）</a>、<a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>。2026年12月17日確認。古物商許可番号は公式サイトの表記を転記したもので、当サイトは公安委員会への照会は行っていません。</p>
         </section>
 
         {/* Fee 4-point */}
@@ -308,13 +308,13 @@ export default function HobbyCollectReviewPage() {
           <div className="glass-card p-6 overflow-x-auto">
             <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
               <tbody>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>出張費</th><td className="py-2">確認できませんでした（出張買取は関東・北陸エリアのみ。出張費の記載は公式で確認できませんでした）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>出張費</th><td className="py-2">確認できませんでした（出張買取は関東・中部・北陸エリアのみ。出張費の記載は公式で確認できませんでした）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>査定料</th><td className="py-2">無料（送料・梱包材・取引手数料・振込手数料も無料）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>キャンセル料</th><td className="py-2">手数料としての記載なし（実質的な負担は下記の返送料のみ）</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: '#B91C1C' }}>返送料（売らない場合）</th><td className="py-2"><strong style={{ color: '#B91C1C' }}>お客様負担（着払い）</strong>。査定額に納得できずキャンセルする場合と、買取不可品が返送される場合の両方が該当します</td></tr>
               </tbody>
             </table>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>（「買取キャンセル時の返送送料は着払いでのお客様ご負担」）、<a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ</a>。2026年11月15日確認。少額の品や査定額の見通しが立たない品は、返送料無料の業者（例：ゲーム王国）との比較検討をおすすめします。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>（「買取キャンセル時の返送送料は着払いでのお客様ご負担」）、<a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ</a>。2026年12月17日確認。少額の品や査定額の見通しが立たない品は、返送料無料の業者（例：ゲーム王国）との比較検討をおすすめします。</p>
           </div>
         </section>
 
@@ -323,7 +323,7 @@ export default function HobbyCollectReviewPage() {
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />ホビーコレクトの評判・口コミ（ヒカカク！の表示値）</h2>
           <div className="glass-card p-6">
             <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
-              買取比較サイト「ヒカカク！」では、ホビーコレクトの総合評価は<strong>4.13点（5点満点）・口コミ1,825件</strong>、「悪い・ひどい・買取が安いという口コミの比率」は2.6%と表示されています（2026年11月15日確認）。
+              買取比較サイト「ヒカカク！」では、ホビーコレクトの総合評価は<strong>4.13点（5点満点）・口コミ1,835件</strong>、「悪い・ひどい・買取が安いという口コミの比率」は2.6%と表示されています（2026年12月17日確認）。
             </p>
             <div className="overflow-x-auto">
               <table className="comparison-table">
@@ -331,7 +331,7 @@ export default function HobbyCollectReviewPage() {
                   <tr><th>星5</th><th>星4</th><th>星3</th><th>星2</th><th>星1</th><th>合計</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td className="text-sm">930件</td><td className="text-sm">287件</td><td className="text-sm">561件</td><td className="text-sm">3件</td><td className="text-sm">44件</td><td className="text-sm">1,825件</td></tr>
+                  <tr><td className="text-sm">933件</td><td className="text-sm">294件</td><td className="text-sm">561件</td><td className="text-sm">3件</td><td className="text-sm">44件</td><td className="text-sm">1,835件</td></tr>
                 </tbody>
               </table>
             </div>
@@ -350,7 +350,7 @@ export default function HobbyCollectReviewPage() {
                   <tr><th>集計の対象</th><th>当サイトの集計結果</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td className="text-sm">一覧の最新60件（2026年3月21日〜4月23日の投稿）</td><td className="text-sm">星5が50件・星4が10件で、星3以下は0件です。最新の投稿は2026年4月23日で、それ以降の投稿は表示されていません（11月26日時点）。</td></tr>
+                  <tr><td className="text-sm">一覧の最新60件（2026年3月21日〜4月23日の投稿）</td><td className="text-sm">星5が50件・星4が10件で、星3以下は0件です。最新の投稿は2026年4月23日で、それ以降の投稿は表示されていませんでした（11月26日時点）。その後、2026年12月15日の投稿が追加されていることを12月17日に確認しています（下の品目の集計には含めていません）。</td></tr>
                   <tr><td className="text-sm">60件の品目</td><td className="text-sm">フィギュア20件、アニメグッズ7件、ポケモンカード5件、プラモデル4件などで、ゲーム機・ゲームソフトの口コミは4件（ドリームキャスト、ニンテンドー3DS LL、ゲームボーイアドバンス、ネオジオ）でした。</td></tr>
                   <tr><td className="text-sm">60件の文面</td><td className="text-sm">「段ボールに詰めて配送するだけで完結する仕組みは…これ以上ない手段」とほぼ同じ文が10件、「誠実な検品に好感が持てました」が8件あり、いずれかを含む口コミは計18件でした（投稿者名は別々です）。投稿者の地域は東京都・大阪市・横浜市で55件を占めます。</td></tr>
                   <tr><td className="text-sm">星1の本文つき口コミ（3件）</td><td className="text-sm">2021年6月・2022年2月・2024年11月の投稿で、3件とも「多数の品を送ったが合計が数百円（180円・120円・370円）だった」という内容です。うち1件は「返送料の方が高くつくため査定に従った」と書いています。星1は44件と表示されていますが、本文が表示されるのはこの3件です。</td></tr>
@@ -360,7 +360,7 @@ export default function HobbyCollectReviewPage() {
             <p className="text-sm mt-3" style={{ color: 'var(--color-text-light)' }}>
               当サイトでは、ゲームを売る方にとって参考になる口コミは多くないと考えています。星1の口コミで共通する不満（少額の査定と返送料）は公式の条件（キャンセル時の返送料は着払い）と一致するため、少額品をまとめて送る場合は、返送料が無料の業者とも比較することをおすすめします。
             </p>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！「ホビーコレクト」</a>（評点・件数は2026年11月15日確認、11月26日に同じ値を再確認）、<a href="https://hikakaku.com/company/11268/reviews/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>同 クチコミ一覧</a>（本文の集計は2026年11月26日）。評価は投稿者個人の体験にもとづくもので、品目・状態により異なります。当サイトでは体験談の創作は行っていません。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！「ホビーコレクト」</a>（評点・件数は2026年12月17日確認。件数は星別の件数の合計）、<a href="https://hikakaku.com/company/11268/reviews/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>同 クチコミ一覧</a>（本文の集計は2026年11月26日）。評価は投稿者個人の体験にもとづくもので、品目・状態により異なります。当サイトでは体験談の創作は行っていません。</p>
           </div>
         </section>
 
