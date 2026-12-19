@@ -5,7 +5,7 @@ import AuthorBox from '@/components/AuthorBox'
 import GameBrotherCta from '@/components/GameBrotherCta';
 
 // 2026年12月2日にゲーム買取ブラザーズ公式（トップ・運営会社/特定商取引記載・よくある質問・宅配買取の流れ・選ばれる9の理由）を開いて確認した内容のみを掲載
-const CHECKED = '2026年12月2日';
+const CHECKED = '2026年12月19日';
 const OFFICIAL = 'https://game-brother.com/';
 const COMPANY_URL = 'https://game-brother.com/%E9%81%8B%E5%96%B6%E4%BC%9A%E7%A4%BE-%E7%89%B9%E5%AE%9A%E5%95%86%E5%8F%96%E5%BC%95%E8%A8%98%E8%BC%89';
 const FAQ_URL = 'https://game-brother.com/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F';
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 const conditions = [
-  { item: '送料・査定料・手数料', detail: '無料。1点から100点まで送料無料で集荷（よくある質問）' },
+  { item: '送料・査定料・手数料', detail: '無料。1点から100点まで送料無料で集荷（よくある質問）。ただし利用規約では、送った商品の7割以上が買取不可の場合、段ボール1箱につき1,000円の引取料がかかると定められています（2026年12月19日確認）' },
   { item: '振込手数料', detail: '同社負担（特定商取引法に基づく表記）' },
   { item: '梱包キット', detail: '段ボール・申込書・買取マニュアルの宅配キットを無料で送付（宅配買取の流れでは2〜3営業日後に届くと案内）。手持ちの段ボールでも発送可' },
   { item: '集荷', detail: '無料集荷。12:30までの申込に限り当日集荷が可能（選ばれる9の理由）' },
@@ -73,7 +73,7 @@ const faqs = [
 export default function GameBrotherReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取ブラザーズは大丈夫？キャンセル条件・返送料・運営会社を公式情報で確認", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取ブラザーズは大丈夫？キャンセル条件・返送料・運営会社を公式情報で確認", "datePublished": "2026-12-02", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}))}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ゲーム買取ブラザーズ' }]} />
 
@@ -230,9 +230,9 @@ export default function GameBrotherReviewPage() {
         <section className="mb-12">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />公式トップに掲載のキャンペーン</h2>
           <div className="glass-card p-6 text-sm leading-relaxed space-y-2" style={{ color: 'var(--color-text-light)' }}>
-            <p>・<strong>新作高価買取保証</strong>：発売から3か月以内の商品を定価の20〜40%で買い取ると案内されています。</p>
-            <p>・<strong>大口査定</strong>：ゲームソフトをまとめて売ると買取金額に最大60,000円を上乗せすると案内されています。申込点数の上限はないと記載されています。</p>
-            <p className="text-xs">出典：ゲーム買取ブラザーズ公式トップ（{CHECKED}確認）。適用条件・期間の詳細は公式トップに記載がないため、申込前に公式サイトでご確認ください。まとめ売りの上乗せは他社でも実施されており、<Link href="/knowledge/bulk/" style={{ color: 'var(--color-electric-green)' }}>まとめ売りの解説</Link>で比較の考え方を紹介しています。</p>
+            <p>・<strong>新作高価買取保証</strong>：公式トップでは「3か月以内の商品を定価の20〜40%」、専用ページでは「発売から1か月以内は定価の40%以上、3か月以内は20%以上」と案内されています。申込から2週間以内の到着が条件で、転売目的の場合や同一商品が複数ある場合は対象外です。</p>
+            <p>・<strong>大口査定</strong>：5点以上のまとめ売りで買取金額を上乗せします（5点で+600円、10点で+1,200円、40点で+15,000円、100点以上で最大+60,000円）。買取価格300円以上の商品が対象で、他のキャンペーンとは併用できません。申込点数の上限はないと記載されています。</p>
+            <p className="text-xs">出典：ゲーム買取ブラザーズ公式トップ・「新作高価買取保証」ページ・「大口査定」ページ（2026年12月19日確認）。条件は変更される場合があるため、申込前に公式サイトでご確認ください。まとめ売りの上乗せは他社でも実施されており、<Link href="/knowledge/bulk/" style={{ color: 'var(--color-electric-green)' }}>まとめ売りの解説</Link>で比較の考え方を紹介しています。</p>
           </div>
         </section>
 
