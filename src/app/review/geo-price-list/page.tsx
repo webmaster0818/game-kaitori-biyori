@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'ゲオのゲーム買取価格表｜宅配買取の価格検索でSwitch 2・Switch・PS5・PS4の高い順と本体の価格を実測【2026年12月6日】';
 const DESCRIPTION =
@@ -93,6 +94,7 @@ export default function GeoPriceListPage() {
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ゲオのゲーム買取価格は、公式の宅配買取「買取価格検索」で一覧できます。{CHECKED}時点の掲載件数はSwitchソフト3,239件・PS4ソフト2,430件・ゲーム機本体1,229件などで、表示されるのは状態の良い品の「最高価格」です。本ページでは、機種別の高い順の上位、人気ソフト9本と本体10機種の価格を当サイトで確認してまとめています。
           </p>
+          <GeoTakuhaiNotice />
           <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{CHECKED}（価格はゲオ公式の宅配買取「買取価格検索」で同日20時台に確認）</p>
         </div>
         <FuruichiCta variant="strip" />

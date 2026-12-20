@@ -4,13 +4,13 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
 import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
-const PAGE_TITLE = 'FF（ファイナルファンタジー）の買取価格【2026年11月】駿河屋・ゲオの実測比較｜シリーズ一覧';
+const PAGE_TITLE = 'FF（ファイナルファンタジー）の買取価格【2026年12月】駿河屋・ゲオの実測比較｜FF7 リバース・レゾナンス';
 const CHECKED = '2026年11月17日';
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
   description:
-    'FF7 リバース・FF16・FF7 リメイク インターグレード・FF10/10-2 HDなどFFシリーズの買取価格を、2026年11月17日に駿河屋とゲオ宅配買取の公式ページで確認して比較しました。比べられた15組のうち10組で駿河屋が高い結果です。',
+    'FF7 リバース・FF16・FF レゾナンスなどFFシリーズの買取価格を、駿河屋公式で2026年12月20日に再確認しました（FF7 リバースのSwitch 2版は2,500円）。11月17日の駿河屋・ゲオ宅配買取の比較では15組中10組で駿河屋が高い結果です。',
   keywords: ['ff 買取 価格', 'FF 買取', 'ファイナルファンタジー 買取', 'FF7リバース 買取', 'FF16 買取', 'FF7 リメイク 買取'],
   openGraph: {
     images: ['/og.png'],
@@ -62,6 +62,42 @@ const retroRows: Row[] = [
   { title: 'FF6', platform: 'SFC', surugaya: 'quote', geo: null },
 ];
 
+// 2026-12-20 駿河屋の再確認（公式買取検索・品名検索とJANで同じ商品を照合）。prev=11/17の値、now=12/20の値、null=12/20の検索で該当商品を特定できず
+// ゲオ宅配買取（buy.geo-online.co.jp）は 2026-12-19 20:55 からサーバーメンテナンスで全ページ閲覧不可のため、12/20 は再確認できず
+const RECHECKED = '2026年12月20日';
+type Recheck = { title: string; platform: string; prev: Price; now: Price };
+const recheckRows: Recheck[] = [
+  { title: 'FF7 リバース', platform: 'PS5', prev: 1500, now: 1500 },
+  { title: 'FF7 リバース（新価格版）', platform: 'PS5', prev: 2000, now: 2000 },
+  { title: 'FF7 リバース', platform: 'Switch 2', prev: 3000, now: 2500 },
+  { title: 'FF7 リバース デラックスエディション', platform: 'PS5', prev: 5100, now: 5100 },
+  { title: 'FF16（FINAL FANTASY XVI）', platform: 'PS5', prev: 'quote', now: 'quote' },
+  { title: 'FF16 DELUXE EDITION', platform: 'PS5', prev: 3100, now: 3100 },
+  { title: 'FF7 リメイク インターグレード', platform: 'PS5', prev: 2300, now: 2000 },
+  { title: 'クライシス コア -FF7- リユニオン', platform: 'PS5', prev: 1300, now: 1300 },
+  { title: 'クライシス コア -FF7- リユニオン', platform: 'PS4', prev: 1100, now: 'quote' },
+  { title: 'FF I-VI コレクション メモリアルパッケージ', platform: 'Switch', prev: 5000, now: 5000 },
+  { title: 'FF I-VI ピクセルリマスター FF35周年限定特装版', platform: 'PS4', prev: 42000, now: 42000 },
+  { title: 'FF I-VI ピクセルリマスター FF35周年限定特装版', platform: 'Switch', prev: 27000, now: 27000 },
+  { title: 'FF10/10-2 HDリマスター', platform: 'Switch', prev: 3500, now: 3200 },
+  { title: 'FF10/10-2 HDリマスター', platform: 'PS4', prev: 2400, now: 2400 },
+  { title: 'FF12 ザ ゾディアック エイジ', platform: 'Switch', prev: 2400, now: 2500 },
+  { title: 'FF12 ザ ゾディアック エイジ', platform: 'PS4', prev: 1000, now: 1000 },
+  { title: 'FF12 ザ ゾディアック エイジ コレクターズエディション', platform: 'PS4', prev: 18000, now: 18000 },
+];
+// 11/17 の表に無かったタイトル（12/20 駿河屋公式。ブックオフは公式「ゲームの高価買取情報」最終更新日 2026年12月17日表記の店舗買取価格、null=リストに掲載なし）
+const addedRows: { title: string; platform: string; surugaya: number; bookoff: number | null }[] = [
+  { title: 'FF レゾナンス', platform: 'Switch 2', surugaya: 3600, bookoff: 4800 },
+  { title: 'FF レゾナンス', platform: 'Switch', surugaya: 3800, bookoff: 4800 },
+  { title: 'FF レゾナンス', platform: 'PS5', surugaya: 3000, bookoff: null },
+  { title: 'FFタクティクス イヴァリース クロニクルズ デラックスエディション', platform: 'Switch', surugaya: 6300, bookoff: null },
+  { title: 'FFタクティクス イヴァリース クロニクルズ デラックスエディション', platform: 'PS4', surugaya: 4000, bookoff: null },
+];
+const recheckNum = recheckRows.filter((r) => typeof r.prev === 'number' && typeof r.now === 'number') as { title: string; platform: string; prev: number; now: number }[];
+const recheckDown = recheckNum.filter((r) => r.now < r.prev).length;
+const recheckUp = recheckNum.filter((r) => r.now > r.prev).length;
+const recheckSame = recheckNum.filter((r) => r.now === r.prev).length;
+
 function fmt(v: Price) {
   if (v === 'quote') return '見積';
   if (v === null) return '—';
@@ -89,7 +125,7 @@ const sources = [
 export default function FFPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: PAGE_TITLE, datePublished: '2026-03-15', dateModified: '2026-11-17', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: PAGE_TITLE, datePublished: '2026-03-15', dateModified: '2026-12-20', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'ソフト別', href: '/' }, { name: 'FFシリーズの買取価格' }]} />
 
       {/* Hero */}
@@ -97,13 +133,13 @@ export default function FFPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>ソフト別買取ガイド</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
-            FF（ファイナルファンタジー）の買取価格【2026年11月】駿河屋・ゲオの実測比較
+            FF（ファイナルファンタジー）の買取価格【2026年12月】駿河屋・ゲオの実測比較
           </h1>
           <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-4" style={{ color: '#CBD5E1' }}>
             FFシリーズの主要タイトルについて、{CHECKED}に駿河屋とゲオ宅配買取の公式ページで買取価格を確認しました。両社の価格を比べられた{pairs.length}組のうち、<strong className="text-white">駿河屋が高いものが{surugayaWins}組、ゲオが高いものが{geoWins}組、同額が{ties}組</strong>です。FF7 リバースはゲオ、クライシス コア リユニオンやFF10/10-2 HDは駿河屋が高く、どちらが高いかはタイトルと機種によって異なります。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新：2026年11月17日（価格の確認日：{CHECKED}）</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新：2026年12月20日（駿河屋は{RECHECKED}に再確認。<a href="#recheck" className="underline">最新の価格</a>／11月17日の駿河屋・ゲオ比較は下の表）</p>
         </div>
       </section>
 
@@ -146,6 +182,53 @@ export default function FFPage() {
         </section>
 
         {/* 結果の読み取り */}
+        {/* 12/20 再確認 */}
+        <section className="mb-12" id="recheck">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />{RECHECKED}の再確認：駿河屋の最新価格と新しく加えたタイトル</h2>
+          <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
+            11月17日の表のうち、{RECHECKED}に駿河屋の公式買取検索で同じ商品を特定できた{recheckRows.length}件の価格です。価格を比べられた{recheckNum.length}件では、据え置き{recheckSame}件・値下がり{recheckDown}件・値上がり{recheckUp}件でした（FF7 リバースのSwitch 2版は3,000円から2,500円、FF7 リメイク インターグレードのPS5版は2,300円から2,000円に下がっています）。ゲオの宅配買取は、公式サイトが2026年12月19日20時55分からサーバーメンテナンスで閲覧できないため、再確認できていません。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead>
+                <tr><th>タイトル</th><th>機種</th><th>駿河屋（11月17日）</th><th>駿河屋（{RECHECKED}）</th></tr>
+              </thead>
+              <tbody>
+                {recheckRows.map((r) => (
+                  <tr key={`rc-${r.title}-${r.platform}`}>
+                    <td className="font-bold text-sm">{r.title}</td>
+                    <td className="text-sm whitespace-nowrap">{r.platform}</td>
+                    <td className="text-sm whitespace-nowrap">{fmt(r.prev)}</td>
+                    <td className="text-sm whitespace-nowrap font-bold">{fmt(r.now)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <h3 className="font-bold mt-6 mb-3" style={{ color: 'var(--color-deep-blue)' }}>11月17日の表に無かったタイトル（{RECHECKED}確認）</h3>
+          <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
+            FF レゾナンスは、ブックオフの店頭の高価買取リスト（2026年12月17日更新）でSwitch版・Switch 2版とも4,800円と、駿河屋（3,800円・3,600円）より高く掲載されていました。FFタクティクス イヴァリース クロニクルズは、駿河屋の買取検索ではデラックスエディションのみ表示されました。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead>
+                <tr><th>タイトル</th><th>機種</th><th>駿河屋</th><th>ブックオフ（店頭）</th></tr>
+              </thead>
+              <tbody>
+                {addedRows.map((r) => (
+                  <tr key={`ad-${r.title}-${r.platform}`}>
+                    <td className="font-bold text-sm">{r.title}</td>
+                    <td className="text-sm whitespace-nowrap">{r.platform}</td>
+                    <td className="text-sm whitespace-nowrap">{r.surugaya.toLocaleString()}円</td>
+                    <td className="text-sm whitespace-nowrap">{r.bookoff !== null ? `${r.bookoff.toLocaleString()}円` : 'リストに掲載なし'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：駿河屋公式の買取検索（{RECHECKED}閲覧・美品／未開封の上乗せ前の表示価格。「見積」は「メールにてお見積」表示）、ブックオフ公式「ゲームの高価買取情報」（bookoff.co.jp/selllist/game/・{RECHECKED}閲覧）。11月17日の表にあり今回の検索で特定できなかった商品（FF7 リバース コレクターズエディション、FF7 リメイク インターグレードのSwitch 2版など）は掲載していません。FF15は、今回の駿河屋の検索で通常版を特定できませんでした。</p>
+        </section>
+
         <section className="mb-12">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />比較の結果について</h2>
           <div className="glass-card p-5 space-y-3">

@@ -122,7 +122,7 @@ export default function GeoTakuhaiGuidePage() {
           </div>
 
           <div className="rounded-lg p-4 mb-6 text-sm leading-relaxed" style={{ background: 'rgba(52,211,153,0.10)', border: '1px solid rgba(52,211,153,0.45)', color: '#D1FAE5' }}>
-            <p>ゲオの宅配買取は、不正アクセスへの対応により2026年10月17日21時から停止していましたが、10月29日に再開しています。その後、2026年11月18日（水）22時から11月19日（木）10時（予定）のシステムメンテナンスで査定金額の承認受付と振込が停止され、11月19日からは新規の買取申込の受付も停止されました（終了時期は未定）。11月22日の確認では公式サイトの通常のページが表示されていますが、再開のお知らせは確認できていません（ページ上部の案内をご覧ください）。</p>
+            <p>ゲオの宅配買取は、不正アクセスへの対応により2026年10月17日21時から停止していましたが、10月29日に再開しています。その後、2026年11月18日（水）22時から11月19日（木）10時（予定）のシステムメンテナンスで査定金額の承認受付と振込が停止され、11月19日からは新規の買取申込の受付も停止されました（終了時期は未定）。11月22日の確認では公式サイトの通常のページが表示されていましたが、12月20日の確認では再びサーバーメンテナンスの案内（2026年12月19日20時55分から終了時期未定・全ページの閲覧/利用を停止）が表示されています（ページ上部の案内をご覧ください）。</p>
             <p className="text-xs mt-2">出典：ゲオの買取 おしらせ「<a href="https://buy.geo-online.co.jp/announce_detail/?announce_id=339" target="_blank" rel="noopener noreferrer nofollow" className="underline">緊急メンテナンス終了・サービス再開のお知らせ</a>」（2026年10月29日）・「<a href="https://buy.geo-online.co.jp/announce_detail/?announce_id=342" target="_blank" rel="noopener noreferrer nofollow" className="underline">メンテナンスに伴うサービス一時停止のお知らせ</a>」（2026年11月12日）、{CHECKED}確認。<a href="https://2nd-rtl.com/news/82093/" target="_blank" rel="noopener noreferrer nofollow" className="underline">株式会社セカンドリテイリング「当社グループWEBサイト・アプリの再開状況について」</a>（2026年10月30日9時更新・同日確認）。</p>
           </div>
           <div className="flex flex-wrap gap-3">
