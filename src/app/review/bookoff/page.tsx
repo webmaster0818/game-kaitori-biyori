@@ -49,7 +49,7 @@ const faqs = [
 export default function BookoffReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ブックオフの口コミ・評判｜全国最大手リサイクルショップのゲーム買取", "datePublished": "2026-03-15", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ブックオフの口コミ・評判｜全国最大手リサイクルショップのゲーム買取", "datePublished": "2026-03-15", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ブックオフ' }]} />
 
       {/* Hero */}
@@ -125,6 +125,31 @@ export default function BookoffReviewPage() {
             </div>
           </div>
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックオフ宅配買取「音楽・映像・ゲーム」の「お送りいただけないもの」「よくある質問」（sell.bookoff.co.jp/online/category/soft）、宅配買取サービス買取規約 第5条・第6条・第9条（sell.bookoff.co.jp/online/policies/terms）、買取価格検索の注記（sell.bookoff.co.jp/online/price/keyword）。いずれも2026年11月16日確認。査定額に納得できない可能性がある場合は、「あんしん返送」を選んで申し込むことをおすすめします。</p>
+        </section>
+
+        {/* 同じソフトでの価格比較（実測） */}
+        <section className="mb-12">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ブックオフの買取は本当に安いのか（同じソフトで比較・2026年12月20日実測）</h2>
+          <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
+            当サイトは、ブックオフ公式「ゲームの高価買取情報」（店舗買取価格・最終更新日 2026年12月17日表記）に載っているSwitch／Switch 2ソフトを、駿河屋の公式買取検索とJANコードで照合しました。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="comparison-table">
+              <thead>
+                <tr><th>比較</th><th>結果</th></tr>
+              </thead>
+              <tbody>
+                <tr><td className="text-sm font-bold">同じソフト32本（12月20日）</td><td className="text-sm">駿河屋が高い 18本／ブックオフが高い 11本／同額 3本</td></tr>
+                <tr><td className="text-sm font-bold">ブックオフが高かった例</td><td className="text-sm">ファイナルファンタジー レゾナンス（Switch 2）ブックオフ4,800円・駿河屋3,600円／リズム天国 ミラクルスターズ（Switch）4,300円・3,800円</td></tr>
+                <tr><td className="text-sm font-bold">駿河屋が高かった例</td><td className="text-sm">マリオカート ワールド（Switch 2）ブックオフ3,500円・駿河屋5,000円／ドンキーコング バナンザ（Switch 2）3,000円・4,500円</td></tr>
+                <tr><td className="text-sm font-bold">ゲオとの比較（11月19日・36本）</td><td className="text-sm">ゲオが高い 23本／同額 10本／ブックオフが高い 3本</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm mb-2" style={{ color: 'var(--color-text-light)' }}>
+            同じソフトでも、ブックオフが最も高いものと他社が高いものがあり、「どのソフトでも安い」とはいえません。一方で、比べた範囲では他社のほうが高いソフトが多かったため、高価買取リストに載っている人気ソフトは、売る前に他社の価格も確認することをおすすめします。ソフトごとの一覧は<Link href="/software/high-value/#latest" style={{ color: 'var(--color-electric-green)' }}>ゲームソフトの買取価格ランキング</Link>に掲載しています。
+          </p>
+          <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>出典：ブックオフ公式「ゲームの高価買取情報」（bookoff.co.jp/selllist/game/）、駿河屋公式 買取検索（JANコードで照合・通常版）、いずれも2026年12月20日確認。ゲオは公式「Switch／Switch2の高価買取品」（2026年11月19日確認）。いずれも完品前提の掲載価格で、ブックオフの掲載価格は店舗買取の価格です（宅配買取の価格とは異なります）。</p>
         </section>
 
         {/* Features */}
