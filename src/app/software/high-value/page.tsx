@@ -8,14 +8,14 @@ const SURVEY_DATE_LABEL = '2026年11月19日';
 const PREV_SURVEY_DATE_LABEL = '2026年10月15日';
 
 export const metadata: Metadata = {
-  title: 'ゲームソフトの買取価格ランキング｜高く売れるソフトをブックオフ・ゲオ・駿河屋の公式価格で比較【2026年11月】',
+  title: 'ゲームソフトの買取価格ランキング【2026年12月】高く売れるソフトをブックオフ・ゲオ・駿河屋の公式価格で比較',
   description:
-    '2026年11月19日にブックオフ・ゲオ・駿河屋の公式サイトで確認したゲームソフトの買取価格を、ランキング形式で比較しています。ブックオフとゲオの高価買取リストに共通して掲載された36本では、最高値の店は駿河屋が22本・ゲオが19本・ブックオフが6本（同額を含む）で、3社の差は最大1,800円でした。',
+    '2026年12月20日にブックオフ（12月17日更新の高価買取リスト）と駿河屋の公式買取価格を再確認しました。同じソフト32本では駿河屋が高いものが18本、ブックオフが高いものが11本でした。ゲオは11月19日確認の価格を併記しています。',
   keywords: ['ゲームソフト 買取', 'ゲームソフト 買取価格', 'ゲームソフト 高く売れる', 'ゲームソフト 買取 ランキング', '高価買取 ゲーム ランキング', 'ゲームソフト 買取相場'],
   openGraph: {
     images: ['/og.png'],
-    title: 'ゲームソフトの買取価格ランキング【2026年11月】ブックオフ・ゲオ・駿河屋の公式価格で比較',
-    description: 'ブックオフ・ゲオ・駿河屋の公式買取価格を2026年11月19日に確認し、同一ソフト36本を3社で比較しています。どの店で売ると高いか、高く売れるソフトはどれかを実測データでご紹介します。',
+    title: 'ゲームソフトの買取価格ランキング【2026年12月】ブックオフ・ゲオ・駿河屋の公式価格で比較',
+    description: 'ブックオフと駿河屋の公式買取価格を2026年12月20日に再確認し、11月19日の3社比較（ゲオを含む36本）からの変化をご紹介します。',
     type: 'article',
     locale: 'ja_JP',
     siteName: 'ゲーム買取びより',
@@ -70,6 +70,80 @@ const threeStoreCompare = [
   { title: '桃太郎電鉄 ～昭和 平成 令和も定番！～', platform: 'Switch', bookoff: 2000, geo: 2500, surugaya: 2000 },
   { title: 'ドラゴンクエストVII Reimagined', platform: 'Switch', bookoff: 2000, geo: 2500, surugaya: 1900 },
 ];
+
+// ---- 2026-12-20 再確認（ブックオフ・駿河屋） ----
+// ブックオフ: 同じ高価買取情報ページ（index〜index_6.html・全110件・「最終更新日 2026年12月17日」表記）を12/20に取得。index_7.html は2025年4月24日表記の旧ページのため不使用
+// 駿河屋: 公式買取検索をブックオフ掲載のJANコードで12/20に照合（ブックオフのリストから外れた3本は品名で検索し、通常版の行を採用）
+// ゲオ: geo-online.co.jp/store_info/buy/ は12/20に当サイトの環境から閲覧できなかった（403）ため、11/19確認の値を参考として併記
+const LATEST_DATE_LABEL = '2026年12月20日';
+const BOOKOFF_LIST_UPDATED = '2026年12月17日';
+const latestCompare: { title: string; platform: string; bo11: number; bo12: number | null; sg11: number; sg12: number | null; geo11: number }[] = [
+  { title: 'KINGDOM HEARTS Collection ［I～III］', platform: 'Switch 2', bo11: 6500, bo12: 6500, sg11: 5700, sg12: 6200, geo11: 6500 },
+  { title: 'ゼルダの伝説 時のオカリナ', platform: 'Switch 2', bo11: 5800, bo12: 4800, sg11: 6000, sg12: 4500, geo11: 5500 },
+  { title: 'ダービースタリオン2', platform: 'Switch 2', bo11: 5000, bo12: 4500, sg11: 4900, sg12: 4900, geo11: 5000 },
+  { title: 'ファイアーエムブレム 万紫千紅（通常版）', platform: 'Switch 2', bo11: 5000, bo12: 5000, sg11: 4700, sg12: 4700, geo11: 5000 },
+  { title: 'ファイナルファンタジー レゾナンス', platform: 'Switch 2', bo11: 4500, bo12: 4800, sg11: 4500, sg12: 3600, geo11: 4500 },
+  { title: 'ゼルダの伝説 ティアーズ オブ ザ キングダム Nintendo Switch 2 Edition', platform: 'Switch 2', bo11: 4500, bo12: 4800, sg11: 4900, sg12: 4500, geo11: 4500 },
+  { title: 'ゼルダの伝説 ブレス オブ ザ ワイルド Nintendo Switch 2 Edition', platform: 'Switch 2', bo11: 4500, bo12: 4500, sg11: 4700, sg12: 4700, geo11: 4500 },
+  { title: '真・三國無双 ORIGINS', platform: 'Switch 2', bo11: 4000, bo12: 3000, sg11: 4800, sg12: 4000, geo11: 4500 },
+  { title: '空の軌跡 the 2nd（通常版）', platform: 'Switch 2', bo11: 4000, bo12: 4000, sg11: 4500, sg12: 3500, geo11: 4500 },
+  { title: 'ゼルダ無双 封印戦記（通常版）', platform: 'Switch 2', bo11: 3500, bo12: 3500, sg11: 4000, sg12: 4200, geo11: 3500 },
+  { title: 'ドンキーコング バナンザ', platform: 'Switch 2', bo11: 3500, bo12: 3000, sg11: 4500, sg12: 4500, geo11: 3500 },
+  { title: 'Nintendo Switch Sports Resort', platform: 'Switch 2', bo11: 3500, bo12: 3800, sg11: 3800, sg12: 3800, geo11: 3500 },
+  { title: '星のカービィ ディスカバリー Nintendo Switch 2 Edition + スターリーワールド', platform: 'Switch 2', bo11: 3500, bo12: 3500, sg11: 4500, sg12: 4800, geo11: 4000 },
+  { title: 'マリオカート ワールド', platform: 'Switch 2', bo11: 3500, bo12: 3500, sg11: 5300, sg12: 5000, geo11: 4000 },
+  { title: 'スーパーマリオブラザーズ ワンダー Nintendo Switch 2 Edition ＋ みんなでリンリンパーク', platform: 'Switch 2', bo11: 3000, bo12: 3000, sg11: 4000, sg12: 4500, geo11: 3500 },
+  { title: 'スターフォックス', platform: 'Switch 2', bo11: 3000, bo12: 3000, sg11: 2200, sg12: 2200, geo11: 3000 },
+  { title: 'バイオハザード レクイエム（通常版）', platform: 'Switch 2', bo11: 3000, bo12: 3000, sg11: 3300, sg12: null, geo11: 3500 },
+  { title: 'ぽこ あ ポケモン', platform: 'Switch 2', bo11: 3000, bo12: 3500, sg11: 4000, sg12: 4000, geo11: 3500 },
+  { title: 'マリオテニス フィーバー', platform: 'Switch 2', bo11: 3000, bo12: 3000, sg11: 4000, sg12: 4000, geo11: 3500 },
+  { title: 'あつまれ どうぶつの森 Nintendo Switch 2 Edition', platform: 'Switch 2', bo11: 2500, bo12: 3000, sg11: 2700, sg12: 2700, geo11: 3000 },
+  { title: 'プラグマタ（通常版）', platform: 'Switch 2', bo11: 2500, bo12: 2000, sg11: 4200, sg12: 3000, geo11: 3000 },
+  { title: 'ファイナルファンタジー レゾナンス', platform: 'Switch', bo11: 4800, bo12: 4800, sg11: 4500, sg12: 3800, geo11: 4500 },
+  { title: 'ファイアーエムブレム 風花雪月', platform: 'Switch', bo11: 3500, bo12: 3100, sg11: 3800, sg12: 3800, geo11: 4500 },
+  { title: 'ほの暮しの庭', platform: 'Switch', bo11: 3800, bo12: null, sg11: 4000, sg12: 4000, geo11: 4000 },
+  { title: 'トモダチコレクション わくわく生活', platform: 'Switch', bo11: 2800, bo12: 2700, sg11: 3500, sg12: 3500, geo11: 3500 },
+  { title: '大乱闘スマッシュブラザーズ SPECIAL', platform: 'Switch', bo11: 3000, bo12: 3000, sg11: 3000, sg12: 3000, geo11: 3500 },
+  { title: '桃太郎電鉄2 あなたの町も きっとある 東日本編＋西日本編', platform: 'Switch', bo11: 3000, bo12: 1700, sg11: 4000, sg12: 3000, geo11: 3500 },
+  { title: 'リズム天国 ミラクルスターズ', platform: 'Switch', bo11: 3300, bo12: 4300, sg11: 3800, sg12: 3800, geo11: 3000 },
+  { title: 'スプラトゥーン3', platform: 'Switch', bo11: 2400, bo12: 2700, sg11: 2500, sg12: 2500, geo11: 3000 },
+  { title: 'スーパー マリオパーティ ジャンボリー', platform: 'Switch', bo11: 2700, bo12: 2500, sg11: 3000, sg12: 3300, geo11: 3000 },
+  { title: 'ゼルダの伝説 ブレス オブ ザ ワイルド', platform: 'Switch', bo11: 2700, bo12: 2800, sg11: 3000, sg12: 3000, geo11: 3000 },
+  { title: '世界のアソビ大全51', platform: 'Switch', bo11: 1800, bo12: 2000, sg11: 1900, sg12: 2200, geo11: 2500 },
+  { title: 'がんばれゴエモン大集合！', platform: 'Switch', bo11: 2400, bo12: null, sg11: 2400, sg12: 2400, geo11: 2500 },
+  { title: 'スーパーマリオギャラクシー ＋ スーパーマリオギャラクシー 2', platform: 'Switch', bo11: 2000, bo12: null, sg11: 2900, sg12: 2900, geo11: 2500 },
+  { title: '桃太郎電鉄 ～昭和 平成 令和も定番！～', platform: 'Switch', bo11: 2000, bo12: 2000, sg11: 2000, sg12: 2000, geo11: 2500 },
+  { title: 'ドラゴンクエストVII Reimagined', platform: 'Switch', bo11: 2000, bo12: 2400, sg11: 1900, sg12: 2500, geo11: 2500 },
+];
+// ブックオフの高価買取リスト（12/17更新）で3,500円以上のうち、11月19日の当ページに掲載していなかったソフト（駿河屋はJANコードで照合・null=買取検索に掲載なし）
+const newInList: { title: string; platform: string; bookoff: number; surugaya: number | null }[] = [
+  { title: 'ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ', platform: 'Switch', bookoff: 5800, surugaya: 5000 },
+  { title: '進撃の巨人3（通常版）', platform: 'Switch 2', bookoff: 5500, surugaya: 5000 },
+  { title: 'ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ', platform: 'Switch 2', bookoff: 5500, surugaya: 5000 },
+  { title: 'ゼノブレイド3 Nintendo Switch 2 Edition', platform: 'Switch 2', bookoff: 4500, surugaya: 5000 },
+  { title: 'レイトン教授と蒸気の新世界', platform: 'Switch 2', bookoff: 4500, surugaya: 4200 },
+  { title: '妖怪ウォッチバスターズ 赤猫団', platform: '3DS', bookoff: 4000, surugaya: 5200 },
+  { title: 'レイトン教授と蒸気の新世界', platform: 'Switch', bookoff: 3600, surugaya: 4200 },
+  { title: 'スーパー マリオパーティ ジャンボリー Nintendo Switch 2 Edition ＋ ジャンボリーTV', platform: 'Switch 2', bookoff: 3500, surugaya: 5000 },
+  { title: 'FINAL FANTASY X／X-2 HD Remaster', platform: 'Switch 2', bookoff: 3500, surugaya: 4000 },
+  { title: 'ゼルダの伝説 スカイウォードソード HD', platform: 'Switch', bookoff: 3500, surugaya: 4000 },
+  { title: 'イナズマイレブン 英雄たちのヴィクトリーロード Nintendo Switch 2 Edition', platform: 'Switch 2', bookoff: 3500, surugaya: 3800 },
+  { title: '真・三國無双2 with 猛将伝 Remastered（通常版）', platform: 'Switch 2', bookoff: 3500, surugaya: 3500 },
+  { title: 'ペルソナ3 リロード', platform: 'Switch 2', bookoff: 3500, surugaya: 3500 },
+  { title: '鬼武者 Way of the Sword（通常版）', platform: 'Switch 2', bookoff: 3500, surugaya: null },
+];
+const latestRanked = [...latestCompare].sort((a, b) => Math.max(b.bo12 ?? 0, b.sg12 ?? 0) - Math.max(a.bo12 ?? 0, a.sg12 ?? 0));
+const latestBoth = latestCompare.filter((r) => r.bo12 !== null && r.sg12 !== null);
+const latestSgHigher = latestBoth.filter((r) => (r.sg12 as number) > (r.bo12 as number)).length;
+const latestBoHigher = latestBoth.filter((r) => (r.bo12 as number) > (r.sg12 as number)).length;
+const latestSame = latestBoth.length - latestSgHigher - latestBoHigher;
+const boListed = latestCompare.filter((r) => r.bo12 !== null);
+const boDown = boListed.filter((r) => (r.bo12 as number) < r.bo11).length;
+const boUp = boListed.filter((r) => (r.bo12 as number) > r.bo11).length;
+const sgListed = latestCompare.filter((r) => r.sg12 !== null);
+const sgDown = sgListed.filter((r) => (r.sg12 as number) < r.sg11).length;
+const sgUp = sgListed.filter((r) => (r.sg12 as number) > r.sg11).length;
+const diffText = (now: number | null, prev: number) => (now === null ? '' : now === prev ? '（据え置き）' : `（${now > prev ? '+' : '−'}${Math.abs(now - prev).toLocaleString()}）`);
 
 type StoreCol = 'bookoff' | 'geo' | 'surugaya';
 const STORE_NAME: Record<StoreCol, string> = { bookoff: 'ブックオフ', geo: 'ゲオ', surugaya: '駿河屋' };
@@ -207,8 +281,8 @@ const tips = [
 
 const faqs = [
   { q: 'ゲームソフトはどこで売るのが一番高いですか？', a: `ソフトによって異なります。当サイトが${SURVEY_DATE_LABEL}に、ブックオフとゲオの両方の高価買取リストに掲載されていたSwitch／Switch 2ソフト${totalCompared}本を3社の公式価格で比べたところ、最高値（同額を含む）は駿河屋が${winCount('surugaya')}本、ゲオが${winCount('geo')}本、ブックオフが${winCount('bookoff')}本でした。3社の差は最大${yen(maxGapRow.gap)}（${maxGapRow.title}）です。売却の直前に、各社の公式ページで価格をご確認ください。` },
-  { q: '現在高く売れるゲームソフトは何ですか？', a: `${SURVEY_DATE_LABEL}の確認では、通常版ソフトではSwitch 2の「KINGDOM HEARTS Collection ［I～III］」（ブックオフ・ゲオとも6,500円）、Switchの「ファイナルファンタジータクティクス イヴァリース クロニクルズ」（ゲオ6,500円）、Switch 2の「ゼルダの伝説 時のオカリナ」（駿河屋6,000円）、DSの「ポケットモンスター ハートゴールド」「ソウルシルバー」（ブックオフ各6,000円）が高値でした。限定版では、駿河屋で「ロックマン&ロックマンX 5in1 スペシャルBOX」が48,000円で掲載されています。` },
-  { q: '買取価格はどのくらいの頻度で変わりますか？', a: `ブックオフの高価買取情報ページには「最終更新日 2026年11月19日」と表記されており、「買取価格は予告なく変更する場合があります」と記載されています。当サイトの${PREV_SURVEY_DATE_LABEL}と${SURVEY_DATE_LABEL}の比較では、ブックオフの「ポケットモンスター ハートゴールド」が8,400円から6,000円に下がるなど、約1か月で数百〜数千円の変動がありました。ゲオのリストには更新日の表記がありません。` },
+  { q: '現在高く売れるゲームソフトは何ですか？', a: `${LATEST_DATE_LABEL}の再確認では、ブックオフの高価買取リスト（12月17日更新）の最高額は「KINGDOM HEARTS Collection ［I～III］」（Switch 2・6,500円。駿河屋は6,200円）、次いで12月3日発売の「ドラゴンクエストモンスターズ4」Switch版（ブックオフ5,800円・駿河屋5,000円）でした。${SURVEY_DATE_LABEL}の確認では、通常版ソフトではSwitch 2の「KINGDOM HEARTS Collection ［I～III］」（ブックオフ・ゲオとも6,500円）、Switchの「ファイナルファンタジータクティクス イヴァリース クロニクルズ」（ゲオ6,500円）、Switch 2の「ゼルダの伝説 時のオカリナ」（駿河屋6,000円）、DSの「ポケットモンスター ハートゴールド」「ソウルシルバー」（ブックオフ各6,000円）が高値でした。限定版では、駿河屋で「ロックマン&ロックマンX 5in1 スペシャルBOX」が48,000円で掲載されています。` },
+  { q: '買取価格はどのくらいの頻度で変わりますか？', a: `ブックオフの高価買取情報ページの「最終更新日」表記は、11月19日の確認時が2026年11月19日、12月20日の確認時が2026年12月17日でした。「買取価格は予告なく変更する場合があります」と記載されています。当サイトの${PREV_SURVEY_DATE_LABEL}と${SURVEY_DATE_LABEL}の比較では、ブックオフの「ポケットモンスター ハートゴールド」が8,400円から6,000円に下がるなど、約1か月で数百〜数千円の変動がありました。ゲオのリストには更新日の表記がありません。` },
   { q: '掲載されている買取価格で必ず売れますか？', a: '掲載価格は目安です。ブックオフは「店舗により買取価格は異なります」と記載しており、掲載価格はブックオフ店舗での価格で、公式オンラインストアの買取価格とは異なるとしています。ゲオの価格は店頭参考買取価格で、傷や汚れ、付属品の欠品があると減額またはジャンク品扱いになる場合があります。' },
   { q: '大量のゲームをまとめて売りたい場合はどうすればいいですか？', a: `宅配買取の利用が便利です。駿河屋のあんしん買取は、お見積価格が3,000円以上の場合に送料無料（指定業者の着払い）となります（1箱あたりの買取金額が1,500円未満の場合は送料を請求する場合があるとしています）。カイトリワールドは査定結果が3,000円以上で送料無料、梱包用ダンボールは合計10箱まで無料で届けるとしています（いずれも${SURVEY_DATE_LABEL}に公式サイトで確認）。` },
 ];
@@ -216,7 +290,7 @@ const faqs = [
 export default function HighValueSoftwarePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲームソフトの買取価格ランキング｜高く売れるソフトをブックオフ・ゲオ・駿河屋の公式価格で比較【2026年11月】", "datePublished": "2026-05-19", "dateModified": "2026-11-19", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲームソフトの買取価格ランキング【2026年12月】高く売れるソフトをブックオフ・ゲオ・駿河屋の公式価格で比較", "datePublished": "2026-05-19", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'ソフト別', href: '/' }, { name: 'ゲームソフトの買取価格ランキング' }]} />
 
       {/* Hero */}
@@ -224,10 +298,10 @@ export default function HighValueSoftwarePage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(245,158,11,0.2)', color: '#F59E0B' }}>買取価格ランキング</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
-            ゲームソフトの買取価格ランキング【2026年11月】ブックオフ・ゲオ・駿河屋の公式価格で比較
+            ゲームソフトの買取価格ランキング【2026年12月】ブックオフ・ゲオ・駿河屋の公式価格で比較
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            ブックオフ・ゲオ・駿河屋が公式サイトで公開しているゲームソフトの買取価格を{SURVEY_DATE_LABEL}に確認し、同じソフトを3社で比較しました。高く売れるソフトのランキングと、どの店で売ると高いかを、確認した価格のみで掲載しています。
+            ブックオフ・ゲオ・駿河屋が公式サイトで公開しているゲームソフトの買取価格を{SURVEY_DATE_LABEL}に確認し、同じソフトを3社で比較しました。{LATEST_DATE_LABEL}にはブックオフと駿河屋の価格を再確認し、<a href="#latest" className="underline font-bold" style={{ color: '#FFFFFF' }}>最新の価格と11月19日からの変化</a>を追加しています。高く売れるソフトのランキングと、どの店で売ると高いかを、確認した価格のみで掲載しています。
           </p>
           <p className="text-sm leading-relaxed mb-4" style={{ color: '#E2E8F0' }}>
             このページは「どのソフトがいくらで売れるか」をタイトル単位で扱っています。買取店の選び方（送料・振込日数・口コミを含めた比較）は、<Link href="/" className="underline font-bold" style={{ color: '#FFFFFF' }}>ゲーム買取おすすめランキング（トップページ）</Link>でご確認ください。
@@ -238,7 +312,7 @@ export default function HighValueSoftwarePage() {
           <p className="text-sm leading-relaxed mb-4" style={{ color: '#E2E8F0' }}>
             ゲオの買取価格表をお探しの方へ：ゲオの宅配買取「買取価格検索」で確認した機種別の高い順と本体の価格は、<Link href="/review/geo-price-list/" className="underline font-bold" style={{ color: '#FFFFFF' }}>ゲオのゲーム買取価格表</Link>にまとめています。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終確認日: {SURVEY_DATE_LABEL}（ブックオフ・ゲオ・駿河屋の公式ページ）</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終確認日: {LATEST_DATE_LABEL}（ブックオフ・駿河屋の公式ページ）／ゲオは{SURVEY_DATE_LABEL}</p>
           <div className="flex flex-wrap gap-3 mt-4">
             <Link href="/" className="btn-primary py-2.5 px-6">
               おすすめ買取サービスを見る
@@ -248,6 +322,54 @@ export default function HighValueSoftwarePage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        {/* 12月20日の再確認 */}
+        <section id="latest" className="mb-12">
+          <h2 className="section-heading mb-2"><span className="section-heading-bar" />{LATEST_DATE_LABEL}の再確認：ブックオフと駿河屋の最新買取価格（同じ{latestCompare.length}本）</h2>
+          <ul className="text-sm space-y-2 list-disc pl-5 mb-4" style={{ color: 'var(--color-text)' }}>
+            <li>両社とも価格を確認できた<strong>{latestBoth.length}本</strong>では、駿河屋が高いソフトが<strong>{latestSgHigher}本</strong>、ブックオフが高いソフトが<strong>{latestBoHigher}本</strong>、同額が{latestSame}本でした。</li>
+            <li>11月19日と比べると、ブックオフは値上がり{boUp}本・値下がり{boDown}本（リストに残った{boListed.length}本中）、駿河屋は値上がり{sgUp}本・値下がり{sgDown}本（{sgListed.length}本中）でした。ゼルダの伝説 時のオカリナ（Switch 2）はブックオフ5,800円→4,800円・駿河屋6,000円→4,500円、桃太郎電鉄2（Switch）はブックオフ3,000円→1,700円に下がっています。</li>
+            <li>ゲオの店頭参考買取価格のページは{LATEST_DATE_LABEL}に当サイトの環境から閲覧できなかったため、ゲオの欄は11月19日に確認した価格です（最新の価格ではありません）。</li>
+          </ul>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead>
+                <tr><th>タイトル</th><th>ブックオフ（{BOOKOFF_LIST_UPDATED}更新）</th><th>駿河屋（{LATEST_DATE_LABEL}）</th><th>ゲオ（11月19日・参考）</th></tr>
+              </thead>
+              <tbody>
+                {latestRanked.map((r) => (
+                  <tr key={`latest-${r.title}-${r.platform}`}>
+                    <td className="font-bold text-sm">{r.title}<span className="text-xs font-normal ml-1" style={{ color: 'var(--color-text-light)' }}>({r.platform})</span></td>
+                    <td className="text-sm">{r.bo12 !== null ? yen(r.bo12) : 'リスト掲載なし'}<span className="text-xs ml-1" style={{ color: 'var(--color-text-light)' }}>{diffText(r.bo12, r.bo11)}</span></td>
+                    <td className="text-sm">{r.sg12 !== null ? yen(r.sg12) : '買取検索に掲載なし'}<span className="text-xs ml-1" style={{ color: 'var(--color-text-light)' }}>{diffText(r.sg12, r.sg11)}</span></td>
+                    <td className="text-sm" style={{ color: 'var(--color-text-light)' }}>{yen(r.geo11)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>（　）内は11月19日の当サイト確認値からの増減です。出典：ブックオフ公式「ゲームの高価買取情報」（bookoff.co.jp/selllist/game/・全110件・最終更新日 {BOOKOFF_LIST_UPDATED}表記・店舗買取価格・{LATEST_DATE_LABEL}確認）、駿河屋公式 買取検索（JANコードで照合・通常版の行・{LATEST_DATE_LABEL}確認）。いずれも完品前提の掲載価格で、店舗・状態・在庫により変わります。並び順はブックオフと駿河屋の高い方の価格順です。</p>
+
+          <h3 className="text-base md:text-lg font-extrabold mt-8 mb-3" style={{ color: 'var(--color-deep-blue)' }}>ブックオフの高価買取リストに新たに載ったソフト（3,500円以上・{BOOKOFF_LIST_UPDATED}更新分）</h3>
+          <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>12月3日発売のドラゴンクエストモンスターズ4は、ブックオフではSwitch版（5,800円）がSwitch 2版（5,500円）より高く、駿河屋は両機種とも5,000円でした。</p>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead>
+                <tr><th>タイトル</th><th>ブックオフ</th><th>駿河屋（{LATEST_DATE_LABEL}）</th></tr>
+              </thead>
+              <tbody>
+                {newInList.map((r) => (
+                  <tr key={`new-${r.title}-${r.platform}`}>
+                    <td className="font-bold text-sm">{r.title}<span className="text-xs font-normal ml-1" style={{ color: 'var(--color-text-light)' }}>({r.platform})</span></td>
+                    <td className={`text-sm${r.surugaya === null || r.bookoff >= r.surugaya ? ' font-bold' : ''}`}>{yen(r.bookoff)}</td>
+                    <td className={`text-sm${r.surugaya !== null && r.surugaya >= r.bookoff ? ' font-bold' : ''}`}>{r.surugaya !== null ? yen(r.surugaya) : '買取検索に掲載なし'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>※以下の「どこで売るのが高いか」「3社比較ランキング」などの節は、3社を同じ日にそろえて比べた11月19日の確認結果です。</p>
+        </section>
+
         {/* どこで売るのが高いか */}
         <section className="mb-12 glass-card p-6" style={{ borderLeft: '4px solid var(--color-electric-green)' }}>
           <h2 className="text-lg md:text-xl font-extrabold mb-3" style={{ color: 'var(--color-deep-blue)' }}>ゲームソフトはどこで売るのが高いか（{SURVEY_DATE_LABEL}の比較結果）</h2>
