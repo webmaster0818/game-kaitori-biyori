@@ -6,11 +6,13 @@ import KaitoriWorldCta from '@/components/KaitoriWorldCta';
 
 // 公式サイト・第三者サイト・駿河屋の確認日（このページの数値はすべてこの日に確認）
 const CHECKED = '2026年10月21日';
+// 駿河屋の価格・口コミ件数・キャンペーン期間の再確認日
+const RECHECKED = '2026年12月20日';
 
 export const metadata: Metadata = {
-  title: '買取ウリエルの評判・口コミはやばい？公式の声274件とヒカカク3件の内容・出張買取の費用とエリア【2026年11月】',
+  title: '買取ウリエルの評判・口コミはやばい？公式の声279件とヒカカク3件の内容・出張買取の費用とエリア【2026年12月】',
   description:
-    '買取ウリエルの口コミを、公式「お客様の声」274件（ゲーム3件）とヒカカク3件の内容で確認しています（2026年11月11日再確認）。出張料・査定料・キャンセル料は無料、ゲームの買取は1都3県が対象で、宅配買取はありません。「やばい・怪しい」と検索される理由も事実で整理しています。',
+    '買取ウリエルの口コミを、公式「お客様の声」279件（ゲーム3件）とヒカカク3件の内容で確認しています（2026年12月20日再確認）。出張料・査定料・キャンセル料は無料、ゲームの買取は1都3県が対象で、宅配買取はありません。「やばい・怪しい」と検索される理由も事実で整理しています。',
   keywords: ['ウリエル 買取', '買取ウリエル', 'ウリエル 評判', 'ウリエル 口コミ', 'ウリエル ゲーム買取', 'ウリエル 店舗'],
   openGraph: {
     images: ['/og.png'],
@@ -41,19 +43,19 @@ const summary: { label: string; value: string }[] = [
   { label: '価格表', value: 'ゲームの買取価格表は公開されていません（公式の買取事例は2022〜2023年の3件のみ）' },
 ];
 
-// ウリエル公式の買取事例（ゲーム買取ページ掲載）と、駿河屋の買取検索に表示された価格（2026-10-21）
+// ウリエル公式の買取事例（ゲーム買取ページ掲載）と、駿河屋の買取検索に表示された価格（2026-12-20 再確認）
 const hardwareExamples = [
-  { uriel: '初代PlayStation 機器 数点：3,000円（2022年4月4日・東京都港区）', ref: 'プレイステーション本体 SCPH-7000：5,100円／SCPH-9000：6,500円（いずれも本体1台）' },
-  { uriel: 'PlayStation 4 機器 数点：10,500円（2023年6月1日・千葉県千葉市）', ref: 'PS4本体 ジェットブラック 500GB（CUH-2200AB01）：14,000円' },
-  { uriel: 'Nintendo Switch本体と周辺機器 数点：19,000円（2022年2月17日・横浜市）', ref: 'Switch本体 ネオン 2019年8月モデル（HAD-S-KABAH）：12,000円／有機ELモデル ホワイト（HEG-S-KAAAA）：14,000円' },
+  { uriel: '初代PlayStation 機器 数点：3,000円（2022年4月4日・東京都港区）', ref: 'プレイステーション本体 SCPH-7000：5,600円／SCPH-9000：6,500円（いずれも本体1台）' },
+  { uriel: 'PlayStation 4 機器 数点：10,500円（2023年6月1日・千葉県千葉市）', ref: 'PS4本体 ジェットブラック 500GB（CUH-2200AB01）：15,000円' },
+  { uriel: 'Nintendo Switch本体と周辺機器 数点：19,000円（2022年2月17日・横浜市）', ref: 'Switch本体 ネオン 2019年8月モデル（HAD-S-KABAH）：12,000円／有機ELモデル ホワイト（HEG-S-KAAAA）：16,000円' },
 ];
 
-// ウリエル公式が「高値が付きやすい」と挙げるシリーズの代表作（駿河屋 2026-10-21）
+// ウリエル公式が「高値が付きやすい」と挙げるシリーズの代表作（駿河屋 2026-12-20 再確認）
 const softExamples = [
-  { title: 'ゼルダの伝説 ティアーズ オブ ザ キングダム［通常版］', hw: 'Switch', price: '2,500円' },
-  { title: 'ポケットモンスター スカーレット', hw: 'Switch', price: '2,000円' },
+  { title: 'ゼルダの伝説 ティアーズ オブ ザ キングダム［通常版］', hw: 'Switch', price: '3,000円' },
+  { title: 'ポケットモンスター スカーレット', hw: 'Switch', price: '2,200円' },
   { title: 'ドラゴンクエストXI 過ぎ去りし時を求めて S 新価格版', hw: 'Switch', price: '2,200円' },
-  { title: 'ファイナルファンタジーVII リバース［新価格版］', hw: 'PS5', price: '1,800円' },
+  { title: 'ファイナルファンタジーVII リバース［新価格版］', hw: 'PS5', price: '2,000円' },
 ];
 
 const features = [
@@ -77,20 +79,20 @@ const targets = [
 ];
 
 const faqs = [
-  { q: 'ウリエルでゲームを売ると、どのくらいの金額になりますか？', a: 'ウリエルはゲームの買取価格表を公開していないため、事前に金額を確認する方法は出張査定のみです。公式サイトの買取事例は、初代PlayStation機器数点3,000円（2022年）、PS4機器数点10,500円（2023年）、Switch本体と周辺機器数点19,000円（2022年）の3件です。売る前に、駿河屋などゲーム専門店の公開価格を調べておくと、提示額と比べて判断しやすくなります（当サイトが2026年10月21日に確認した価格は本文の表をご覧ください）。' },
+  { q: 'ウリエルでゲームを売ると、どのくらいの金額になりますか？', a: 'ウリエルはゲームの買取価格表を公開していないため、事前に金額を確認する方法は出張査定のみです。公式サイトの買取事例は、初代PlayStation機器数点3,000円（2022年）、PS4機器数点10,500円（2023年）、Switch本体と周辺機器数点19,000円（2022年）の3件です。売る前に、駿河屋などゲーム専門店の公開価格を調べておくと、提示額と比べて判断しやすくなります（当サイトが2026年12月20日に再確認した価格は本文の表をご覧ください）。' },
   { q: 'ゲームの出張買取はどの地域で利用できますか？', a: 'ゲームの買取は東京都・神奈川県・千葉県・埼玉県が対象です（公式ゲーム買取ページのFAQ・2026年10月21日確認）。出張買取全体の対応エリアは関東・中部・近畿・中国・四国・九州（沖縄県を除く）ですが、ゲームは1都3県に限られます。' },
   { q: 'ウリエルに店舗はありますか？', a: '店舗買取は「ウリエル川崎 ラ チッタデッラ店」（神奈川県川崎市川崎区小川町4-1 ラ チッタデッラ内 マッジョーレ2階・11:00〜21:00・最終受付20:00）で行っています。事前の電話予約が必要で、川崎店以外の店舗は準備中と案内されています。店舗の買取品目一覧にゲームの個別表記はないため、ゲームを持ち込む場合は予約時にご確認ください。' },
   { q: '宅配買取はできますか？送料や振込はどうなりますか？', a: '2026年10月21日時点で、公式サイトの買取方法の一覧は出張・催事・店舗の3種類で、宅配買取は掲載されていません。そのため送料・振込のタイミングに関する案内もなく、支払いはその場での現金払いです。宅配で売りたい場合は、宅配買取に対応したゲーム専門店をご検討ください。' },
   { q: '売った後にクーリングオフはできますか？', a: 'ウリエルの公式ページでは、クーリングオフは出張買取のみ適用（店舗買取は対象外）と案内しています。また、特定商取引法施行令第34条で定める物品の具体例（消費者庁）には「家庭用コンピュータゲームに用いられるプログラムを記録した物」が含まれており、ゲームソフトは訪問購入のクーリングオフの対象外です。ゲーム機本体はこの具体例に記載がありませんが、契約前に書面と査定士の説明で扱いをご確認ください。' },
   { q: 'ウリエルは「やばい」「怪しい」のでしょうか？', a: '運営元の株式会社クオーレは、愛知県公安委員会の古物商許可（第542791100800号）を取得し、2011年3月に設立された会社です。出張料・査定料・キャンセル料は無料で、査定額を聞いてから断ることができます。一方、ヒカカクの口コミは3件・総合2.67点と件数が少なく、ゲームに関する投稿はありません。評判を判断する材料が少ないため、提示額は他社の公開価格と比べてから決めることをおすすめします。' },
-  { q: 'キャンペーンは実施されていますか？', a: '公式サイトの上部には「買取価格最大7倍キャンペーン実施中」と表示されていますが、公式キャンペーンページ（2026年12月8日確認）の抽選対象期間は「2026年11月1日〜30日」のままで、12月分の期間は記載されていません。内容は、広告やWebサイトを見て出張買取を申し込み、1回の成約金額が5,000円以上の方から抽選で2名に買取金額を含めて7倍の金額を還元するもので、1回の当選につき上限10万円・クーリングオフを申請した方は対象外です。抽選のため、全員の買取額が上がるものではありません。ゲーム買取ページには「出張査定を選択した方限定で買取価格が20%UP」の記載もありますが、条件や期間の記載がないため、申込み時にご確認ください。' },
+  { q: 'キャンペーンは実施されていますか？', a: '公式サイトの上部には「買取価格最大7倍キャンペーン実施中」と表示されていますが、公式キャンペーンページ（2026年12月20日確認）の抽選対象期間は「2026年12月1日（火）〜2026年12月31日（木）」です。内容は、広告やWebサイトを見て出張買取を申し込み、1回の成約金額が5,000円以上の方から抽選で2名に買取金額を含めて7倍の金額を還元するもので、1回の当選につき上限10万円・クーリングオフを申請した方は対象外です。抽選のため、全員の買取額が上がるものではありません。ゲーム買取ページには「出張査定を選択した方限定で買取価格が20%UP」の記載もありますが、条件や期間の記載がないため、申込み時にご確認ください。' },
   { q: '売る前に準備しておくことはありますか？', a: 'ゲーム機・ソフトのデータ初期化が必要です。公式サイトでは、初期化されていないゲーム機・ソフトは個人情報保護の観点から買取を断ると明記しています。あわせて運転免許証・マイナンバーカードなどの本人確認書類をご用意ください。付属品がなくても買取は可能ですが、揃っている方が高価買取につながりやすいと案内されています。' },
 ];
 
 export default function UrielReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "買取ウリエルの評判・口コミ｜出張買取の対応エリア・費用・ゲーム買取の条件を公式で検証", "datePublished": "2026-03-15", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "買取ウリエルの評判・口コミ｜出張買取の対応エリア・費用・ゲーム買取の条件を公式で検証", "datePublished": "2026-03-15", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: '買取ウリエル' }]} />
 
       {/* Hero */}
@@ -129,9 +131,9 @@ export default function UrielReviewPage() {
             <ul className="text-sm leading-relaxed space-y-1.5" style={{ color: 'var(--color-text-light)' }}>
               <li>・<strong>対象地域</strong>：ゲームの買取は東京・神奈川・千葉・埼玉のみです（出張買取全体は沖縄県を除く関東〜九州）。</li>
               <li>・<strong>買取方法</strong>：出張・催事・店舗（川崎）の3種類です。宅配買取は掲載されていないため、送料や振込の案内はありません。</li>
-              <li>・<strong>口コミ</strong>：ヒカカクの口コミは3件・総合2.67点で、ゲームに関する投稿は0件です。公式サイトのお客様の声274件のうち、ゲームの声は3件です。</li>
+              <li>・<strong>口コミ</strong>：ヒカカクの口コミは3件・総合2.67点で、ゲームに関する投稿は0件です。公式サイトのお客様の声279件（2026年12月20日時点）のうち、ゲームの声は3件です。</li>
               <li>・<strong>クーリングオフ</strong>：出張買取のみ対象です。ゲームソフトは法令上、訪問購入のクーリングオフの対象外です。</li>
-              <li>・<strong>価格</strong>：公式の買取事例は2022〜2023年の3件のみです。専門店の公開価格（{CHECKED}実測）を本文に掲載しています。</li>
+              <li>・<strong>価格</strong>：公式の買取事例は2022〜2023年の3件のみです。専門店の公開価格（{RECHECKED}再確認）を本文に掲載しています。</li>
             </ul>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
               関連：<Link href="/price-index/" style={linkColor}>現在最も高い業者を価格で確認する</Link>／<Link href="/condition-guide/" style={linkColor}>箱なし・傷ありでも売れるか状態別マップで確認する</Link>／<Link href="/compare/hikakaku-vs-uriel/" style={linkColor}>ヒカカク！とウリエルを比較する</Link>
@@ -161,7 +163,7 @@ export default function UrielReviewPage() {
 
         {/* Price examples */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />買取価格の例：ウリエルの公式事例と専門店の公開価格（{CHECKED}実測）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />買取価格の例：ウリエルの公式事例と専門店の公開価格（{RECHECKED}再確認）</h2>
           <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>
             ウリエルはゲームの買取価格表を公開していません。そのため当サイトでは、公式サイトに掲載されている買取事例と、同じ種類のゲーム機について駿河屋の買取検索に表示された価格を並べて掲載しています。出張査定の提示額を判断する際の目安としてご利用ください。
           </p>
@@ -170,7 +172,7 @@ export default function UrielReviewPage() {
               <thead>
                 <tr className="border-b-2" style={{ borderColor: 'rgba(0,0,0,0.1)' }}>
                   <th className="text-left py-2 pr-4" style={thColor}>ウリエル公式の買取事例（買取日・地域）</th>
-                  <th className="text-left py-2" style={thColor}>駿河屋の買取価格（{CHECKED}）</th>
+                  <th className="text-left py-2" style={thColor}>駿河屋の買取価格（{RECHECKED}）</th>
                 </tr>
               </thead>
               <tbody>
@@ -210,14 +212,14 @@ export default function UrielReviewPage() {
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
-              出典：<a href="https://www.suruga-ya.jp/kaitori/kaitori.html" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>駿河屋公式の買取検索</a>（{CHECKED}閲覧）、<a href="https://www.uriel-cuore.co.jp/hobby/game/" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>ウリエル公式 ゲーム買取ページ</a>（同日確認）。ソフト1本あたりの価格は1,800〜2,500円で、点数が少ない場合は出張よりも宅配・店頭の専門店の方が金額を確認しやすい場合があります。価格は日々変動するため目安としてご覧ください。ほかの業者の価格は<Link href="/price-index/" style={linkColor}>買取価格インデックス</Link>に掲載しています。
+              出典：<a href="https://www.suruga-ya.jp/kaitori/kaitori.html" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>駿河屋公式の買取検索</a>（{RECHECKED}閲覧。初回確認は{CHECKED}）、<a href="https://www.uriel-cuore.co.jp/hobby/game/" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>ウリエル公式 ゲーム買取ページ</a>（同日確認）。ソフト1本あたりの価格は2,000〜3,000円で（2026年10月21日時点は1,800〜2,500円）、点数が少ない場合は出張よりも宅配・店頭の専門店の方が金額を確認しやすい場合があります。価格は日々変動するため目安としてご覧ください。ほかの業者の価格は<Link href="/price-index/" style={linkColor}>買取価格インデックス</Link>に掲載しています。
             </p>
           </div>
         </section>
 
         {/* Reviews */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />口コミ・評判：件数と評点（{CHECKED}確認）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />口コミ・評判：件数と評点（{RECHECKED}再確認）</h2>
           <div className="glass-card p-6 overflow-x-auto mb-4">
             <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
               <thead>
@@ -235,13 +237,13 @@ export default function UrielReviewPage() {
                 </tr>
                 <tr>
                   <td className="py-2 pr-4 align-top">ウリエル公式「お客様の声」</td>
-                  <td className="py-2 pr-4 align-top font-bold whitespace-nowrap">274件（ゲーム3件）</td>
-                  <td className="py-2 align-top">全28ページを当サイトで集計。ゲームの声は埼玉県春日部市（30代男性）・横浜市（50代男性）・東京都大田区（60代男性）の3件で、いずれも出張買取です。運営会社が掲載している声である点にご留意ください</td>
+                  <td className="py-2 pr-4 align-top font-bold whitespace-nowrap">279件（ゲーム3件）</td>
+                  <td className="py-2 align-top">全28ページを当サイトで集計（2026年10月21日の274件から5件増加。増えた5件にゲームの声はありません）。ゲームの声は埼玉県春日部市（30代男性）・横浜市（50代男性）・東京都大田区（60代男性）の3件で、いずれも出張買取です。運営会社が掲載している声である点にご留意ください</td>
                 </tr>
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
-              出典：<a href="https://hikakaku.com/company/23566/reviews/" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>ヒカカク！ウリエルのクチコミ一覧</a>、<a href="https://www.uriel-cuore.co.jp/voice/" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>ウリエル公式 お客様の声</a>（いずれも{CHECKED}確認。2026年11月11日に再確認し、ヒカカクは3件・2.67点、公式の声は全28ページのまま変化はありませんでした）。件数・評点は確認日時点のものです。
+              出典：<a href="https://hikakaku.com/company/23566/reviews/" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>ヒカカク！ウリエルのクチコミ一覧</a>、<a href="https://www.uriel-cuore.co.jp/voice/" target="_blank" rel="noopener noreferrer nofollow" style={linkColor}>ウリエル公式 お客様の声</a>（いずれも{CHECKED}に初回確認。{RECHECKED}に再確認し、ヒカカクは3件・2.67点のまま、公式の声は全28ページ・279件でした）。件数・評点は確認日時点のものです。
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
