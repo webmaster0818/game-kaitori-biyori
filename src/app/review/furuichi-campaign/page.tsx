@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = "古本市場の買取キャンペーン｜ソフト3本700円〜15本6,000円UP・PS4買取で5,000円クーポン【2026年12月15日確認】";
@@ -59,6 +60,7 @@ export default function FuruichiCampaignPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：ソフトは15本以上まとめると1本あたりの上乗せが最も大きくなります</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>

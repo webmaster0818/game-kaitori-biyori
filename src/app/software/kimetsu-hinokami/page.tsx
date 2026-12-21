@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = "鬼滅の刃 ヒノカミ血風譚の買取価格｜2のSwitch版3,000円・限定版3,900〜4,000円 ゲオ・駿河屋11商品を比較【2026年12月13日】";
@@ -72,6 +73,7 @@ export default function KimetsuHinokamiPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：2のSwitch版はゲオ、PS版と1作目は駿河屋が高い</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>

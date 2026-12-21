@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = 'ゴーストオブヨーテイの買取価格｜通常版3,000円・Complete Edition 4,000円（ゲオ宅配の最高価格）と同梱版PS5・限定コントローラー【2026年12月9日】';
@@ -70,6 +71,7 @@ export default function GhostOfYoteiPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：通常版3,000円、Complete Editionは1,000円高い4,000円</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>

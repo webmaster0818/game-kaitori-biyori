@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = "コール オブ デューティの買取価格｜MW4（PS5）4,500〜5,000円・旧作は50〜1,600円 ゲオ・駿河屋を比較【2026年12月13日】";
@@ -72,6 +73,7 @@ export default function CallOfDutyPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：高く売れるのは最新作だけ。旧作は駿河屋が高い</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>

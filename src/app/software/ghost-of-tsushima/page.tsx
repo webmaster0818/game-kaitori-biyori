@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = 'ゴーストオブツシマの買取価格｜PS5版2,500円・PS4版800〜1,000円（ゲオ宅配の最高価格）とPS Storeのセール価格を比較【2026年12月9日】';
@@ -71,6 +72,7 @@ export default function GhostOfTsushimaPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：PS5版は2,500円、PS4版は1,000円以下。PS4ディスクはアップグレードの有無を確認してから</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>

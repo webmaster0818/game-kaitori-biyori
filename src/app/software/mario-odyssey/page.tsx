@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = "マリオオデッセイの買取価格｜ソフト2,000〜2,300円・旅のガイドブック付は駿河屋4,000円 ゲオ・駿河屋を比較【2026年12月13日】";
@@ -70,6 +71,7 @@ export default function MarioOdysseyPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：ソフトは駿河屋がやや高く、ガイドブック付は駿河屋が2倍</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>

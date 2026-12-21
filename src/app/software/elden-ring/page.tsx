@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = "エルデンリングの買取価格｜PS5版2,500円・コレクターズエディション最高20,000円 ゲオ・駿河屋13商品を比較【2026年12月13日】";
@@ -74,6 +75,7 @@ export default function EldenRingPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：通常版はゲオ、限定版は駿河屋が高い商品が多い</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>

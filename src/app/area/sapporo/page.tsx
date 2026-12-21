@@ -3,12 +3,12 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 
-const PAGE_TITLE = '札幌のゲーム買取店まとめ｜すすきの・大通・新さっぽろの5店舗を公式情報で比較【2026年11月】';
+const PAGE_TITLE = '札幌のゲーム買取5店舗｜駿河屋（ノルベサ・新札幌DUO）・まんだらけの買取受付時間と年末年始【2026年12月】';
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
   description:
-    '札幌でゲーム買取に対応する5店舗（駿河屋ノルベサ・まんだらけ・ジャングル・ブックオフ南2条・駿河屋新札幌DUO）の所在地、営業時間、買取受付の締切時刻を各社公式で2026年11月17日に確認し、宅配買取との比べ方とあわせて掲載しています。',
+    '札幌でゲーム買取に対応する5店舗（駿河屋ノルベサ・まんだらけ・ジャングル・ブックオフ南2条・駿河屋新札幌DUO）の所在地、営業時間、買取受付の締切時刻を各社公式で2026年12月21日に確認し、年末年始の営業時間とあわせて掲載しています。',
   keywords: ['札幌 ゲーム買取', 'すすきの ゲーム 売る', '大通 ゲーム買取', '新さっぽろ ゲーム買取', 'まんだらけ 札幌', '駿河屋 札幌'],
   openGraph: {
     images: ['/og.png'],
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
 };
 
-const CHECKED = '2026年11月17日';
+const CHECKED = '2026年12月21日';
 
 type Shop = {
   name: string;
@@ -33,7 +33,7 @@ type Shop = {
   url: string;
 };
 
-// すべて各社公式の店舗ページで 2026-11-17 に確認
+// すべて各社公式の店舗ページで 2026-12-21 に確認
 const shops: Shop[] = [
   {
     name: '駿河屋 札幌ノルベサ店',
@@ -96,8 +96,9 @@ const mailIn = [
 ];
 
 const faqs = [
-  { q: '札幌でゲームを売るなら、どのエリアの店舗が便利ですか？', a: '当サイトが公式で確認した5店舗のうち4店舗は、すすきの・狸小路〜大通の徒歩圏（南2条西1丁目〜南3条西5丁目）にあります。ノルベサには駿河屋（1階で買取）とまんだらけ（2階）が同じ建物に入っています。新さっぽろ方面では、駿河屋 新札幌DUO店が駅直結です（各店公式、2026年11月17日確認）。' },
-  { q: '夜に買取に持ち込めますか？', a: '店舗の営業時間と買取受付の締切は異なります。駿河屋 札幌ノルベサ店は営業23:00までですが対面買取査定は19:30まで、まんだらけ 札幌店は買取受付19:30まで、ジャングル 札幌店は閉店1時間前（19:00）まで、駿河屋 新札幌DUO店は20:30までです（各店公式、2026年11月17日確認）。' },
+  { q: '駿河屋の札幌の店舗は何時まで買取を受け付けていますか？', a: 'すすきのの札幌ノルベサ店は対面買取査定が19:30まで（以降の持ち込みは後日査定）、新札幌DUO店は20:30までです。どちらも会員証（初回の買取時に登録）と、毎回の身分証明書が必要です（各店公式、2026年12月21日確認）。' },
+  { q: '札幌でゲームを売るなら、どのエリアの店舗が便利ですか？', a: '当サイトが公式で確認した5店舗のうち4店舗は、すすきの・狸小路〜大通の徒歩圏（南2条西1丁目〜南3条西5丁目）にあります。ノルベサには駿河屋（1階で買取）とまんだらけ（2階）が同じ建物に入っています。新さっぽろ方面では、駿河屋 新札幌DUO店が駅直結です（各店公式、2026年12月21日確認）。' },
+  { q: '夜に買取に持ち込めますか？', a: '店舗の営業時間と買取受付の締切は異なります。駿河屋 札幌ノルベサ店は営業23:00までですが対面買取査定は19:30まで、まんだらけ 札幌店は買取受付19:30まで、ジャングル 札幌店は閉店1時間前（19:00）まで、駿河屋 新札幌DUO店は20:30までです（各店公式、2026年12月21日確認）。' },
   { q: '札幌駅の近くに買取店はありますか？', a: '当サイトが公式で確認した店舗のうち、JR札幌駅からの距離が公式に記載されているのはノルベサの2店舗で、まんだらけはJR札幌駅南口から徒歩15分、駿河屋はJR札幌駅から徒歩20分です。札幌駅周辺のほかの店舗は、各社の公式店舗検索でご確認ください。' },
   { q: '店舗と宅配買取はどう選べばよいですか？', a: 'その日のうちに現金化したい場合や、査定額を店頭で確認してから売りたい場合は店舗が向いています。点数が多い場合や営業時間内に行けない場合は宅配買取が便利ですが、送料無料の条件や手数料は会社ごとに異なります。当ページの宅配買取の比較表で条件をご確認ください。' },
 ];
@@ -105,7 +106,7 @@ const faqs = [
 export default function SapporoPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": PAGE_TITLE, "datePublished": "2026-06-18", "dateModified": "2026-11-17", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": PAGE_TITLE, "datePublished": "2026-06-18", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'エリア別', href: '/' }, { name: '札幌' }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -143,6 +144,45 @@ export default function SapporoPage() {
               </table>
             </div>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：各店の公式店舗ページ（店舗名のリンク先）、{CHECKED}確認。営業時間は施設の休館日や年末年始に変わる場合があります。ご来店前に、公式サイトにて最新情報をご確認ください。</p>
+          </div>
+        </section>
+
+        {/* 駿河屋2店舗 */}
+        <section className="mb-12" id="surugaya">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />駿河屋の札幌2店舗の買取を比較（ノルベサ店・新札幌DUO店）</h2>
+          <div className="glass-card p-6 overflow-x-auto">
+            <table className="comparison-table">
+              <thead><tr><th>項目</th><th>札幌ノルベサ店（すすきの）</th><th>新札幌DUO店</th></tr></thead>
+              <tbody>
+                <tr><td className="text-sm font-bold">買取の受付時間</td><td className="text-sm">対面買取査定は19:30まで。以降の持ち込みは後日査定</td><td className="text-sm">20:30まで</td></tr>
+                <tr><td className="text-sm font-bold">買取の場所</td><td className="text-sm">ノルベサ1階の買取センター</td><td className="text-sm">DUO-1 4階の店舗</td></tr>
+                <tr><td className="text-sm font-bold">電話番号</td><td className="text-sm">011-205-3335（1階 買取）</td><td className="text-sm">011-801-8020</td></tr>
+                <tr><td className="text-sm font-bold">買取対象外</td><td className="text-sm">一部の書籍・パンフレット</td><td className="text-sm">取扱商品以外、動作確認できない商品の一部、開封済みのブロックなど</td></tr>
+                <tr><td className="text-sm font-bold">必要なもの</td><td className="text-sm">会員証（初回の買取時に登録）と身分証明書（毎回）</td><td className="text-sm">会員証（初回の買取時に登録）と身分証明書（毎回）</td></tr>
+                <tr><td className="text-sm font-bold">事前申込み</td><td className="text-sm">スマ得買取・あんしん持込</td><td className="text-sm">スマ得買取・あんしん持込</td></tr>
+              </tbody>
+            </table>
+            <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>
+              仕事帰りなど19:30以降に査定を受けたい場合は、20:30まで受け付けている新札幌DUO店が選択肢になります。スマ得買取とあんしん持込の違いは<Link href="/review/surugaya-sumatoku/" style={{ color: 'var(--color-electric-green)' }}>駿河屋のスマ得</Link>で解説しています。
+            </p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：駿河屋の各店舗ページ（{CHECKED}確認）。2店舗の記載を当サイトが項目をそろえて表にしたものです。</p>
+          </div>
+        </section>
+
+        {/* 年末年始 */}
+        <section className="mb-12" id="newyear">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />年末年始（2026年12月31日〜2027年1月3日）の営業時間</h2>
+          <div className="glass-card p-6 overflow-x-auto">
+            <table className="comparison-table">
+              <thead><tr><th>店舗</th><th>公式の案内</th></tr></thead>
+              <tbody>
+                <tr><td className="text-sm font-bold">駿河屋 新札幌DUO店</td><td className="text-sm">12/31・1/1は10:00〜18:00、1/2・1/3は10:00〜19:00、1/4から通常営業</td></tr>
+                <tr><td className="text-sm font-bold">BOOKOFF 札幌南2条店</td><td className="text-sm">12/31は10:00〜17:00、1/1は店休</td></tr>
+                <tr><td className="text-sm font-bold">まんだらけ 札幌店・ジャングル 札幌店</td><td className="text-sm">店舗ページの表示は「年中無休」。年末年始の時間変更の記載はなし</td></tr>
+                <tr><td className="text-sm font-bold">駿河屋 札幌ノルベサ店</td><td className="text-sm">休業日は「ノルベサのスケジュールに準じます」。年末年始の時間の記載はなし</td></tr>
+              </tbody>
+            </table>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：各店の公式店舗ページ（{CHECKED}確認）。営業時間を短縮する日の買取受付の締切は公式に記載がないため、持ち込み前に店舗へご確認ください。</p>
           </div>
         </section>
 
@@ -200,7 +240,7 @@ export default function SapporoPage() {
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />持ち込み前に確認しておきたいこと</h2>
           <div className="space-y-4">
             <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>買取受付の締切時刻</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>駿河屋 札幌ノルベサ店は営業23:00までですが、対面買取査定は19:30までです。まんだらけ 札幌店も買取受付は19:30まで、ジャングル 札幌店は閉店1時間前までです（各店公式、{CHECKED}確認）。</p></div>
-            <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>本人確認書類</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>中古品の買取では、古物営業法にもとづき本人確認が行われます。運転免許証などの本人確認書類をご持参ください。駿河屋の店頭買取では会員証が必要で、初回の買取時に登録できます（駿河屋 札幌ノルベサ店 公式）。</p></div>
+            <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>本人確認書類</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>中古品の買取では、古物営業法にもとづき本人確認が行われます。運転免許証などの本人確認書類をご持参ください。駿河屋の店頭買取では、初回の買取時に登録する会員証に加えて、身分証明書が毎回必要です（駿河屋 札幌ノルベサ店 公式）。</p></div>
             <div className="glass-card p-5"><h3 className="font-bold mb-1" style={{ color: 'var(--color-deep-blue)' }}>同じ建物の2店舗で比べる</h3><p className="text-sm" style={{ color: 'var(--color-text-light)' }}>ノルベサには駿河屋（1階で買取）とまんだらけ（2階）が入っています。どちらも買取受付は19:30までのため、2店舗で査定を受ける場合は時間に余裕を持ってご来店ください。</p></div>
           </div>
         </section>

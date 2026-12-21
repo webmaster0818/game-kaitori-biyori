@@ -2,6 +2,7 @@ import FuruichiCta from '@/components/FuruichiCta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox';
 
 const TITLE = "マインクラフトの買取価格｜Switch 2版2,300円・Switch版2,000円 ゲオ・駿河屋15商品を比較【2026年12月13日】";
@@ -76,6 +77,7 @@ export default function MinecraftPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        <GeoTakuhaiNotice />
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：Switch版はゲオ、それ以外の多くは駿河屋が高い</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
