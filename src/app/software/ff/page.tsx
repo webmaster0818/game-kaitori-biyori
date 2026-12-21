@@ -226,7 +226,7 @@ export default function FFPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：駿河屋公式の買取検索（{RECHECKED}閲覧・美品／未開封の上乗せ前の表示価格。「見積」は「メールにてお見積」表示）、ブックオフ公式「ゲームの高価買取情報」（bookoff.co.jp/selllist/game/・{RECHECKED}閲覧）。11月17日の表にあり今回の検索で特定できなかった商品（FF7 リバース コレクターズエディション、FF7 リメイク インターグレードのSwitch 2版など）は掲載していません。FF15は、今回の駿河屋の検索で通常版を特定できませんでした。</p>
+          <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：駿河屋公式の買取検索（{RECHECKED}閲覧・美品／未開封の上乗せ前の表示価格。「見積」は「メールにてお見積」表示）、ブックオフ公式「ゲームの高価買取情報」（bookoff.co.jp/selllist/game/・{RECHECKED}閲覧）。2026年12月21日の追加確認では、FF7 リバース コレクターズエディション（PS5）が16,000円、FFタクティクス イヴァリース クロニクルズ デラックスエディション（PS5）が2,400円、FF15 通常版（PS4）は「メールにてお見積」でした。11月17日の表のその他の商品で、今回の検索で特定できなかったものは掲載していません。</p>
         </section>
 
         <section className="mb-12">
