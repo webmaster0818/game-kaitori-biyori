@@ -35,15 +35,15 @@ const faqs = [
   { q: 'じゃんぱらはゲームソフトも買い取ってくれますか？', a: '公式FAQの対象カテゴリにゲーム関連の記載はありますが、買取価格検索でソフトの掲載例は確認できませんでした（2026年7月7日時点）。価格が公開されているのはSwitch 2・PS5等の本体類です。ソフトは公表価格のあるゲオ・ブックオフ・駿河屋等との比較をおすすめします。' },
   { q: '買取価格はどこで確認できますか？', a: '公式の買取検索（buy.janpara.co.jp）で未使用・中古別の上限価格が公開されています。当サイト確認時点（2026年7月7日）ではSwitch 2（BEE-S-KB6CA）未使用47,000円・PS5（CFI-1000A01）未使用46,000円・Switch有機EL ホワイト未使用36,000円等でした。上限は完品・無傷前提の価格です。' },
   { q: '「じゃんじゃん火曜日」とは何ですか？', a: '毎週火曜日に中古品の最終査定額が5%アップする常設キャンペーンです。ただし店頭限定（宅配買取は対象外）・会員限定・新品（未使用品）は対象外・他キャンペーンと併用不可という条件があります。対象は最終査定額100円以上で正常に動作する中古品で、火曜日当日中に受付したお品物に限られます（2026年7月7日公式確認、11月15日に公式の「じゃんじゃん火曜日」ページで再確認）。店舗に持ち込める方は、火曜日の利用をおすすめします。' },
-  { q: '宅配買取の送料・返送料はかかりますか？', a: '発送はコンビニ/PUDOからのQR発送または自宅回収で、送料の顧客負担はありません。査定不成立時の返送も会社負担です。ただし買取対象外品（規定外の品）の返送のみ着払い＝顧客負担になります。梱包は3箱まで、1箱あたり200cm以内/30kg以下です。' },
-  { q: '本人確認はどうやりますか？', a: '宅配では、会員登録と事前のオンラインeKYC（書類と顔の撮影、またはマイナンバーカードのIC読取）が必須です。店頭では、運転免許証等の本人確認書類の原本1点（コピー不可）が必要です。18歳未満の方は、保護者の同意書と電話確認が必要です。' },
+  { q: '宅配買取の送料・返送料はかかりますか？', a: '発送はコンビニ/PUDOからのQR発送または自宅回収で、送料の顧客負担はありません。査定後に最終査定額に納得できずキャンセルした場合の返送は会社負担です。ただし、査定前に申込みを取り消した場合の返送、買取対象外品（付属品のみ・SIMカードのみ・書類など本体を含まないもの）の返送、買取対象外品とキャンセル品が混在する場合の返送は着払い＝顧客負担と公式FAQに記載されています。箱数は、自宅集荷なら1回の申込みで合計3箱まで、自分で発送する場合は1箱のみで、1箱あたり縦・横・高さの合計200cm以内/30kgまでです。' },
+  { q: '本人確認はどうやりますか？', a: '宅配では、会員登録のうえ、本人確認はオンラインeKYC（書類と顔の撮影、またはマイナンバーカードのIC読取）が基本です。公式には「じゃんぱら店頭にて本人確認のお手続きを頂く事も可能です」とも記載されています。店頭では、運転免許証等の本人確認書類の原本1点（コピー不可）が必要です。18歳未満の方は、保護者の同意書と電話確認が必要です。' },
   { q: 'じゃんぱらとソフマップはどう違いますか？', a: 'じゃんぱらは2021年12月からソフマップの完全子会社で、同じビックカメラグループです。じゃんぱらは本体・デジタル機器に特化し、店頭63店舗と火曜日の5%アップに強みがあります。ソフマップ（ラクウル）は、ゲーム約2.9万件の価格公開とキャンセル時の返送無料に強みがあります。本体を売却する際は、両社の公開価格を比較することをおすすめします。' },
 ];
 
 export default function JanparaReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "じゃんぱらのゲーム機買取の評判・口コミと火曜5%アップを検証", "datePublished": "2026-07-07", "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "じゃんぱらのゲーム機買取の評判・口コミと火曜5%アップを検証", "datePublished": "2026-07-07", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'じゃんぱら' }]} />
 
       {/* Hero */}
@@ -51,7 +51,7 @@ export default function JanparaReviewPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="tag-pill text-xs" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>本体特化・63店舗</span>
-            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月5日 更新</span>
+            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月21日 更新</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             じゃんぱらのゲーム機買取<span className="text-base md:text-lg font-normal ml-2" style={{ color: '#CBD5E1' }}>本体特化の実力と火曜5%を検証</span>
@@ -74,8 +74,8 @@ export default function JanparaReviewPage() {
         {/* 12/5 公式のお知らせ */}
         <section className="mb-8">
           <div className="rounded-xl p-4 text-sm leading-relaxed" style={{ background: '#FEF3C7', border: '1px solid #F59E0B', color: '#78350F' }}>
-            <p className="font-bold mb-1">通販サイトの停止について（2026年12月5日確認）</p>
-            <p>じゃんぱらの公式発表によると、2026年11月24日に通販サイト（www.janpara.co.jp）への不正アクセスが確認され、同サイトは停止中です（再開時期は未定）。同社は、顧客データベースから個人情報が持ち出された痕跡は確認されておらず、連絡掲示板に書き込まれた氏名最大16名分について読み取られた可能性を否定できない、と公表しています（住所・電話番号・メールアドレス・会員ID・パスワード・決済情報は対象外とされています）。<strong>買取サイト（buy.janpara.co.jp）と会員サイトは通常どおり利用できる</strong>と案内されています。出典：<a href="https://www.janpara.co.jp/" target="_blank" rel="noopener noreferrer nofollow" className="underline">じゃんぱら公式サイトのお知らせ</a>・「不正アクセス発生による個人情報漏えいのおそれに関するお知らせ」（2026年12月4日付PDF）。</p>
+            <p className="font-bold mb-1">通販サイトの停止について（2026年12月21日確認）</p>
+            <p>じゃんぱらの公式発表によると、2026年11月24日に通販サイト（www.janpara.co.jp）への不正アクセスが確認され、同サイトは停止中です（再開時期は未定）。同社は、顧客データベースから個人情報が持ち出された痕跡は確認されておらず、連絡掲示板に書き込まれた氏名最大16名分について読み取られた可能性を否定できない、と2026年12月4日付で公表しています。さらに2026年12月17日付の第2報では、これとは別に、2026年11月18日頃から11月24日までの間に通販サイトの注文状況確認ページで第三者が他の利用者の見積書・納品書兼領収書等を不正に表示させていたことが判明したとして、納品書兼領収書3,737伝票（2,513名）・見積書124伝票（106名）の氏名と伝票の記載内容、Paidy支払い画面1伝票（1名）のメールアドレスと電話番号が閲覧されたおそれがあると公表しています（12月7日に個人情報保護委員会へ報告済みとされています）。<strong>買取サイト（buy.janpara.co.jp）と会員サイトは通常どおり利用できる</strong>と案内されています。出典：<a href="https://www.janpara.co.jp/" target="_blank" rel="noopener noreferrer nofollow" className="underline">じゃんぱら公式サイトのお知らせ</a>・「不正アクセス発生による個人情報漏えいのおそれに関するお知らせ」（2026年12月4日付PDF）・<a href="https://about.janpara.co.jp/category/news/" target="_blank" rel="noopener noreferrer nofollow" className="underline">じゃんぱら企業サイトのニュース</a>「ECサイト注文状況確認ページへの不正アクセスによる個人情報漏えいのおそれに関するお知らせ」（2026年12月17日付PDF）。</p>
           </div>
         </section>
 
@@ -112,7 +112,7 @@ export default function JanparaReviewPage() {
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>本社</th><td className="py-2">東京都千代田区神田須田町2-2-3</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>規模</th><td className="py-2">店舗63・売上高198億円（2025年8月期）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>買取方式</th><td className="py-2">店頭（平均60分・現金）／おまかせ宅配／法人買取（個人向け出張なし）</td></tr>
-                <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>費用</th><td className="py-2">宅配送料 顧客負担なし／査定不成立時の返送 会社負担（買取対象外品のみ着払い）</td></tr>
+                <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>費用</th><td className="py-2">宅配送料 顧客負担なし／査定後キャンセルの返送 会社負担（査定前の取消・買取対象外品・対象外品との混在は着払い）</td></tr>
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：じゃんぱら公式サイト（会社概要・沿革・おまかせ宅配・買取FAQ・eKYCガイド）。2026年7月7日確認。売上高・沿革・店頭の査定時間・じゃんじゃん火曜日の条件は2026年11月15日に再確認。店舗数63は公式の店舗情報一覧（2026年11月27日現在・PDF）で2026年12月5日に再確認。買取価格の例は2026年7月7日の値で、12月5日は公式の買取検索がアクセス制限（429）で開けず再確認できていません</p>
