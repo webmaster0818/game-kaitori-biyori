@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import AuthorBox from '@/components/AuthorBox'
-import { crossStorePrices, hardwarePrices, analyzeTitle, PRICE_SURVEY_DATE, HARDWARE_SURVEY_DATE, STORE_LABELS, type PriceAnalysis } from '@/data/prices';
+import { crossStorePrices, hardwarePrices, analyzeTitle, PRICE_SURVEY_DATE, HARDWARE_SURVEY_DATE, bestStoresLabel, type PriceAnalysis } from '@/data/prices';
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
 import ConsoleBuild from '@/components/ConsoleBuild';
 import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
@@ -177,7 +177,7 @@ const softSurveyLabel = PRICE_SURVEY_DATE.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1
 
 const faqs = [
   { q: 'ゲーム買取で最も高く売れるサービスはどこですか？', a: 'ゲームの種類や状態によって最適なサービスは異なるため、一概には申し上げられません。ヒカカク！の一括査定を利用すると最大20社の見積もりを比較できるため、最高値のサービスを見つけやすくなります。' },
-  { q: 'ゲームソフトの買取相場はどのくらいですか？', a: `当サイトが${softSurveyLabel}にブックオフ・ゲオ・駿河屋の公式買取価格を実測したSwitchの人気ソフト${switchSoftCount}タイトル（通常版・完品前提）では、${switchSoftMin.toLocaleString()}円〜${switchSoftMax.toLocaleString()}円でした。限定版や希少ソフトは、それ以上の価格になることもあります。新品未開封品は特に高い査定額が期待できます。` },
+  { q: 'ゲームソフトの買取相場はどのくらいですか？', a: `当サイトが${softSurveyLabel}にブックオフ・駿河屋の公式買取価格を実測したSwitchの人気ソフト${switchSoftCount}タイトル（通常版・完品前提）では、${switchSoftMin.toLocaleString()}円〜${switchSoftMax.toLocaleString()}円でした。限定版や希少ソフトは、それ以上の価格になることもあります。新品未開封品は特に高い査定額が期待できます。` },
   { q: '壊れたゲーム機も買取してもらえますか？', a: 'サービスによります。ヒカカク！経由の一部業者やティファナでは、ジャンク品の買取に対応している場合があります。ご利用前に各サービスへご確認ください。' },
   { q: '宅配買取の送料はかかりますか？', a: 'ほとんどのサービスで送料は無料です。ヒカカク！経由の業者などでは、専用の宅配キット（段ボール・緩衝材）を無料で提供しています。なお、買取ウリエルは宅配買取の案内がなく、出張・催事・店舗での買取です（2026年10月21日公式確認）。' },
   { q: '買取にかかる時間はどのくらいですか？', a: '店舗買取・出張買取は即日、宅配買取は商品到着から1〜3営業日で査定結果が届きます。買取ウリエルの出張買取は最短で翌日以降の訪問で、査定後その場で現金を受け取れます。' },
@@ -284,7 +284,7 @@ export default function HomePage() {
                     .map((a) => (
                       <tr key={a.title}>
                         <td className="text-sm">{a.title}（{a.platform}）</td>
-                        <td className="font-bold">{STORE_LABELS[a.best.store]}</td>
+                        <td className="font-bold">{bestStoresLabel(a)}</td>
                         <td className="font-bold" style={{ color: 'var(--color-accent-orange)' }}>{a.best.price.toLocaleString()}円</td>
                       </tr>
                     ))}
@@ -313,7 +313,7 @@ export default function HomePage() {
                     .map((a) => (
                       <tr key={a.title}>
                         <td className="text-sm">{a.title}</td>
-                        <td className="font-bold">{STORE_LABELS[a.best.store]}</td>
+                        <td className="font-bold">{bestStoresLabel(a)}</td>
                         <td className="font-bold" style={{ color: 'var(--color-accent-orange)' }}>{a.best.price.toLocaleString()}円</td>
                       </tr>
                     ))}
@@ -554,7 +554,7 @@ export default function HomePage() {
           </div>
 
           <p className="text-xs mt-4" style={{ color: 'var(--color-text-lighter)' }}>
-            ※ {HARDWARE_SURVEY_DATE.replace(/-/g, '/')}に、ブックオフ・ゲオ・駿河屋・レトログの公式買取ページで実測した完品前提の参考価格です（実測できたモデルのみ掲載しています）。付属品の有無・本体の状態・市場動向により変動します。正確な買取金額は、各サービスの無料査定でご確認ください。
+            ※ {HARDWARE_SURVEY_DATE.replace(/-/g, '/')}に、ブックオフ・駿河屋・レトログの公式買取ページで実測した完品前提の参考価格です（実測できたモデルのみ掲載しています）。付属品の有無・本体の状態・市場動向により変動します。正確な買取金額は、各サービスの無料査定でご確認ください。
           </p>
 
           <div className="glass-card p-5 mt-6">

@@ -5,6 +5,7 @@ import re, csv, sys, pathlib
 
 root = pathlib.Path(__file__).resolve().parent.parent
 src = (root / 'src/data/prices.ts').read_text()
+src = src.split('// ---- ゲオの前回実測')[0]  # 前回値の固定表示分（geoLast*）は履歴に入れない
 csv_path = root / 'data/price-history.csv'
 
 date_m = re.search(r"PRICE_SURVEY_DATE = '(\d{4}-\d{2}-\d{2})'", src)

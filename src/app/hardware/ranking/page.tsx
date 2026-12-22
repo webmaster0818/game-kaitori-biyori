@@ -5,10 +5,10 @@ import AuthorBox from '@/components/AuthorBox';
 import { hardwarePrices, analyzeTitle, STORE_LABELS, HARDWARE_SURVEY_DATE, type StoreKey } from '@/data/prices';
 import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
-// 2026-11-18: 「ゲーム機 買取」「ゲーム機 買取 おすすめ」の受け皿として、結論ボックス・選び方・FAQを追加。価格は src/data/prices.ts の hardwarePrices（11/18 実測）
-const PAGE_TITLE = 'ゲーム機の買取はどこがいい？本体の買取価格ランキング｜Switch 2・PS5を4社の公式価格で比較【2026年11月】';
+// 2026-11-18: 「ゲーム機 買取」「ゲーム機 買取 おすすめ」の受け皿として、結論ボックス・選び方・FAQを追加。価格は src/data/prices.ts の hardwarePrices（12/22 実測・ゲオは公式サイト停止中のため対象外）
+const PAGE_TITLE = 'ゲーム機の買取はどこがいい？本体の買取価格ランキング｜Switch 2・PS5を3社の公式価格で比較【2026年12月】';
 const PAGE_DESCRIPTION =
-  'ゲーム機の買取はどこがいいか、Switch 2・Switch有機EL・旧型Switch・Switch Lite・PS5 Slim・PS5旧型の7機種を、ブックオフ・ゲオ・駿河屋・レトログの公式買取価格で2026年11月18日に実測して比較しました。機種ごとの最高値の店と差額、売る前の注意点を掲載しています。';
+  'ゲーム機の買取はどこがいいか、Switch 2・Switch有機EL・旧型Switch・Switch Lite・PS5 Slim・PS5旧型の7機種を、ブックオフ・駿河屋・レトログの公式買取価格で2026年12月22日に実測して比較しました。機種ごとの最高値の店と差額、売る前の注意点を掲載しています。';
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -32,19 +32,19 @@ const surveyDateJa = (() => {
 const faqs = [
   {
     q: 'ゲーム機を売るならどこがいいですか？',
-    a: '機種によって最も高い店が異なります。2026年11月18日に各社の公式買取価格を確認したところ、Switch 2（日本語・国内専用）・PS5 Slim デジタル・エディション・PS5旧型（CFI-1200A01）は駿河屋、Switch 有機ELモデル・旧型Switch（HAD-S-KABAH）・Switch Liteはゲオが最高値でした。PS5 Slim 通常版はゲオと駿河屋が同額の60,000円です。売却前に、お持ちの機種の型番で各社の最新価格をご確認ください。',
+    a: '機種によって最も高い店が異なります。2026年12月22日にブックオフ・駿河屋・レトログの公式買取価格を確認したところ、PS5の3モデルとSwitch 有機ELモデル・旧型Switch（HAD-S-KABAH）・Switch Liteは駿河屋が最高値でした。Switch 2（日本語・国内専用）は駿河屋とブックオフが同額の37,000円です。前回11月18日の調査では、Switch 有機ELモデル・旧型Switch・Switch Liteはゲオの宅配買取が最も高い結果でしたが、公式サイトがサーバーメンテナンス中のため、今回の比較には含めていません。売却前に、お持ちの機種の型番で各社の最新価格をご確認ください。',
   },
   {
     q: 'Switch 2はどこが一番高く売れますか？',
-    a: '2026年11月18日時点の日本語・国内専用モデル（BEE-S-KB6CA）の公式買取価格は、駿河屋が37,000円、ブックオフ（宅配買取の参考買取価格）とゲオがともに35,000円で、駿河屋が最も高い結果でした。レトログの価格表にはSwitch 2の掲載がありませんでした。新品未開封品の価格や他の買取店との比較は、Switch 2の買取価格ページでご説明しています。',
+    a: '2026年12月22日時点の日本語・国内専用モデル（BEE-S-KB6CA）の公式買取価格は、駿河屋とブックオフ（宅配買取の参考買取価格）がともに37,000円でした。ブックオフは前回11月18日の35,000円から2,000円上がっています。レトログの価格表にはSwitch 2の掲載がありませんでした。新品未開封品の価格や他の買取店との比較は、Switch 2の買取価格ページでご説明しています。',
   },
   {
     q: 'PS5はどこが高く売れますか？',
-    a: '2026年11月18日時点で、PS5 Slim 通常版（CFI-2000A01）はゲオと駿河屋が60,000円、ブックオフが57,000円です。PS5 Slim デジタル・エディション（CFI-2000B01）は駿河屋56,000円、ゲオ53,000円、ブックオフ25,000円で、店による差が31,000円ありました。旧型の通常版（CFI-1200A01）は駿河屋50,000円、ゲオ48,000円、ブックオフ39,000円、レトログ36,000円です。',
+    a: '2026年12月22日時点で、PS5 Slim 通常版（CFI-2000A01）は駿河屋68,000円、ブックオフ62,000円です。PS5 Slim デジタル・エディション（CFI-2000B01）は駿河屋60,000円、ブックオフ25,000円で、店による差が35,000円ありました。旧型の通常版（CFI-1200A01）は駿河屋53,000円、レトログ48,000円、ブックオフ44,000円です。前回11月18日からは、駿河屋の3モデルとも3,000〜8,000円上がっています。',
   },
   {
     q: '箱や付属品がないと買取価格は下がりますか？',
-    a: '下がる場合があります。ブックオフ宅配買取の買取価格検索では、箱・説明書のない本体（【箱説なし】）に別の参考買取価格が掲載されており、2026年11月18日時点でPS5 Slim 通常版は57,000円に対して54,500円、Switch 有機ELモデルは12,001円に対して9,600円でした。駿河屋は公式の減額基準で、必須付属品の欠品や本体・パッケージの傷み・汚れ、ゲーム機本体の内蔵電池切れを減額対象としています（2026年11月15日確認）。',
+    a: '下がる場合があります。ブックオフ宅配買取の買取価格検索では、箱・説明書のない本体（【箱説なし】）に別の参考買取価格が掲載されており、2026年12月22日時点でPS5 Slim 通常版は62,000円に対して60,000円、Switch 有機ELモデルは10,000円に対して8,000円でした。駿河屋は公式の減額基準で、必須付属品の欠品や本体・パッケージの傷み・汚れ、ゲーム機本体の内蔵電池切れを減額対象としています（2026年11月15日確認）。',
   },
   {
     q: '宅配買取の送料や、キャンセル時の返送料はかかりますか？',
@@ -92,7 +92,7 @@ export default function HardwareRankingPage() {
           </h1>
           <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            ブックオフ・ゲオ・駿河屋・レトログが公式に公表しているゲーム機本体の買取価格を定期的に実測し、<strong>4社の中で最も高い価格</strong>の順に掲載したランキングです。同じ本体でも店によって2,000円から3万円以上の差があるため、売却先を一覧で比較いただけます。
+            ブックオフ・駿河屋・レトログが公式に公表しているゲーム機本体の買取価格を定期的に実測し、<strong>3社の中で最も高い価格</strong>の順に掲載したランキングです（ゲオは公式サイトがサーバーメンテナンス中のため、今回は含めていません）。同じ本体でも店によって6,000円から35,000円の差がある機種が多いため、売却先を一覧で比較いただけます。
           </p>
           <p className="text-xs" style={{ color: '#94A3B8' }}>価格調査日: {surveyDateJa}（各社公式買取ページで実測）</p>
         </div>
@@ -103,7 +103,7 @@ export default function HardwareRankingPage() {
         <section className="mb-12 rounded-xl border-2 p-5 md:p-6 bg-white" style={{ borderColor: '#F59E0B' }}>
           <h2 className="text-lg md:text-xl font-extrabold mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：ゲーム機を売るならどこがいいか（{surveyDateJa}実測）</h2>
           <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text)' }}>
-            最も高い店は機種によって異なります。{surveyDateJa}の公式買取価格では、<strong>Switch 2・PS5 Slim デジタル・エディション・PS5旧型（CFI-1200A01）は駿河屋</strong>、<strong>Switch 有機ELモデル・旧型Switch・Switch Liteはゲオ</strong>が最高値でした。PS5 Slim 通常版はゲオと駿河屋が同額です。1社だけで決めず、お持ちの機種の型番で比較されることをおすすめします。
+            最も高い店は機種によって異なります。{surveyDateJa}の公式買取価格では、<strong>PS5の3モデルとSwitch 有機ELモデル・旧型Switch・Switch Liteは駿河屋</strong>が最高値で、<strong>Switch 2は駿河屋とブックオフが同額</strong>でした。前回（11月18日）は旧型のSwitch 3機種でゲオの宅配買取が最も高かったため、再開後はゲオの価格もあわせてご確認ください。1社だけで決めず、お持ちの機種の型番で比較されることをおすすめします。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm min-w-[560px]">
@@ -130,7 +130,7 @@ export default function HardwareRankingPage() {
           <h3 className="text-sm font-extrabold mt-5 mb-2" style={{ color: 'var(--color-deep-blue)' }}>売る前の注意</h3>
           <ul className="text-sm leading-relaxed space-y-2" style={{ color: 'var(--color-text)' }}>
             <li>・<strong>本体の初期化</strong>：駿河屋は、ゲーム機本体はデータを削除・初期化してから送るよう案内しています（2026年11月15日確認）。手順は<Link href="/hardware/switch2/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>Switch 2</Link>・<Link href="/hardware/ps5/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>PS5</Link>の各ページでご説明しています。</li>
-            <li>・<strong>付属品の有無</strong>：ブックオフ宅配買取では箱・説明書なしの価格が別に掲載されており、PS5 Slim 通常版は57,000円が54,500円、Switch 有機ELモデルは12,001円が9,600円になります（{surveyDateJa}確認）。駿河屋も必須付属品の欠品を減額対象としています。</li>
+            <li>・<strong>付属品の有無</strong>：ブックオフ宅配買取では箱・説明書なしの価格が別に掲載されており、PS5 Slim 通常版は62,000円が60,000円、Switch 有機ELモデルは10,000円が8,000円になります（{surveyDateJa}確認）。駿河屋も必須付属品の欠品を減額対象としています。</li>
             <li>・<strong>送料・返送料</strong>：4社とも宅配買取の送料を無料にする条件がありますが、キャンセル時の返送料の扱いは異なります（ゲオは査定後の返品の返送料も同社負担、ブックオフ「あんしん返送」の返却送料はお客様負担など）。詳しくは<Link href="/review/bookoff/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>ブックオフ</Link>・<Link href="/review/geo/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>ゲオ</Link>・<Link href="/review/surugaya/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>駿河屋</Link>・<Link href="/review/retrog/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>レトログ</Link>の各レビュー（2026年11月11日〜16日に公式情報を確認）をご覧ください。</li>
           </ul>
         </section>
@@ -164,7 +164,7 @@ export default function HardwareRankingPage() {
             </table>
           </div>
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
-            ※{surveyDateJa}に、型番で照合した国内版の価格です。出典：ブックオフ宅配買取の買取価格検索（箱・説明書ありの「参考買取価格」）、ゲオ宅配買取の買取価格検索（「最高価格」）、駿河屋の公式買取検索、レトログの買取価格表（Switch・PS5、ページの更新表記は2026年9月14日）。各社の価格表に掲載のない機種は空欄にしています。ブックオフは買取価格検索に「ブックオフ店舗・宅配買取サービスともに、こちらの価格をお約束するものではありません」と記載しています。状態・時期により変動するため、売却の直前に各社公式ページにて最新情報をご確認ください。機種別の詳しい解説は、下記の各本体ページをご覧ください。
+            ※{surveyDateJa}に、型番で照合した国内版の価格です。出典：ブックオフ宅配買取の買取価格検索（箱・説明書ありの「参考買取価格」）、駿河屋の公式買取検索、レトログの買取価格表（Switch・PS5、ページの更新表記は2026年12月22日）。Switch Liteのレトログの価格はイエローのものです。各社の価格表に掲載のない機種は空欄にしています。ブックオフは買取価格検索に「ブックオフ店舗・宅配買取サービスともに、こちらの価格をお約束するものではありません」と記載しています。状態・時期により変動するため、売却の直前に各社公式ページにて最新情報をご確認ください。機種別の詳しい解説は、下記の各本体ページをご覧ください。
           </p>
         </section>
 
@@ -173,11 +173,11 @@ export default function HardwareRankingPage() {
           <div className="space-y-4 text-sm leading-relaxed" style={{ color: 'var(--color-text)' }}>
             <div>
               <h3 className="font-extrabold mb-1" style={{ color: 'var(--color-deep-blue)' }}>1. 機種ごとに高い店が異なります</h3>
-              <p>{surveyDateJa}の実測では、Switch 2とPS5（Slim 通常版はゲオと同額）は駿河屋、Switchの有機ELモデル・旧型・Liteはゲオが最高値でした。同じ店でも機種によって順位が入れ替わるため、「この店が常に高い」とは言えません。上の表で、お持ちの機種の最高値を確認されることをおすすめします。</p>
+              <p>{surveyDateJa}の実測では、7機種すべてで駿河屋が最高値（Switch 2はブックオフと同額）でした。一方、2番目に高い店は機種によって異なり、旧型PS5ではレトログがブックオフを上回っています。前回11月18日はSwitchの有機ELモデル・旧型・Liteでゲオが最高値だったため、「この店が常に高い」とは言えません。上の表で、お持ちの機種の最高値を確認されることをおすすめします。</p>
             </div>
             <div>
               <h3 className="font-extrabold mb-1" style={{ color: 'var(--color-deep-blue)' }}>2. 状態と付属品で金額が変わります</h3>
-              <p>掲載価格は完品を前提とした金額で、付属品の欠品や傷・汚れがあると減額される場合があります。ブックオフ宅配買取では箱・説明書なしの価格が別に掲載されており、PS5 Slim 通常版で2,500円、Switch 有機ELモデルで2,401円の差がありました（{surveyDateJa}確認）。駿河屋は公式の減額基準リストで減額の対象を公開しています。</p>
+              <p>掲載価格は完品を前提とした金額で、付属品の欠品や傷・汚れがあると減額される場合があります。ブックオフ宅配買取では箱・説明書なしの価格が別に掲載されており、PS5 Slim 通常版・Switch 有機ELモデルとも2,000円の差がありました（{surveyDateJa}確認）。駿河屋は公式の減額基準リストで減額の対象を公開しています。</p>
             </div>
             <div>
               <h3 className="font-extrabold mb-1" style={{ color: 'var(--color-deep-blue)' }}>3. 宅配買取と店頭買取の違い</h3>

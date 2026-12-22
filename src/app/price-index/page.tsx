@@ -88,7 +88,7 @@ export default function PriceIndexPage() {
                 ) : <p className="text-sm" style={{ color: 'var(--color-text-light)' }}>今回は下落したタイトルはありませんでした。</p>}
               </div>
             </div>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>※ブックオフ・ゲオ・駿河屋の公式買取価格の前回比です（前回{PRICE_PREV_SURVEY_DATE}→今回{PRICE_SURVEY_DATE}）。どちらかの調査で掲載がなかった店舗は対象外です。価格は完品想定の参考値であり、変動します。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>※ブックオフ・駿河屋の公式買取価格の前回比です（前回{PRICE_PREV_SURVEY_DATE}→今回{PRICE_SURVEY_DATE}）。どちらかの調査で掲載がなかった店舗は対象外です。価格は完品想定の参考値であり、変動します。</p>
           </section>
         )}
 
@@ -111,7 +111,7 @@ export default function PriceIndexPage() {
         <section className="mb-12">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />人気ソフトの店舗横断 買取価格マトリクス</h2>
           <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
-            人気タイトルごとに、ブックオフ・ゲオ・駿河屋の買取価格を一覧で比較しています。<span style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>◎は、そのソフトで最高値の店舗</span>を示します。
+            人気タイトルごとに、ブックオフ・駿河屋の買取価格を一覧で比較しています（ゲオは今回の調査で確認できず、前回の価格を<Link href="/review/geo/#price-check" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>ゲオ宅配買取のページ</Link>に掲載しています）。<span style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>◎は、そのソフトで最高値の店舗</span>を示します。
           </p>
           <PriceMatrix list={crossStorePrices} />
           <PriceFreshnessNote />
@@ -125,10 +125,10 @@ export default function PriceIndexPage() {
           </p>
           <PriceMatrix list={hardwarePrices} />
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
-            ※ゲオは宅配買取（buy.geo-online.co.jp）の最高買取価格、ブックオフは宅配買取の参考買取価格（箱・説明書あり）です。レトログはレトロゲームに特化しているため、現行機は他店より大幅に低い価格となっています。PS5旧型は型番 CFI-1200A01 で比較しています。状態・店舗・時期により変動するため、売却前に各社公式サイトにてご確認ください。
+            ※ブックオフは宅配買取の参考買取価格（箱・説明書あり）です。ゲオの宅配買取サイトはサーバーメンテナンス中のため、今回の比較に含めていません。レトログの価格表には、Switch 2とPS5 Slimの掲載がありません。PS5旧型は型番 CFI-1200A01 で比較しています。状態・店舗・時期により変動するため、売却前に各社公式サイトにてご確認ください。
           </p>
           <p className="text-sm mt-3" style={{ color: 'var(--color-text-light)' }}>
-            Switch 2（国内専用）はブックオフ3.5万円・ゲオ3.5万円・駿河屋3.7万円です（{HARDWARE_SURVEY_DATE.replace(/-/g, '/')}実測）。旧型Switch・有機ELモデルの売却をご検討中の方は、<Link href="/hardware/switch2/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>Switch 2時代の旧型の売り時解説</Link>もあわせてご覧ください。
+            Switch 2（国内専用）はブックオフ・駿河屋とも3.7万円、PS5 Slim 通常版は駿河屋6.8万円・ブックオフ6.2万円です（{HARDWARE_SURVEY_DATE.replace(/-/g, '/')}実測）。旧型Switch・有機ELモデルの売却をご検討中の方は、<Link href="/hardware/switch2/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>Switch 2時代の旧型の売り時解説</Link>もあわせてご覧ください。
           </p>
         </section>
 

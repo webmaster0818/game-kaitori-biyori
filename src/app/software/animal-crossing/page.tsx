@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
 import { SeriesPriceTable } from '@/components/PriceIndex';
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
-import { getPricesByKeyword, analyzeTitle, STORE_LABELS, PRICE_SURVEY_DATE } from '@/data/prices';
+import { getPricesByKeyword, analyzeTitle, bestStoresLabel, PRICE_SURVEY_DATE } from '@/data/prices';
 
 const KEYWORD = 'どうぶつの森';
 const MONTH = `${PRICE_SURVEY_DATE.slice(0, 4)}年${Number(PRICE_SURVEY_DATE.slice(5, 7))}月`;
@@ -17,7 +17,7 @@ function main() {
 
 export function generateMetadata(): Metadata {
   const a = main();
-  const best = a ? `${a.best.price.toLocaleString()}円(${STORE_LABELS[a.best.store]})` : '';
+  const best = a ? `${a.best.price.toLocaleString()}円(${bestStoresLabel(a)})` : '';
   return {
     title: `あつ森(あつまれ どうぶつの森)の買取価格はいくら？【${MONTH}】公式買取価格を実測比較`,
     description: `あつまれ どうぶつの森の買取価格を、ブックオフ・ゲオ・駿河屋の公式買取ページで定期的に実測して比較しています。${best ? `${SURVEY}実測の最高値は${best}です。` : ''}Switch 2 Editionとの価格差や高く売るコツについても、実測データにもとづいて解説します。`,
@@ -35,7 +35,7 @@ export function generateMetadata(): Metadata {
 
 export default function AnimalCrossingPage() {
   const a = main();
-  const bestTxt = a ? `${a.best.price.toLocaleString()}円(${STORE_LABELS[a.best.store]})` : null;
+  const bestTxt = a ? `${a.best.price.toLocaleString()}円(${bestStoresLabel(a)})` : null;
 
   const faqs = [
     {
@@ -46,11 +46,11 @@ export default function AnimalCrossingPage() {
     },
     {
       q: 'Switch 2 Editionのあつ森はいくらで売れますか？',
-      a: `${SURVEY}の実測では、Switch 2 Editionはブックオフ2,500円・ゲオ3,000円・駿河屋2,700円と、通常版(ブックオフ1,200円・駿河屋2,200円)より高い公表価格でした。パッケージの版をご確認のうえ、査定に出すことをおすすめします。`,
+      a: `${SURVEY}の実測では、Switch 2 Editionはブックオフ3,000円・駿河屋2,800円と、通常版(ブックオフ1,500円・駿河屋2,200円)より高い公表価格でした。パッケージの版をご確認のうえ、査定に出すことをおすすめします。`,
     },
     {
       q: '発売から時間が経ったあつ森でも売れますか？',
-      a: 'はい、売却できます。2020年発売ながら、通常版はブックオフの高価買取リストと駿河屋の公式買取検索に継続して掲載されています(ゲオの高価買取リストには掲載がありません)。2026年9月16日→10月15日の実測ではブックオフが1,500円→1,200円へ減額し、10月15日→11月19日はブックオフ1,200円・駿河屋2,200円とも据え置きでした。公表価格は上下するため、売る直前に当ページの実測表でご確認いただくことをおすすめします。',
+      a: 'はい、売却できます。2020年発売ながら、通常版はブックオフの高価買取リストと駿河屋の公式買取検索に継続して掲載されています(前回11月19日の調査では、ゲオの高価買取リストに通常版の掲載はありませんでした)。ブックオフは9月16日の1,500円から10月15日に1,200円へ下がり、12月22日の実測では1,500円に戻りました。駿河屋は10月15日から12月22日まで2,200円のままです。公表価格は上下するため、売る直前に当ページの実測表でご確認いただくことをおすすめします。',
     },
     {
       q: 'あつ森を高く売るコツはありますか？',
@@ -87,7 +87,7 @@ export default function AnimalCrossingPage() {
           <div className="glass-card p-5">
             <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
               あつ森には従来のSwitch版のほかに「Nintendo Switch 2 Edition」があり、公表買取価格が異なります。
-              {SURVEY}の実測では<strong style={{ color: 'var(--color-deep-blue)' }}>Switch 2 Editionがブックオフ2,500円・ゲオ3,000円・駿河屋2,700円</strong>と、通常版より高い水準でした。
+              {SURVEY}の実測では<strong style={{ color: 'var(--color-deep-blue)' }}>Switch 2 Editionがブックオフ3,000円・駿河屋2,800円</strong>と、通常版より高い水準でした。
               お手持ちのパッケージがどちらの版かをご確認のうえ、売却先を選ぶことをおすすめします。
             </p>
           </div>
@@ -97,10 +97,10 @@ export default function AnimalCrossingPage() {
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />あつ森を高く売るコツ</h2>
           <div className="space-y-4">
             {[
-              { title: '3社の公表価格を見比べてから売る', description: 'あつ森の通常版はブックオフと駿河屋の公表価格に1,000円の差があります(実測表参照)。売る店を選ぶだけで手取りが変わります。' },
+              { title: '店ごとの公表価格を見比べてから売る', description: 'あつ森の通常版はブックオフと駿河屋の公表価格に700円の差があります(実測表参照)。売る店を選ぶだけで手取りが変わります。' },
               { title: '版(通常版/Switch 2 Edition)を確認する', description: 'Switch 2 Editionは通常版より高い公表価格でした(実測)。パッケージ表記で判別できます。' },
               { title: '完品状態で売る', description: '各社の公表価格はパッケージ・説明書ありの完品基準です。欠品は減額対象になります。' },
-              { title: '公表価格の動きを確認してから売る', description: '2026年9月16日→10月15日の実測ではブックオフが1,500円→1,200円へ減額し、10月15日→11月19日は据え置きでした。最新の実測表で価格の動きを確認してから売ることをおすすめします。' },
+              { title: '公表価格の動きを確認してから売る', description: 'ブックオフの通常版は、2026年9月16日の1,500円から10月15日に1,200円へ下がり、12月22日には1,500円に戻りました。最新の実測表で価格の動きを確認してから売ることをおすすめします。' },
             ].map((tip, i) => (
               <div key={tip.title} className="glass-card p-5 flex items-start gap-4">
                 <div className="text-2xl font-black shrink-0" style={{ color: 'var(--color-electric-green)', opacity: 0.3 }}>{String(i + 1).padStart(2, '0')}</div>

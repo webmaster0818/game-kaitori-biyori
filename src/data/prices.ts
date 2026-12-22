@@ -6,8 +6,8 @@
 //   - ソフト: ブックオフ=高価買取情報ページの店舗買取価格 / ゲオ=高価買取品リストの店頭参考買取価格 / 駿河屋=公式買取検索の掲載価格
 // ============================================================
 
-export const PRICE_SURVEY_DATE = '2026-11-19'; // 最終調査日
-export const PRICE_PREV_SURVEY_DATE: string | null = '2026-10-15'; // 前回調査日（前回比の基準。2026-10-15→11-19は5週間空いている点に注意）
+export const PRICE_SURVEY_DATE = '2026-12-22'; // 最終調査日
+export const PRICE_PREV_SURVEY_DATE: string | null = '2026-11-19'; // 前回調査日（前回比の基準）
 
 export type StoreKey = 'bookoff' | 'geo' | 'surugaya' | 'retrog';
 
@@ -27,42 +27,41 @@ export type TitlePrice = {
   note?: string;
 };
 
-// 2026-11-19 各社公式買取ページで確認（店舗横断マトリクス）
-// prices=2026-11-19調査値 / prevPrices=2026-10-15調査値（前回比用）
-// bookoff=高価買取情報 全111件(bookoff.co.jp/selllist/game/index.html〜index_6.html・「最終更新日 2026年11月19日」表記・店舗買取価格。JANコードで照合)
-// geo=「Switch」(29件)「Switch2」(23件)高価買取品リスト(geo-online.co.jp/store_info/buy/Switch/・/Switch2/)の店頭参考買取価格。掲載なしは省略・更新日表記なし。curlは403のためヘッドレスChromeで取得
-// ★駿河屋(surugaya)はブラウザUA付きcurlで公式買取検索(search_buy?search_word=<JANコード>)を実測（国内通常版・JAN/型番照合）。「メールにてお見積」表示は価格非公表として省略。
-// ★レトログ(retrog)は2026-11-19のソフト調査では確認していない（10/15時点でも対象タイトルの通常版は掲載なし）。
+// 2026-12-22 各社公式買取ページで確認（店舗横断マトリクス）
+// prices=2026-12-22調査値 / prevPrices=2026-11-19調査値（前回比用）
+// bookoff=高価買取情報(bookoff.co.jp/selllist/game/index.html〜index_6.html・「最終更新日 2026年12月17日」表記・店舗買取価格。JANコードで照合)
+// surugaya=公式買取検索(search_buy?search_word=<JANコード>)の掲載価格（国内通常版）。「メールにてお見積」表示は価格非公表として省略。robots.txt の Crawl-delay 30秒を守る
+// ★ゲオ(geo)は2026-12-22に確認できず（店舗サイトは403・宅配買取サイトはサーバーメンテナンス中）、比較から外した。前回値は geoLastSoft / geoLastHardware に残す
 export const crossStorePrices: TitlePrice[] = [
-  { title: 'スーパーマリオ 3Dコレクション', platform: 'Switch', prices: { bookoff: 2000 }, prevPrices: { bookoff: 2500 }, note: 'ブックオフ2,500→2,000円(-500円)。駿河屋は10/15に続き「メールにてお見積」表示で価格非公表。ゲオは高価買取リストに掲載なし' },
-  { title: 'ファイアーエムブレム 風花雪月', platform: 'Switch', prices: { bookoff: 3500, geo: 4500, surugaya: 3800 }, prevPrices: { bookoff: 3500, geo: 4500, surugaya: 4200 }, note: 'ブックオフ3,500円・ゲオ4,500円とも据置で、ゲオが最高値。駿河屋(通常版 HAC-P-ANVYA)は4,200→3,800円(-400円)' },
-  { title: 'スーパーマリオパーティ ジャンボリー', platform: 'Switch', prices: { bookoff: 2700, geo: 3000, surugaya: 3000 }, prevPrices: { bookoff: 2700, geo: 3000, surugaya: 2500 }, note: 'ブックオフ2,700円・ゲオ3,000円とも据置。駿河屋は2,500→3,000円(+500円)でゲオと同額の最高値。Switch 2 Edition＋ジャンボリーTVはブックオフ3,500円(10/15は4,000円)で、ゲオのSwitch2高価買取リストには11/19時点で掲載なし' },
-  { title: '大乱闘スマッシュブラザーズ SPECIAL', platform: 'Switch', prices: { bookoff: 3000, geo: 3500, surugaya: 3000 }, prevPrices: { bookoff: 3200, geo: 3800, surugaya: 2700 }, note: 'ブックオフ3,200→3,000円(-200円)・ゲオ3,800→3,500円(-300円)と下落。駿河屋は2,700→3,000円(+300円)。ゲオ3,500円が最高値' },
-  { title: 'スプラトゥーン3', platform: 'Switch', prices: { bookoff: 2400, geo: 3000, surugaya: 2500 }, prevPrices: { bookoff: 2500, geo: 3000, surugaya: 3000 }, note: 'ゲオ3,000円据置。駿河屋は3,000→2,500円(-500円)、ブックオフは2,500→2,400円(-100円)と下落し、10/15はゲオと駿河屋が同額だった最高値はゲオ単独に' },
-  { title: 'ゼルダの伝説 ティアーズ オブ ザ キングダム（通常版）', platform: 'Switch', prices: { bookoff: 1700, surugaya: 2500 }, prevPrices: { bookoff: 2000, geo: 2500, surugaya: 2500 }, note: '駿河屋(通常版 HAC-P-AXN7A)2,500円据置で最高値。ブックオフは2,000→1,700円(-300円)。ゲオは10/15の2,500円から、11/19は高価買取リストに掲載なし。Switch 2 Editionはブックオフ・ゲオとも4,500円' },
-  { title: 'あつまれ どうぶつの森', platform: 'Switch', prices: { bookoff: 1200, surugaya: 2200 }, prevPrices: { bookoff: 1200, surugaya: 2200 }, note: '通常版はブックオフ1,200円・駿河屋(HAC-P-ACBAA)2,200円とも据置。ゲオは高価買取リストに掲載なし。Switch 2 Editionはブックオフ2,500円・ゲオ3,000円' },
-  { title: 'マリオカート ワールド', platform: 'Switch2', prices: { bookoff: 3500, geo: 4000, surugaya: 5300 }, prevPrices: { bookoff: 4500, geo: 4500, surugaya: 5300 }, note: 'ブックオフ4,500→3,500円(-1,000円)・ゲオ4,500→4,000円(-500円)と下落。駿河屋(BEE-P-AAAAA)は5,300円据置で最高値' },
-  { title: 'マリオカート8 デラックス', platform: 'Switch', prices: { bookoff: 1700, surugaya: 1800 }, prevPrices: { bookoff: 1500, surugaya: 2500 }, note: '駿河屋(HAC-P-AABPA)は2,500→1,800円(-700円)と下落、ブックオフは1,500→1,700円(+200円)。差は100円に縮まり、駿河屋が最高値。ゲオは高価買取リストに掲載なし' },
-  { title: 'ポケットモンスター スカーレット', platform: 'Switch', prices: { bookoff: 1200, surugaya: 2000 }, prevPrices: { bookoff: 1700, surugaya: 2000 }, note: '駿河屋(HAC-P-ALZXA)2,000円据置で最高値。ブックオフは1,700→1,200円(-500円)。ゲオは高価買取リストに掲載なし' },
-  { title: 'ポケットモンスター バイオレット', platform: 'Switch', prices: { bookoff: 1000, surugaya: 2200 }, prevPrices: { bookoff: 1200, surugaya: 1800 }, note: '駿河屋(HAC-P-ALZYA)は1,800→2,200円(+400円)で最高値、スカーレット(2,000円)を上回りました。ブックオフは1,200→1,000円(-200円)。ゲオは高価買取リストに掲載なし' },
+  { title: 'スーパーマリオ 3Dコレクション', platform: 'Switch', prices: { bookoff: 1500 }, prevPrices: { bookoff: 2000 }, note: 'ブックオフ2,000→1,500円(-500円)。駿河屋は引き続き「メールにてお見積」表示で価格非公表' },
+  { title: 'ファイアーエムブレム 風花雪月', platform: 'Switch', prices: { bookoff: 3100, surugaya: 3800 }, prevPrices: { bookoff: 3500, surugaya: 3800 }, note: '駿河屋(通常版 HAC-P-ANVYA)3,800円据置で最高値。ブックオフは3,500→3,100円(-400円)' },
+  { title: 'スーパーマリオパーティ ジャンボリー', platform: 'Switch', prices: { bookoff: 2500, surugaya: 3300 }, prevPrices: { bookoff: 2700, surugaya: 3000 }, note: '駿河屋は3,000→3,300円(+300円)で最高値。ブックオフは2,700→2,500円(-200円)。Switch 2 Edition＋ジャンボリーTVはブックオフ3,500円' },
+  { title: '大乱闘スマッシュブラザーズ SPECIAL', platform: 'Switch', prices: { bookoff: 3000, surugaya: 3000 }, prevPrices: { bookoff: 3000, surugaya: 3000 }, note: 'ブックオフ・駿河屋とも3,000円据置で同額' },
+  { title: 'スプラトゥーン3', platform: 'Switch', prices: { bookoff: 2700, surugaya: 2500 }, prevPrices: { bookoff: 2400, surugaya: 2500 }, note: 'ブックオフは2,400→2,700円(+300円)で最高値。駿河屋は2,500円据置' },
+  { title: 'ゼルダの伝説 ティアーズ オブ ザ キングダム（通常版）', platform: 'Switch', prices: { bookoff: 2000, surugaya: 3000 }, prevPrices: { bookoff: 1700, surugaya: 2500 }, note: '駿河屋(通常版 HAC-P-AXN7A)は2,500→3,000円(+500円)で最高値。ブックオフは1,700→2,000円(+300円)' },
+  { title: 'あつまれ どうぶつの森', platform: 'Switch', prices: { bookoff: 1500, surugaya: 2200 }, prevPrices: { bookoff: 1200, surugaya: 2200 }, note: '通常版は駿河屋(HAC-P-ACBAA)2,200円据置、ブックオフは1,200→1,500円(+300円)。Switch 2 Editionはブックオフ3,000円・駿河屋2,800円' },
+  { title: 'マリオカート ワールド', platform: 'Switch2', prices: { bookoff: 3500, surugaya: 5000 }, prevPrices: { bookoff: 3500, surugaya: 5300 }, note: '駿河屋(BEE-P-AAAAA)は5,300→5,000円(-300円)で最高値。ブックオフは3,500円据置' },
+  { title: 'マリオカート8 デラックス', platform: 'Switch', prices: { bookoff: 1700, surugaya: 1800 }, prevPrices: { bookoff: 1700, surugaya: 1800 }, note: '駿河屋(HAC-P-AABPA)1,800円・ブックオフ1,700円とも据置' },
+  { title: 'ポケットモンスター スカーレット', platform: 'Switch', prices: { bookoff: 1200, surugaya: 2200 }, prevPrices: { bookoff: 1200, surugaya: 2000 }, note: '駿河屋(HAC-P-ALZXA)は2,000→2,200円(+200円)で最高値。ブックオフは1,200円据置' },
+  { title: 'ポケットモンスター バイオレット', platform: 'Switch', prices: { bookoff: 1500, surugaya: 2000 }, prevPrices: { bookoff: 1000, surugaya: 2200 }, note: 'ブックオフは1,000→1,500円(+500円)。駿河屋(HAC-P-ALZYA)は2,200→2,000円(-200円)で最高値' },
 ];
 
 
 // ---- ゲーム機本体の実測（2026-07-04調査開始・v5 S1） ----
-// 2026-11-18実測（型番で照合・国内版のみ）:
-//   ブックオフ=宅配買取の買取価格検索(sell.bookoff.co.jp/online/search/keyword/<型番>)の「参考買取価格」（箱・説明書ありの行。【箱説なし】の行は不採用）。10/15までの店頭「高価買取リスト」から出典を変更
-//   ゲオ=宅配買取の買取価格検索(buy.geo-online.co.jp/search/result/?word=)の「最高価格」
+// 2026-12-22実測（型番で照合・国内版のみ。prevPrices=2026-11-18）:
+//   ブックオフ=宅配買取の買取価格検索(sell.bookoff.co.jp/online/search/keyword/<型番>)の「参考買取価格」（箱・説明書ありの行。【箱説なし】の行は不採用）
 //   駿河屋=公式買取検索(suruga-ya.jp/kaitori/search_buy?search_word=<型番>)の掲載価格
-//   レトログ=買取価格表 Switch/PS5(kaitori-retrog.jp/buypricelist/…。ページの更新表記は2026/09/14)。掲載のない機種は省略
-export const HARDWARE_SURVEY_DATE = '2026-11-18';
+//   レトログ=買取価格表 Switch/PS5(kaitori-retrog.jp/buypricelist/…。ページの更新表記は2026/12/22 14:24)。掲載のない機種は省略
+//   ゲオ=宅配買取サイトがメンテナンスで停止中のため対象外（前回値は geoLastHardware）
+export const HARDWARE_SURVEY_DATE = '2026-12-22';
 export const hardwarePrices: TitlePrice[] = [
-  { title: 'Nintendo Switch 2 本体', platform: '本体', prices: { bookoff: 35000, geo: 35000, surugaya: 37000 }, prevPrices: { bookoff: 35000, geo: 35000, surugaya: 38000 }, note: '日本語・国内専用(BEE-S-KB6CA)。駿河屋38,000→37,000円(-1,000円)で最高値を維持。ブックオフ(宅配の参考買取価格)・ゲオとも35,000円。ゲオの多言語対応版は55,000円、ゼルダの伝説 40周年 アニバーサリーエディションは48,000円。レトログの価格表に掲載なし' },
-  { title: 'Switch 有機ELモデル（ホワイト/ネオン）', platform: '本体', prices: { bookoff: 12001, geo: 25000, surugaya: 13000, retrog: 6900 }, prevPrices: { geo: 25000, surugaya: 16000, retrog: 6900 }, note: 'ホワイト(HEG-S-KAAAA)の価格。ゲオ25,000円据置(ネオンも同額)。駿河屋ホワイトは16,000→13,000円(-3,000円)、ネオン(HEG-S-KABAA)は16,000円。ブックオフはホワイト・ネオンとも12,001円(宅配の参考買取価格・箱説なしは9,600円)。レトログはホワイト6,900円・ネオン8,000円' },
-  { title: 'Nintendo Switch（旧型・ネオン 現行パッケージ）', platform: '本体', prices: { bookoff: 5000, geo: 17000, surugaya: 12000, retrog: 5000 }, prevPrices: { geo: 17000, surugaya: 12000, retrog: 5000 }, note: 'バッテリー拡張モデル(HAD-S-KABAH)。ゲオ17,000円・駿河屋12,000円・レトログ5,000円で3社とも据置。ブックオフは5,000円(宅配の参考買取価格・箱説なしは3,751円)' },
-  { title: 'Nintendo Switch Lite', platform: '本体', prices: { bookoff: 5000, geo: 15000, surugaya: 10000, retrog: 3200 }, prevPrices: { geo: 15000, surugaya: 10000, retrog: 3200 }, note: 'ゲオは全10商品(グレー含む)15,000円で据置。駿河屋グレー(HDH-S-GAZAA)10,000円据置。ブックオフはグレー・イエローとも5,000円(宅配の参考買取価格・箱説なしは3,751円)。レトログはイエロー3,200円(グレーは価格表に掲載なし)' },
-  { title: 'PS5 Slim 通常版（CFI-2000）', platform: '本体', prices: { bookoff: 57000, geo: 60000, surugaya: 60000 }, prevPrices: { geo: 60000, surugaya: 60000 }, note: 'ゲオ(CFI-2000)・駿河屋(CFI-2000A01)とも60,000円で据置・同額で最高値。ブックオフは57,000円(宅配の参考買取価格・箱説なしは54,500円)。レトログの価格表に掲載なし' },
-  { title: 'PS5 Slim デジタル・エディション（CFI-2000B）', platform: '本体', prices: { bookoff: 25000, geo: 53000, surugaya: 56000 }, prevPrices: { geo: 53000, surugaya: 53000 }, note: '駿河屋(CFI-2000B01)は53,000→56,000円(+3,000円・「価格上昇中」表示)で最高値。ゲオ53,000円据置。ブックオフは25,000円(宅配の参考買取価格・箱説なしは22,500円)。レトログの価格表に掲載なし' },
-  { title: 'PS5 旧型 通常版（CFI-1200A01）', platform: '本体', prices: { bookoff: 39000, geo: 48000, surugaya: 50000, retrog: 36000 }, prevPrices: { retrog: 38400 }, note: '11/18から型番をCFI-1200A01にそろえて比較(10/15は駿河屋がCFI-1000A01・レトログがCFI-1200A01で型番が混在していたため、前回比はレトログのみ)。レトログ38,400→36,000円(-2,400円)。CFI-1000A01/1100A01は駿河屋50,000円・ゲオ43,000円・ブックオフ35,000円・レトログ32,000円' },
+  { title: 'Nintendo Switch 2 本体', platform: '本体', prices: { bookoff: 37000, surugaya: 37000 }, prevPrices: { bookoff: 35000, surugaya: 37000 }, note: '日本語・国内専用(BEE-S-KB6CA)。ブックオフ(宅配の参考買取価格)は35,000→37,000円(+2,000円)で、37,000円据置の駿河屋と同額。レトログの価格表に掲載なし' },
+  { title: 'Switch 有機ELモデル（ホワイト/ネオン）', platform: '本体', prices: { bookoff: 10000, surugaya: 16000, retrog: 6900 }, prevPrices: { bookoff: 12001, surugaya: 13000, retrog: 6900 }, note: 'ホワイト(HEG-S-KAAAA)の価格。駿河屋は13,000→16,000円(+3,000円・ネオンも16,000円)。ブックオフは12,001→10,000円(箱説なしは8,000円)。レトログはホワイト6,900円・ネオン8,000円' },
+  { title: 'Nintendo Switch（旧型・ネオン 現行パッケージ）', platform: '本体', prices: { bookoff: 3000, surugaya: 12000, retrog: 5000 }, prevPrices: { bookoff: 5000, surugaya: 12000, retrog: 5000 }, note: 'バッテリー拡張モデル(HAD-S-KABAH)。駿河屋12,000円・レトログ5,000円は据置。ブックオフは5,000→3,000円(-2,000円・箱説なしも3,000円)' },
+  { title: 'Nintendo Switch Lite', platform: '本体', prices: { bookoff: 4000, surugaya: 10000, retrog: 4200 }, prevPrices: { bookoff: 5000, surugaya: 10000, retrog: 3200 }, note: '駿河屋グレー(HDH-S-GAZAA)10,000円据置。ブックオフ(グレー)は5,000→4,000円(箱説なしは3,000円)。レトログはイエロー3,200→4,200円(グレーは価格表に掲載なし)' },
+  { title: 'PS5 Slim 通常版（CFI-2000）', platform: '本体', prices: { bookoff: 62000, surugaya: 68000 }, prevPrices: { bookoff: 57000, surugaya: 60000 }, note: '駿河屋(CFI-2000A01)は60,000→68,000円(+8,000円)で最高値。ブックオフは57,000→62,000円(+5,000円・箱説なしは60,000円)。レトログの価格表に掲載なし' },
+  { title: 'PS5 Slim デジタル・エディション（CFI-2000B）', platform: '本体', prices: { bookoff: 25000, surugaya: 60000 }, prevPrices: { bookoff: 25000, surugaya: 56000 }, note: '駿河屋(CFI-2000B01)は56,000→60,000円(+4,000円)で最高値。ブックオフは25,000円据置(箱説なしは22,500円)。レトログの価格表に掲載なし' },
+  { title: 'PS5 旧型 通常版（CFI-1200A01）', platform: '本体', prices: { bookoff: 44000, surugaya: 53000, retrog: 48000 }, prevPrices: { bookoff: 39000, surugaya: 50000, retrog: 36000 }, note: '駿河屋は50,000→53,000円(+3,000円)で最高値。レトログは36,000→48,000円(+12,000円)、ブックオフは39,000→44,000円(+5,000円・箱説なしは42,000円)' },
 ];
 
 // ---- 前回比（高騰/急落）ヘルパー ----
@@ -112,4 +111,30 @@ export function priceDiffRanking(list: TitlePrice[] = crossStorePrices): PriceAn
 // 特定タイトルの行を名前一致で取得（シリーズページ等での動的挿入用）
 export function getPricesByKeyword(keyword: string, list: TitlePrice[] = crossStorePrices): TitlePrice[] {
   return list.filter((t) => t.title.includes(keyword));
+}
+
+// ---- ゲオの前回実測（再開を確認して再調査したら crossStorePrices / hardwarePrices に戻す） ----
+// ゲオの価格が掲載されていた商品について、同じ日の他社価格もそのまま残す（調査日の違う価格を混ぜないため）
+export const GEO_SOFT_SURVEY_DATE = '2026-11-19';
+export const GEO_HARDWARE_SURVEY_DATE = '2026-11-18';
+export const geoLastSoft: TitlePrice[] = [
+  { title: 'ファイアーエムブレム 風花雪月', platform: 'Switch', prices: { bookoff: 3500, geo: 4500, surugaya: 3800 } },
+  { title: 'スーパーマリオパーティ ジャンボリー', platform: 'Switch', prices: { bookoff: 2700, geo: 3000, surugaya: 3000 } },
+  { title: '大乱闘スマッシュブラザーズ SPECIAL', platform: 'Switch', prices: { bookoff: 3000, geo: 3500, surugaya: 3000 } },
+  { title: 'スプラトゥーン3', platform: 'Switch', prices: { bookoff: 2400, geo: 3000, surugaya: 2500 } },
+  { title: 'マリオカート ワールド', platform: 'Switch2', prices: { bookoff: 3500, geo: 4000, surugaya: 5300 } },
+];
+export const geoLastHardware: TitlePrice[] = [
+  { title: 'Nintendo Switch 2 本体', platform: '本体', prices: { bookoff: 35000, geo: 35000, surugaya: 37000 } },
+  { title: 'Switch 有機ELモデル（ホワイト/ネオン）', platform: '本体', prices: { bookoff: 12001, geo: 25000, surugaya: 13000, retrog: 6900 } },
+  { title: 'Nintendo Switch（旧型・ネオン 現行パッケージ）', platform: '本体', prices: { bookoff: 5000, geo: 17000, surugaya: 12000, retrog: 5000 } },
+  { title: 'Nintendo Switch Lite', platform: '本体', prices: { bookoff: 5000, geo: 15000, surugaya: 10000, retrog: 3200 } },
+  { title: 'PS5 Slim 通常版（CFI-2000）', platform: '本体', prices: { bookoff: 57000, geo: 60000, surugaya: 60000 } },
+  { title: 'PS5 Slim デジタル・エディション（CFI-2000B）', platform: '本体', prices: { bookoff: 25000, geo: 53000, surugaya: 56000 } },
+  { title: 'PS5 旧型 通常版（CFI-1200A01）', platform: '本体', prices: { bookoff: 39000, geo: 48000, surugaya: 50000, retrog: 36000 } },
+];
+
+// 最高値が同額の店をすべて並べた表示名（例：ブックオフ・駿河屋）
+export function bestStoresLabel(a: PriceAnalysis): string {
+  return (Object.entries(a.prices) as [StoreKey, number][]).filter(([, v]) => v === a.best.price).map(([k]) => STORE_LABELS[k]).join('・');
 }

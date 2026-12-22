@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
 import { SeriesPriceTable } from '@/components/PriceIndex';
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
-import { getPricesByKeyword, analyzeTitle, STORE_LABELS, PRICE_SURVEY_DATE } from '@/data/prices';
+import { getPricesByKeyword, analyzeTitle, bestStoresLabel, PRICE_SURVEY_DATE } from '@/data/prices';
 
 const KEYWORD = 'スマッシュブラザーズ';
 const MONTH = `${PRICE_SURVEY_DATE.slice(0, 4)}年${Number(PRICE_SURVEY_DATE.slice(5, 7))}月`;
@@ -17,7 +17,7 @@ function main() {
 
 export function generateMetadata(): Metadata {
   const a = main();
-  const best = a ? `${a.best.price.toLocaleString()}円(${STORE_LABELS[a.best.store]})` : '';
+  const best = a ? `${a.best.price.toLocaleString()}円(${bestStoresLabel(a)})` : '';
   return {
     title: `スマブラSPの買取価格はいくら？【${MONTH}】ブックオフ・ゲオ・駿河屋を実測比較`,
     description: `大乱闘スマッシュブラザーズ SPECIALの買取価格を、ブックオフ・ゲオ・駿河屋の公式買取ページで定期的に実測して比較しています。${best ? `${SURVEY}実測の最高値は${best}です。` : ''}店舗間の価格差と高く売るコツについても、実測データにもとづいて解説します。`,
@@ -35,20 +35,20 @@ export function generateMetadata(): Metadata {
 
 export default function SmashBrosPage() {
   const a = main();
-  const bestTxt = a ? `${a.best.price.toLocaleString()}円(${STORE_LABELS[a.best.store]})` : null;
+  const bestTxt = a ? `${a.best.price.toLocaleString()}円(${bestStoresLabel(a)})` : null;
   const gapTxt = a && a.gap > 0 ? `${a.gap.toLocaleString()}円` : null;
 
   const faqs = [
     {
       q: 'スマブラSPの買取価格は現在いくらですか？',
       a: a
-        ? `${SURVEY}の実測では、公表買取価格の最高値は${bestTxt}です(完品基準)。3社とも公表リストに掲載がある定番タイトルで、当ページの表は定期的な実測で更新しています（最終実測日は表に記載）。`
+        ? `${SURVEY}の実測では、公表買取価格の最高値は${bestTxt}です(完品基準)。ブックオフの高価買取リストと駿河屋の公式買取検索に継続して掲載されている定番タイトルで、当ページの表は定期的な実測で更新しています（最終実測日は表に記載）。`
         : '当ページの表(公式価格の実測値・最終実測日を記載)をご覧ください。',
     },
     {
       q: '最も高く売れる店はどこですか？',
       a: a
-        ? `${SURVEY}の実測では${STORE_LABELS[a.best.store]}が${a.best.price.toLocaleString()}円で最高値でした${gapTxt ? `(最安の公表価格との差は${gapTxt})` : ''}。ただし公表価格は予告なく変わることがあり(2026年10月15日→11月19日はブックオフ3,200円→3,000円・ゲオ3,800円→3,500円・駿河屋2,700円→3,000円)、売る直前に当ページの実測表で最新の最高値をご確認ください。`
+        ? `${SURVEY}の実測では${bestStoresLabel(a)}が${a.best.price.toLocaleString()}円で最高値でした${gapTxt ? `(最安の公表価格との差は${gapTxt})` : ''}。ただし公表価格は予告なく変わることがあり(ブックオフは2026年10月15日の3,200円から11月19日に3,000円、駿河屋は2,700円から3,000円に変わり、12月22日は両社とも3,000円でした。ゲオは11月19日の調査で3,500円)、売る直前に当ページの実測表で最新の最高値をご確認ください。`
         : '当ページの実測表で最新の最高値をご確認ください。',
     },
     {
@@ -57,7 +57,7 @@ export default function SmashBrosPage() {
     },
     {
       q: 'スマブラSPを高く売るコツはありますか？',
-      a: '①パッケージ・説明書を揃えた完品にする ②3社の公表価格を見比べて最高値の店に売る(店舗間で数百円の差・実測) ③最新の実測表で価格の動きを確認し、下がる前に売る——の3点です。',
+      a: '①パッケージ・説明書を揃えた完品にする ②各社の公表価格を見比べて最高値の店に売る(11月19日の実測では店舗間で500円の差) ③最新の実測表で価格の動きを確認し、下がる前に売る——の3点です。',
     },
   ];
 
@@ -89,7 +89,7 @@ export default function SmashBrosPage() {
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />スマブラSPを高く売るコツ</h2>
           <div className="space-y-4">
             {[
-              { title: '3社の公表価格を見比べてから売る', description: 'スマブラSPは3社とも公表リストに載る定番タイトルで、店舗間で公表価格に差があります(実測表参照)。最高値の店を選ぶだけで手取りが変わります。' },
+              { title: '店ごとの公表価格を見比べてから売る', description: '12月22日の実測ではブックオフと駿河屋が同額の3,000円でした。前回11月19日の調査ではゲオが3,500円で最も高く、時期によって高い店が変わります。売る直前に各社の価格をご確認ください。' },
               { title: '完品状態で売る', description: '各社の公表価格はパッケージ・説明書ありの完品基準です。ケース割れや欠品は減額対象になります。' },
               { title: '対戦人気があるうちに売る', description: '発売から年数が経っても公表価格が高い部類を維持していますが、Switch 2世代への移行が進むと下落リスクがあります。最新の実測表で価格の動きをご確認ください。' },
             ].map((tip, i) => (
