@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const features = [
   { title: '東証スタンダード上場企業が運営', description: '運営は株式会社テイツー（東証スタンダード上場・岡山市）。公式サイトでは「170店舗以上営業中」「ゲームの年間買取点数は189万点」と案内されています（2026年11月20日確認）。上場企業ならではの情報開示・コンプライアンス体制があり、「実態不明の業者では」という不安が少ないのが安心材料です。' },
   { title: 'その場で査定・即日現金化（店頭）', description: '店頭買取は予約不要・査定無料で、持ち込めばその場で査定・現金の受け取りが可能です（公式「店頭買取 3つのメリット」2026年11月20日確認）。宅配のような発送・入金待ちの時間がなく、すぐに現金化したい方に適しています。' },
-  { title: 'レトロゲーム・周辺機器に強み', description: 'ファミコン・スーファミ等のレトロゲームから最新機種まで幅広く買い取っています。ゲーム専門の買取実績が長く、周辺機器や本・トレカもまとめて持ち込めます。' },
+  { title: 'レトロゲーム・周辺機器に強み', description: 'ファミコン・スーファミ等のレトロゲームから最新機種まで幅広く買い取っています。運営の株式会社テイツーは書籍・ゲーム・トレカなどを扱う総合リユース企業で、周辺機器や本・トレカもまとめて持ち込めます。' },
   { title: '宅配買取「ふるいち宅配買取」も利用可能', description: '旧宅配「ふるいちオンライン」は2026年6月30日で終了しましたが、現在は公式サイト上の「ふるいち宅配買取」が稼働しています（2026年8月4日確認）。査定額3,000円以上で送料無料です。ただし3,000円未満は査定額から1,000円が差し引かれ、キャンセル時の返送料は自己負担のため、少量・低額品の宅配にはご注意ください。' },
 ];
 
@@ -38,19 +38,19 @@ const steps = [
 const faqs = [
   { q: '古本市場（ふるいち）は宅配買取に対応していますか？', a: 'はい。旧宅配「ふるいちオンライン」は2026年6月30日でサービスを終了しましたが、現在は公式サイト（furu1.net）上の「ふるいち宅配買取」が稼働しており、自宅から送って売ることができます（2026年8月4日確認）。査定額3,000円以上で送料無料（3,000円未満は査定額から1,000円差引）、無料段ボールは集荷時にヤマト運輸が持参します。なお、旧サービス終了と現サービスの関係（開始・再開日）についての公式告知は確認できませんでした。' },
   { q: '古本市場の運営会社は信頼できますか？', a: '運営は株式会社テイツー（本社：岡山市南区／東証スタンダード上場）で、埼玉県公安委員会の古物商許可 第431100002846号を取得しています。上場企業として情報開示やコンプライアンス体制が整っており、実態不明の業者ではありません。' },
-  { q: 'レトロゲームも買い取ってもらえますか？', a: 'はい、ファミコン・スーパーファミコン・ゲームボーイなどのレトロゲームから最新機種まで幅広く買取対象です。古本市場・ふるいちはゲーム買取の実績が長く、周辺機器やトレカ・本もまとめて持ち込めます。付属品の有無や動作状態で査定額が変わるため、揃えて持ち込むことをおすすめします。' },
+  { q: 'レトロゲームも買い取ってもらえますか？', a: 'はい、ファミコン・スーパーファミコン・ゲームボーイなどのレトロゲームから最新機種まで幅広く買取対象です。古本市場・ふるいちでは、周辺機器やトレカ・本もまとめて持ち込めます（ゲームの年間買取点数189万点・公式）。付属品の有無や動作状態で査定額が変わるため、揃えて持ち込むことをおすすめします。' },
   { q: '査定料やキャンセル料はかかりますか？', a: '店頭買取は出張費なし・査定料無料で、査定額に納得できなければその場でキャンセルできます。宅配買取（ふるいち宅配買取）も査定は無料で集荷時点の費用はかかりませんが、キャンセル時の返送料は自己負担です。また査定額合計が3,000円未満の場合は査定額から1,000円が差し引かれて入金されるため、少量・低額品は店頭持ち込みが適しています。' },
   { q: '宅配買取の査定日数や入金までの流れは？', a: '査定日数の具体的な日数は公式に記載がありません（「到着次第査定」との案内のみ）。集荷はヤマト運輸で、申込当日は不可・申込日の翌々日以降で日程を選択します。査定額を了承すると3営業日以内に指定口座へ振込されます。本人確認は運転免許証・マイナンバーカードなど写真付き書類が必須で、保険証・学生証は利用できません。' },
   { q: '店頭買取と宅配買取はどちらが得ですか？', a: '店頭は「その場で現金化できる・送料や返送のやり取りが不要」、宅配は「自宅から送れて店舗に行く手間がない」という違いがあります。ふるいちは現在両方に対応しており、査定額3,000円以上なら宅配の送料は無料です。ただし宅配は3,000円未満だと1,000円差引・キャンセル時の返送料自己負担があるため、低額品の売却や近くに店舗がある方には店頭買取が適しています。高値での売却を目指す場合は、当サイトの公式価格を実測した価格DBで各社の買取価格を比較してから判断することをおすすめします。' },
   { q: '店頭買取に予約は必要ですか？', a: '不要です。公式サイトでは店頭買取のメリットとして「予約不要、査定無料」「大量お持ち込みもOK」と案内しています（2026年11月20日確認）。ただし店舗によって買取の取り扱い商品が異なるため、売りたい品が決まっている場合は事前に店舗へご確認いただくと確実です。' },
   { q: '宅配買取の査定結果に返事をしないとどうなりますか？', a: '公式FAQでは、査定結果の通知後7日間以上、承諾または拒否の連絡がない場合は、提示した査定金額に承諾したものとみなして支払いの手続きに進むとされています（2026年11月20日確認）。キャンセルを希望する場合は、通知を受け取ってから7日以内に連絡してください。キャンセル時の返送料は自己負担です。' },
-  { q: '売る前に買取価格を調べる方法はありますか？', a: 'ふるいち公式の買取価格ページで、Switch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に買取上限金額が公開されています（2026年8月1日時点の掲載を確認。価格は常に変動する可能性あり）。2026年11月20日の確認では、公式の買取情報ページに「気になる買取価格を今すぐ検索！」という検索機能があり、ゲーム・古本・CD・DVD/ブルーレイ・トレカ・フィギュアの買取価格を調べられます。あわせて当サイトでは定期的に、ブックオフ・ゲオなど各社の実際の買取価格を調査して掲載しているため、最も高い買取店を比較してから売却先を選べます。' },
+  { q: '売る前に買取価格を調べる方法はありますか？', a: 'ふるいち公式の買取価格ページで、Switch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に買取上限金額が公開されています（2026年12月23日確認・価格表の表記は「2026年12月20日時点」。価格は常に変動する可能性あり）。2026年11月20日の確認では、公式の買取情報ページに「気になる買取価格を今すぐ検索！」という検索機能があり、ゲーム・古本・CD・DVD/ブルーレイ・トレカ・フィギュアの買取価格を調べられます。あわせて当サイトでは定期的に、ブックオフ・ゲオなど各社の実際の買取価格を調査して掲載しているため、最も高い買取店を比較してから売却先を選べます。' },
 ];
 
 export default function FuruichiReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "古本市場（ふるいち）のゲーム買取の評判・口コミは？店頭＋宅配買取の条件を検証", "datePublished": "2026-07-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "古本市場（ふるいち）のゲーム買取の評判・口コミは？店頭＋宅配買取の条件を検証", "datePublished": "2026-07-09", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}))}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: '古本市場（ふるいち）' }]} />
 
@@ -124,12 +124,12 @@ export default function FuruichiReviewPage() {
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>入金</th><td className="py-2">査定了承後、3営業日以内に指定口座へ振込</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>本人確認</th><td className="py-2">写真付き本人確認書類が必須（免許証・マイナンバーカード・パスポート等。<strong>保険証・学生証は不可</strong>）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返事をしない場合</th><td className="py-2">査定結果の通知後<strong>7日間以上</strong>承諾・拒否の連絡がないと、<strong>査定金額に承諾したものとみなされ</strong>支払い手続きに進む（2026年12月9日再確認）</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>ゲーム機の付属品</th><td className="py-2">ストラップ・カバーなどのアクセサリー類は引き取り不可。付いたまま送ると処分されるため、外してから発送（2026年12月9日再確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>アクセサリー類</th><td className="py-2">公式の宅配買取の注意事項では、スマートフォンの買取について「アクセサリー類（保護シート・ストラップ・カバーなど）はお引き取りできません」と案内されています。ゲーム機の付属品についての明記はないため、外して送るか事前に問い合わせると確実です（2026年12月23日確認）</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>申込点数</th><td className="py-2">1点から可</td></tr>
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
-              補足：2026年8月1日〜8月31日の宅配買取申込を対象とした買取UPキャンペーンは終了しています。2026年12月9日の公式確認でも、宅配買取向けのキャンペーンの掲載はなく、店頭でSwitch 2・Switch・PS5・PS4ソフトの「ゲームソフト・まとめ売りキャンペーン」が案内されています（店頭査定金額51円以上の商品が対象・一部店舗は対象外・ふるいち宅配買取は対象外）。また、買取価格表はSwitch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に公式サイトで公開されています（2026年8月1日時点の買取上限金額として掲載）。
+              補足：2026年8月1日〜8月31日の宅配買取申込を対象とした買取UPキャンペーンは終了しています。2026年12月23日の公式確認でも、宅配買取向けのキャンペーンの掲載はなく、店頭でSwitch 2・Switch・PS5・PS4ソフトの「ゲームソフト・まとめ売りキャンペーン」が案内されています（店頭査定金額51円以上の商品が対象・一部店舗は対象外・ふるいち宅配買取は対象外）。また、買取価格表はSwitch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に公式サイトで公開されています（2026年12月23日確認・価格表の表記は「2026年12月20日時点」）。なお、ふるいち宅配買取は2026年12月31日〜2027年1月3日が一部業務の休止期間です。期間中も品物は送れますが、査定は1月4日から再開し、年内の振込手続きは12月30日までです（公式のお知らせ・2026年12月23日確認）。
             </p>
             <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：ふるいち公式「ふるいち宅配買取」案内ページ・ゲーム買取価格表ページ 2026年8月4日確認。<a href="https://www.furu1.net/kaitori/post" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取のご案内</a>（送料・1,000円差引・返送料・本人確認書類・7日間のみなし承諾・付属品）と<a href="https://www.furu1.net/kaitori/sell_game/game-campaign" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト・まとめ売りキャンペーン</a>・<a href="https://www.furu1.net/kaitori/post/post_info" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取の詳細</a>（集荷日程・本人確認書類・1点から可・自己発送不可）は2026年12月9日に再確認</p>
           </div>
@@ -225,13 +225,13 @@ export default function FuruichiReviewPage() {
             <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
               <thead><tr><th className="text-left p-2">サイト</th><th className="p-2">評価</th><th className="p-2">件数</th><th className="text-left p-2">中身</th></tr></thead>
               <tbody>
-                <tr><td className="p-2">みん評（ふるいちオンライン）</td><td className="p-2 text-center">2.84</td><td className="p-2 text-center">118件</td><td className="p-2">2026年6月30日に終了した旧宅配「ふるいちオンライン」名義のページ。みん評自身の要約では<strong>低評価は店舗買取についてのものが多い</strong>とされています（検索結果の表示で確認。ページ本体は当サイトの環境から閲覧できませんでした）</td></tr>
+                <tr><td className="p-2">みん評（古本市場）</td><td className="p-2 text-center">2.84</td><td className="p-2 text-center">120件</td><td className="p-2">URL は旧宅配「ふるいちオンライン」のもので、ページ名は「古本市場」です。みん評の低評価チェッカーでは<strong>低評価の53%が店舗買取について</strong>（店舗販売28%・その他19%）とされています（2026年12月23日・ページ本体で確認）</td></tr>
                 <tr><td className="p-2">ウリドキ（古本市場）</td><td className="p-2 text-center">4.0</td><td className="p-2 text-center">4件</td><td className="p-2">投稿は2017年12月〜2019年12月。分類は古本3件・CD/DVD 1件で、<strong>ゲームの買取についての口コミは0件</strong></td></tr>
               </tbody>
             </table>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://minhyo.jp/furuichionline" target="_blank" rel="nofollow noopener" className="underline">みん評 ふるいちオンライン</a>（2026年10月15日・検索結果の表示）、<a href="https://uridoki.net/shops/3352/reviews" target="_blank" rel="noopener" className="underline">ウリドキ 古本市場の口コミ</a>（2026年10月14日取得）。点数・件数は投稿により変わります。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://minhyo.jp/furuichionline" target="_blank" rel="nofollow noopener" className="underline">みん評 古本市場</a>（2026年12月23日・ページ本体を確認）、<a href="https://uridoki.net/shops/3352/reviews" target="_blank" rel="noopener" className="underline">ウリドキ 古本市場の口コミ</a>（2026年10月14日取得）。点数・件数は投稿により変わります。</p>
             <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>
-              口コミの件数が多いのはみん評（118件）で、評価は2.84と低めです。ウリドキは4件と少なく、ゲームの買取に限った口コミはありません。ゲームの買取に限った評判は、口コミからは判断しにくいのが現状です。
+              口コミの件数が多いのはみん評（120件・2026年12月23日確認）で、評価は2.84と低めです。ウリドキは4件と少なく、ゲームの買取に限った口コミはありません。ゲームの買取に限った評判は、口コミからは判断しにくいのが現状です。
               そのため当サイトでは、口コミの点数ではなく、上の「手数料」「宅配買取の条件」など<strong>公式に書かれている条件</strong>で判断することをおすすめしています。
               店頭で売る場合は、減額があったときに「どの点で何円下がったか」をその場で確認しておくと、ほかの店と比べやすくなります。
             </p>
