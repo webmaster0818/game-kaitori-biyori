@@ -6,9 +6,9 @@ import AuthorBox from '@/components/AuthorBox';
 import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 // 2026-12-11 新設（競合参考ページ拡張・KW「プレイステーション 買取」）。ゲオ宅配買取「買取価格検索」で PlayStation5／PlayStation 5／PlayStation4／PlayStation3／PlayStation2／PlayStation Vita／PlayStation Portable／PlayStation SCPH／PS one を検索（価格が高い順・全ページ）し、カテゴリ「ゲーム機本体」の商品を世代別に当サイトが集計（2026-12-11 2時台）。
-const TITLE = 'プレイステーションの買取価格｜PS5〜初代PSまで世代別に比較（ゲオ宅配買取の本体約520件）【2026年12月11日実測】';
+const TITLE = 'プレイステーションの買取価格｜PS5〜初代PSまで世代別に比較（駿河屋 12月23日・ゲオ宅配 12月11日の実測）';
 const DESCRIPTION =
-  'プレイステーション本体の買取価格を、ゲオの宅配買取で2026年12月11日に世代別に確認しました。PS5は37,000〜115,000円、PS4は16,000〜24,000円、PS3は4,500〜9,000円、初代PSは1,000〜2,000円です。型番ごとの差もまとめています。';
+  'プレイステーション本体の買取価格を世代別にまとめました。12月23日の駿河屋ではPS5 Proが130,000〜140,000円、PS2（SCPH-30000）が8,800円で、PS2・初代PSはゲオ宅配（12月11日）の3倍以上でした。型番ごとの差も比較しています。';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -26,12 +26,36 @@ export const metadata: Metadata = {
 };
 
 const SURVEY_DATE = '2026年12月11日';
+const SG_DATE = '2026年12月23日';
+const SG = (w: string) => `https://www.suruga-ya.jp/kaitori/search_buy?category=&search_word=${encodeURIComponent(w)}`;
 const GEO = (w: string) => `https://buy.geo-online.co.jp/search/result/?word=${encodeURIComponent(w)}&sort=3`;
 
 const linkStyle = { color: 'var(--color-electric-green)', fontWeight: 700 } as const;
 const ext = (href: string, label: string) => (
   <a href={href} target="_blank" rel="noopener noreferrer nofollow" style={linkStyle}>{label}</a>
 );
+
+// 駿河屋 公式買取検索（型番で検索・2026-12-23・Crawl-delay 30秒を守って取得）。通常モデル（同梱版・限定版を除く）の掲載価格。geo は 12/11 のゲオ宅配買取の値（同じ型番が無いものは同世代の範囲）
+const sgRows = [
+  { gen: 'PS5', model: 'PS5 Pro（CFI-7100B01）', word: 'CFI-7100B01', sg: '140,000円', geo: '115,000円' },
+  { gen: 'PS5', model: 'PS5 Pro（CFI-7000B01）', word: 'CFI-7000B01', sg: '130,000円', geo: '115,000円' },
+  { gen: 'PS5', model: 'PS5 slim（CFI-2000A01）', word: 'CFI-2000A01', sg: '68,000円', geo: '66,000円' },
+  { gen: 'PS5', model: 'PS5 slim デジタル・エディション（CFI-2000B01）', word: 'CFI-2000B01', sg: '60,000円', geo: '59,000円' },
+  { gen: 'PS5', model: 'PS5（CFI-1200A01）', word: 'CFI-1200A01', sg: '53,000円', geo: '54,000円' },
+  { gen: 'PS5', model: 'PS5 デジタル・エディション（CFI-1200B01）', word: 'CFI-1200B01', sg: '46,000円', geo: '47,000円' },
+  { gen: 'PS5', model: 'PS5（CFI-1100A01）', word: 'CFI-1100A01', sg: '53,000円', geo: '49,000円' },
+  { gen: 'PS4', model: 'PS4 Pro 2TB（CUH-7200CB01）', word: 'CUH-7200CB01', sg: '23,000円', geo: '24,000円' },
+  { gen: 'PS4', model: 'PS4 薄型 500GB ジェット・ブラック（CUH-2200AB01）', word: 'CUH-2200AB01', sg: '15,000円', geo: '18,000〜19,000円（薄型の範囲）' },
+  { gen: 'PS4', model: 'PS4 初期型 500GB ジェット・ブラック（CUH-1200AB01）', word: 'CUH-1200AB01', sg: '13,000円', geo: '16,000〜19,000円（初期型の範囲）' },
+  { gen: 'PS3', model: 'PS3 500GB チャコール・ブラック（CECH-4300C）', word: 'CECH-4300C', sg: '17,000円', geo: '7,000〜9,000円（後期型の範囲）' },
+  { gen: 'PS3', model: 'PS3 120GB チャコール・ブラック（CECH-2000A）', word: 'CECH-2000A', sg: '8,000円', geo: '5,000〜7,500円（薄型の範囲）' },
+  { gen: 'PS Vita', model: 'PlayStation Vita TV ホワイト（VTE-1000AB01）', word: 'VTE-1000', sg: '24,000円', geo: '20,000円' },
+  { gen: 'PS Vita', model: 'PS Vita Wi-Fiモデル（PCH-2000）', word: 'PCH-2000', sg: '15,000〜22,000円（色で異なる。ブラック16,000円）', geo: '13,000円' },
+  { gen: 'PS2', model: 'PS2（SCPH-30000）', word: 'SCPH-30000', sg: '8,800円', geo: '2,500円' },
+  { gen: 'PS2', model: 'PS2 チャコール・ブラック（SCPH-90000CB）', word: 'SCPH-90000', sg: '14,000円', geo: '—（検索結果に掲載なし）' },
+  { gen: '初代PS', model: 'PlayStation（SCPH-9000）', word: 'SCPH-9000', sg: '6,500円', geo: '2,000円' },
+  { gen: '初代PS', model: 'PS one（SCPH-100・グレー箱）', word: 'SCPH-100', sg: '12,000円', geo: '2,000円' },
+];
 
 // 世代別のまとめ（通常モデル＝同梱版・限定版・ソフト付属なしの記念モデル等を除く）
 const gens = [
@@ -62,9 +86,10 @@ const models = [
 ];
 
 const faqs = [
+  { q: '駿河屋とゲオでは、どちらが高く売れますか？', a: '世代によって異なります。2026年12月23日の駿河屋の掲載価格と12月11日のゲオ宅配買取の価格を同じ型番で比べると、PS5 Pro（CFI-7000B01）は駿河屋130,000円・ゲオ115,000円、PS2（SCPH-30000）は駿河屋8,800円・ゲオ2,500円、初代PS（SCPH-9000）は駿河屋6,500円・ゲオ2,000円で、駿河屋が高い結果でした。一方、PS4 Pro（CUH-7200CB01）は駿河屋23,000円・ゲオ24,000円で、ゲオがやや高い結果でした。ゲオの宅配買取は12月23日時点で停止中です。' },
   { q: 'プレイステーション本体の買取価格はいくらですか？', a: '2026年12月11日にゲオの宅配買取「買取価格検索」で確認した通常モデルの最高価格は、PS5が37,000〜115,000円、PS4が16,000〜24,000円、PS3が4,500〜9,000円、PS Vitaが11,000〜20,000円、PS2が2,500円、初代PlayStation・PS oneが1,000〜2,000円でした。表示は状態の良い品の最高価格で、状態や付属品により下がります。' },
   { q: '一番高く売れるプレイステーションはどれですか？', a: '同日のゲオの検索結果で最も高いのは、PS5 Pro（CFI-7000B01・CFI-7100B01）の115,000円でした。PS5 Pro 30周年 特別セット（限定版）も115,000円です。' },
-  { q: 'PS2や初代プレステはまだ売れますか？', a: 'ゲオの宅配買取では、PS2はSCPH-10000・15000・18000・30000の通常モデルがいずれも2,500円、初代PlayStationはSCPH-1000〜7500が1,000円、SCPH-9000とPS one（SCPH-100）が2,000円でした（2026年12月11日確認）。古い世代は買取店ごとの差が大きいため、PS2・初代PSの個別ページで駿河屋の価格もご確認ください。' },
+  { q: 'PS2や初代プレステはまだ売れますか？', a: 'ゲオの宅配買取では、PS2はSCPH-10000・15000・18000・30000の通常モデルがいずれも2,500円、初代PlayStationはSCPH-1000〜7500が1,000円、SCPH-9000とPS one（SCPH-100）が2,000円でした（2026年12月11日確認）。2026年12月23日の駿河屋では、PS2（SCPH-30000）が8,800円、SCPH-9000が6,500円、PS one（SCPH-100）が12,000円で、古い世代は買取店ごとの差が大きくなっています。' },
   { q: '同じPS5でも型番で価格は変わりますか？', a: '変わります。同日のゲオの価格では、ディスクドライブ搭載のPS5はCFI-2000が66,000円、CFI-1200が54,000円、CFI-1000・1100が49,000円でした。デジタル・エディションは同じ型番で7,000円前後低く、日本語専用のデジタル・エディションは37,000円です。型番は本体のラベルや外箱で確認できます。' },
   { q: 'PSPはいくらで売れますか？', a: '2026年12月11日にゲオの宅配買取で「PlayStation Portable」を検索したところ、本体として表示されたのは同梱版2件（いずれも6,000円）のみでした。PSPの型番別の価格は、駿河屋などの価格を掲載したPSPの買取価格ページでご確認ください。' },
 ];
@@ -72,33 +97,66 @@ const faqs = [
 export default function PlayStationPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'プレイステーションの買取価格｜PS5〜初代PSまで世代別に比較（ゲオ宅配買取）', datePublished: '2026-12-11', dateModified: '2026-12-11', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'プレイステーションの買取価格｜PS5〜初代PSまで世代別に比較（ゲオ宅配買取）', datePublished: '2026-12-11', dateModified: '2026-12-23', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'ハード別', href: '/' }, { name: 'プレイステーション 買取価格' }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>ハード別買取ガイド</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
-            プレイステーションの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>PS5〜初代PSまで世代別にゲオの宅配買取で比較【{SURVEY_DATE}実測】</span>
+            プレイステーションの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>PS5〜初代PSまで世代別に駿河屋とゲオの宅配買取で比較</span>
           </h1>
           <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            プレイステーション本体の買取価格は、{SURVEY_DATE}のゲオの宅配買取で、通常モデルの最高価格がPS5 37,000〜115,000円、PS4 16,000〜24,000円、PS3 4,500〜9,000円、PS Vita 11,000〜20,000円、PS2 2,500円、初代PS 1,000〜2,000円でした。世代ごとの詳しい価格は、各機種のページで駿河屋などと比べています。
+            プレイステーション本体の買取価格は、{SG_DATE}の駿河屋の公式買取検索でPS5 Proが130,000〜140,000円、PS5 slim（CFI-2000A01）が68,000円、PS4 Pro（2TB）が23,000円、PS3（CECH-4300C）が17,000円、PS2（SCPH-30000）が8,800円でした。ゲオの宅配買取（{SURVEY_DATE}）と比べると、PS5はほぼ同じか駿河屋が高く、PS2・初代PSは駿河屋が3〜6倍高い結果でした。ゲオの宅配買取は{SG_DATE}時点で停止中です。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{SURVEY_DATE}（価格は同日にゲオの宅配買取「買取価格検索」で確認）</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{SG_DATE}（駿河屋の価格は同日、ゲオの価格は{SURVEY_DATE}に宅配買取「買取価格検索」で確認）</p>
         </div>
         <FuruichiCta variant="strip" />
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
         <section className="glass-card p-6 mb-12">
-          <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：新しい世代ほど高く、PS3より前は1万円未満です</h2>
+          <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：新しい世代ほど高く、古い世代は駿河屋とゲオの差が大きくなっています</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS5：</span>最高はPS5 Proの115,000円。通常のPS5は型番で37,000〜66,000円。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS4・PS Vita：</span>PS4は16,000〜24,000円、PS Vitaは11,000〜20,000円で、1万円台が中心。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS3以前：</span>PS3は最高9,000円、PS2は2,500円、初代PSは2,000円まで。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS3以前：</span>ゲオ（12月11日）ではPS3は最高9,000円、PS2は2,500円、初代PSは2,000円まで。駿河屋（12月23日）ではPS3（CECH-4300C）17,000円、PS2（SCPH-30000）8,800円、PS one 12,000円で、PS2・初代PSはゲオの3〜6倍の価格でした。</li>
           </ul>
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>掲載価格は状態の良い品の最高価格で、査定額を保証するものではありません。売却の直前に公式ページでご確認ください。</p>
+        </section>
+
+        <section className="mb-12" id="surugaya">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />駿河屋の型番別の買取価格とゲオとの比較（{SG_DATE}実測）</h2>
+          <p className="text-sm leading-7 mb-4" style={{ color: 'var(--color-text-light)' }}>
+            ゲオの宅配買取は{SG_DATE}時点で公式サイトが停止中のため、駿河屋の公式買取検索で各世代の代表的な型番（通常モデル）を{SG_DATE}に検索し、ゲオの宅配買取で{SURVEY_DATE}に確認した価格と並べました。駿河屋の価格は付属品・状態による減額前の掲載価格です。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead><tr><th>世代</th><th>型番</th><th>駿河屋（{SG_DATE}）</th><th>ゲオ宅配（{SURVEY_DATE}・参考）</th></tr></thead>
+              <tbody>
+                {sgRows.map((r) => (
+                  <tr key={r.model}>
+                    <td className="font-bold">{r.gen}</td>
+                    <td>{ext(SG(r.word), r.model)}</td>
+                    <td className="font-bold" style={{ color: 'var(--color-electric-green)' }}>{r.sg}</td>
+                    <td>{r.geo}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：駿河屋 公式買取検索（型番で検索・{SG_DATE}確認）、ゲオ宅配買取「買取価格検索」（{SURVEY_DATE}確認）。ゲオの値で「範囲」とあるものは、同じ型番の掲載がなく同世代の通常モデルの範囲を示しています。</p>
+          <div className="mt-5">
+            <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>比較から分かること</h3>
+            <ul className="text-sm leading-7 space-y-1" style={{ color: 'var(--color-text-light)' }}>
+              <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS5 Proは駿河屋が15,000〜25,000円高い：</span>駿河屋はCFI-7000B01が130,000円、2025年発売のCFI-7100B01が140,000円で、ゲオ（両型番とも115,000円）を上回りました。通常のPS5は両社の差が1,000〜4,000円でした。</li>
+              <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS4はゲオがやや高い型番があった：</span>PS4 Pro 2TB（CUH-7200CB01）は駿河屋23,000円・ゲオ24,000円でした。</li>
+              <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS2・初代PSは駿河屋が3〜6倍：</span>PS2（SCPH-30000）は駿河屋8,800円・ゲオ2,500円、SCPH-9000は6,500円・2,000円、PS oneは12,000円・2,000円でした。古い世代を売るときは、1社だけで決めずに比べることをおすすめします。</li>
+              <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>限定色・限定版は別の価格：</span>駿河屋ではPS2のヨーロピアンオートモービル・カラーコレクション（SCPH-30000R系）が184,800〜250,800円、Vita TVの限定版が31,000〜83,000円など、通常モデルと大きく異なる価格で掲載されています。型番の末尾の記号まで確認してください。</li>
+            </ul>
+            <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>差・倍率は当サイトが上の掲載価格から計算したものです。</p>
+          </div>
         </section>
 
         <section className="mb-12" id="gens">
