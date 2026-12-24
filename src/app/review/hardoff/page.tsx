@@ -45,7 +45,7 @@ const faqs = [
 export default function HardoffReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ハードオフのゲーム買取価格表はある？公式の買取強化・買取できない品物と他5店の公開価格", "datePublished": "2026-07-03", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ハードオフのゲーム買取価格表はある？公式の買取強化・買取できない品物と他5店の公開価格", "datePublished": "2026-07-03", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ハードオフ' }]} />
 
       {/* Hero */}
@@ -148,12 +148,13 @@ export default function HardoffReviewPage() {
                   <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap align-top" style={{ color: 'var(--color-deep-blue)' }}>集荷</th><td className="py-2">指定日時に自宅で集荷（原則 佐川急便）。営業所・コンビニへの持ち込みは不可</td></tr>
                   <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap align-top" style={{ color: 'var(--color-deep-blue)' }}>査定</th><td className="py-2">数日かかる場合があります。結果はメールまたはマイページで確認</td></tr>
                   <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap align-top" style={{ color: 'var(--color-deep-blue)' }}>承諾の方法</th><td className="py-2">「自動で承諾（スピーディ入金）」は査定完了で成立し返却不可／「確認後に承諾（通常入金）」は売却か返却を選択（金額交渉は不可）</td></tr>
-                  <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap align-top" style={{ color: 'var(--color-deep-blue)' }}>入金</th><td className="py-2">本人名義の口座へ銀行振込。売買契約の成立後2〜4営業日</td></tr>
+                  <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap align-top" style={{ color: 'var(--color-deep-blue)' }}>入金</th><td className="py-2">本人名義の口座へ銀行振込。売買契約の成立後2〜4営業日（年末年始は遅れる場合あり・下記）</td></tr>
                   <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap align-top" style={{ color: 'var(--color-deep-blue)' }}>年齢</th><td className="py-2">18歳未満は利用不可</td></tr>
                   <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap align-top" style={{ color: 'var(--color-deep-blue)' }}>法人</th><td className="py-2">法人および適格請求書発行事業者は利用不可（個人のみ）</td></tr>
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://takuhai-kaitori.hardoff.co.jp/guide" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ハードオフ宅配買取「ご利用ガイド」</a>（2026年12月13日 当サイト確認）。条件は変更されることがあるため、申込前に公式ページでご確認ください。</p>
+            <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}><strong>年末年始のお知らせ（2026年12月24日確認）</strong>：ハードオフは、12月31日〜1月3日は金融機関の営業状況により宅配買取・オファー買取の代金の支払いが遅れることがあり、12月24日以降の集荷分は支払いが1月4日以降になる可能性があると告知しています。店頭は12月31日が17時閉店、1月1日は原則休業（一部店舗は営業）、1月2日から通常営業です。急ぐ場合は、予約不要で即日現金化できる店頭買取も案内されています。出典：ハードオフ公式「<a href="https://www.hardoff.co.jp/news/info/n5178/" target="_blank" rel="noopener noreferrer nofollow" className="underline">年末年始の「オファー買取」「ハードオフ宅配買取」代金振込について</a>」（2026年12月16日）、「<a href="https://www.hardoff.co.jp/news/info/n5182/" target="_blank" rel="noopener noreferrer nofollow" className="underline">年末年始の営業時間および休業日のご案内</a>」（2026年12月15日）</p>
           </div>
         </section>
 
