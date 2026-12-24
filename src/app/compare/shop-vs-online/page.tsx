@@ -4,13 +4,14 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 
 export const metadata: Metadata = {
-  title: '店舗買取 vs 宅配買取｜ゲームを売るならどっちがお得？',
+  title: 'ゲーム買取は店舗と宅配どっちが高い？ブックオフ64商品の価格を比較',
+  alternates: { canonical: 'https://gamekaitori-biyori.com/compare/shop-vs-online/' },
   description:
-    'ゲームの店舗買取と宅配買取を8項目で比較しています。手軽さ・即金性・買取金額・交渉・まとめ売り・プライバシー・対応エリア・所要時間の違いを解説し、出張買取という第3の選択肢もご紹介します。目的に合った売り方を選ぶ際の参考にしてください。',
+    'ゲームは店舗買取と宅配買取のどちらが高く売れるか、ブックオフの店頭価格と宅配価格を同じ64商品で比べました（2026年12月24日）。58商品が同額で、差がつくのは手数料と送料です。駿河屋・古本市場の手取りの違い、ゲオの宅配停止も掲載しています。',
   keywords: ['ゲーム 店舗買取 宅配買取 どっち', 'ゲーム 持ち込み 宅配 比較', 'ゲーム買取 店頭 ネット', 'ゲーム 売り方 比較'],
   openGraph: {
     images: ['/og.png'],
-    title: '店舗買取 vs 宅配買取｜ゲームを売るならどっちがお得？',
+    title: 'ゲーム買取は店舗と宅配どっちが高い？ブックオフ64商品の価格を比較',
     description: 'ゲームの店舗買取と宅配買取を8項目で比較しています。第3の選択肢である出張買取もご紹介します。',
     type: 'article',
     locale: 'ja_JP',
@@ -18,15 +19,42 @@ export const metadata: Metadata = {
   },
 };
 
+// ブックオフ公式 2026-12-24：店頭＝bookoff.co.jp/selllist/game/（店舗での価格）、宅配＝sell.bookoff.co.jp の買取価格検索。JANコードで64商品を照合
+const bookoff = [
+  { n: "Nintendo Switch 2 本体（BEE-S-KB6CA）", h: "Switch 2", shop: 37000, mail: 37000 },
+  { n: "マリオカート ワールド", h: "Switch 2", shop: 3500, mail: 3500 },
+  { n: "大乱闘スマッシュブラザーズ SPECIAL", h: "Switch", shop: 3000, mail: 3000 },
+  { n: "スプラトゥーン3", h: "Switch", shop: 2800, mail: 2800 },
+  { n: "あつまれ どうぶつの森", h: "Switch", shop: 1500, mail: 1500 },
+  { n: "ポケットモンスター ハートゴールド", h: "ニンテンドーDS", shop: 6000, mail: 6000 },
+  { n: "ゼルダの伝説 時のオカリナ", h: "Switch 2", shop: 4500, mail: 4000 },
+  { n: "ゼルダの伝説 ブレス オブ ザ ワイルド Nintendo Switch 2 Edition", h: "Switch 2", shop: 4000, mail: 4500 },
+  { n: "ファイナルファンタジー レゾナンス", h: "Switch 2", shop: 4500, mail: 4301 },
+  { n: "リズム天国 ミラクルスターズ", h: "Switch", shop: 4300, mail: 3800 },
+  { n: "ポケットモンスター ブラック2", h: "ニンテンドーDS", shop: 1000, mail: 1001 },
+  { n: "ポケットモンスター ウルトラサン", h: "ニンテンドー3DS", shop: 1000, mail: 1001 },
+];
+
+// 当サイト算出。駿河屋：銀行振込の通信買取手数料880円を差し引き（店頭は手数料なし）。古本市場：宅配は合計3,000円未満で1,000円差し引き
+const net = [
+  { sum: 2000, suruga: null, furu: 1000 },
+  { sum: 3000, suruga: 2120, furu: 3000 },
+  { sum: 10000, suruga: 9120, furu: 10000 },
+  { sum: 30000, suruga: 29120, furu: 30000 },
+];
+
+const yen = (v: number) => `${v.toLocaleString('ja-JP')}円`;
+const src = { color: 'var(--color-electric-green)' } as const;
+
 const comparisonItems = [
   { item: '手軽さ', shop: '店舗まで持ち運ぶ必要あり', online: '自宅で梱包・集荷依頼のみ', winner: '宅配買取' },
-  { item: '即金性', shop: 'その場で現金受け取り', online: '入金まで2〜7日', winner: '店舗買取' },
-  { item: '買取金額', shop: '店舗運営コストの分やや低め', online: 'コストが低い分やや高め', winner: '宅配買取' },
+  { item: '即金性', shop: 'その場で現金受け取り', online: 'ブックオフは集荷から1週間程度、駿河屋は査定だけで4〜14日程度', winner: '店舗買取' },
+  { item: '買取金額', shop: 'ブックオフは64商品中58商品が宅配と同額', online: '手数料・送料の条件によって手取りが下がる場合あり', winner: '状況による' },
   { item: '交渉', shop: '対面で直接交渉可能', online: '基本的に交渉不可', winner: '店舗買取' },
   { item: 'まとめ売り', shop: '大量の場合は持ち運びの負担が大きい', online: '段ボールに詰めて送るだけ', winner: '宅配買取' },
   { item: 'プライバシー', shop: '店舗で対面のため周囲の目あり', online: '自宅で完結、他人に知られない', winner: '宅配買取' },
   { item: '対応エリア', shop: '店舗がある地域のみ', online: '全国どこでも対応', winner: '宅配買取' },
-  { item: '所要時間', shop: '移動+査定で1〜2時間', online: '梱包10分+集荷待ちのみ', winner: '状況による' },
+  { item: '所要時間', shop: '移動と査定の待ち時間がかかる', online: '梱包と集荷の立ち会いが必要', winner: '状況による' },
 ];
 
 const shopFor = [
@@ -46,7 +74,8 @@ const onlineFor = [
 ];
 
 const faqs = [
-  { q: '店舗買取と宅配買取では、買取金額はどちらが高いですか？', a: '一般的に、宅配買取のほうがやや高い傾向があります。宅配買取は店舗の賃料・人件費がかからない分、買取金額に還元されやすいためです。ただし店舗買取では対面交渉で増額できる場合もあるため、一概には言えません。' },
+  { q: '店舗買取と宅配買取では、買取金額はどちらが高いですか？', a: '同じ会社の中では、大きな差はありません。ブックオフが公開している店頭の価格と宅配の価格を2026年12月24日に64商品で比べたところ、58商品が同額、店頭が高いものが3商品、宅配が高いものが3商品でした。手取りの差は、宅配買取の手数料や送料の条件で生じます。' },
+  { q: 'ゲオの買取は店舗とオンラインのどちらがよいですか？', a: '2026年12月23日の確認では、ゲオの宅配買取は不正アクセスの影響によるメンテナンスで停止しており、利用できるのは店頭買取です。再開の時期は公式に案内されていません。' },
   { q: '出張買取はどんなサービスですか？', a: '買取業者のスタッフが自宅を訪問し、その場で査定・現金化を行うサービスです。買取ウリエルが出張買取に対応しており、ゲームは東京・神奈川・千葉・埼玉で利用できます。店舗買取の即金性と宅配買取の手軽さを兼ね備えた第3の選択肢です。' },
   { q: '宅配買取で送料はかかりますか？', a: 'ヒカカク！経由の多くの業者では送料無料で利用できます（買取ウリエルは宅配買取の案内がありません。ティファナは2026年11月3日時点で宅配買取を一時停止中です）。査定キャンセル時の返送料はサービスによって異なるため、事前にご確認ください。' },
   { q: '店舗買取で本人確認書類は必要ですか？', a: 'はい、古物営業法により買取時の本人確認が義務づけられています。運転免許証、マイナンバーカード、パスポートなどの顔写真付き本人確認書類をお持ちください。' },
@@ -57,7 +86,7 @@ const faqs = [
 export default function ShopVsOnlinePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "店舗買取 vs 宅配買取｜ゲームを売るならどっちがお得？", "datePublished": "2026-03-15", "dateModified": "2026-06-14", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取は店舗と宅配どっちが高い？ブックオフ64商品の価格を比較", "datePublished": "2026-03-15", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: '比較', href: '/' }, { name: '店舗 vs 宅配' }]} />
 
       {/* Hero */}
@@ -65,10 +94,10 @@ export default function ShopVsOnlinePage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(96,165,250,0.2)', color: '#60A5FA' }}>比較ガイド</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
-            店舗買取 vs 宅配買取 どっちがお得？
+            ゲーム買取は店舗と宅配どっちが高い？
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            ゲームを売る際に、店舗へ持ち込むか、ネットで宅配買取を利用するかについて、手軽さ・即金性・買取金額など8項目で比較しています。出張買取という第3の選択肢もあわせて解説します。
+            ブックオフの店頭価格と宅配価格を同じ64商品で比べると、58商品が同額でした（2026年12月24日・当サイト調べ）。どちらが得かは、買取価格よりも手数料・送料・入金までの日数で決まります。
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/" className="btn-primary py-2.5 px-6">
@@ -79,6 +108,78 @@ export default function ShopVsOnlinePage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        {/* 価格の実測 */}
+        <section className="mb-12" id="price">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ブックオフの店頭価格と宅配価格の比較（64商品）</h2>
+          <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>
+            ブックオフは、店舗での買取価格と宅配買取の買取価格を別々のページで公開しています。店頭の「ゲーム高価買取リスト」に載っている64商品を、商品のバーコード番号で宅配の価格検索と照合しました。
+          </p>
+          <div className="grid grid-cols-3 gap-3 mb-6 text-center">
+            {[['同額', '58商品'], ['店頭が高い', '3商品'], ['宅配が高い', '3商品']].map(([a, b]) => (
+              <div key={a} className="glass-card p-4">
+                <p className="text-xs" style={{ color: 'var(--color-text-light)' }}>{a}</p>
+                <p className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>{b}</p>
+              </div>
+            ))}
+          </div>
+          <div className="overflow-x-auto">
+            <table className="comparison-table" style={{ minWidth: 0, tableLayout: 'fixed', width: '100%' }}>
+              <thead><tr><th style={{ width: '38%' }}>商品</th><th>店頭</th><th>宅配</th><th>差</th></tr></thead>
+              <tbody>
+                {bookoff.map((x) => (
+                  <tr key={x.n}>
+                    <td className="text-sm"><span className="font-bold">{x.n}</span><br /><span className="text-xs">{x.h}</span></td>
+                    <td className="text-sm whitespace-nowrap">{yen(x.shop)}</td>
+                    <td className="text-sm whitespace-nowrap">{yen(x.mail)}</td>
+                    <td className="text-sm">{x.shop === x.mail ? '同額' : <>{x.shop > x.mail ? '店頭が' : '宅配が'}<br />{yen(Math.abs(x.shop - x.mail))}高い</>}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>
+            表には、差があった6商品すべてと、同額だった58商品のうち6商品を載せています。64商品をすべて売った場合の合計は、店頭が223,400円、宅配が222,703円で、差は697円でした。宅配が高い3商品のうち2商品は、差が1円です。差が大きいのは発売から日が浅いソフトや人気作で、どちらが高いかは商品によって分かれました。
+          </p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
+            出典：<a href="https://www.bookoff.co.jp/selllist/game/index.html" target="_blank" rel="noopener noreferrer nofollow" style={src}>ブックオフ「ゲーム高価買取リスト」（店頭）</a>、<a href="https://sell.bookoff.co.jp/" target="_blank" rel="noopener noreferrer nofollow" style={src}>ブックオフ宅配買取「買取価格検索」</a>（いずれも2026年12月24日確認）。高価買取の対象になっている商品だけの比較で、すべてのゲームに当てはまるとは限りません。宅配の価格は参考価格で、状態や在庫状況により変わります。ハートゴールド・ソウルシルバーの宅配は、ポケウォーカーと外箱が付いた品の価格です（ポケウォーカーなしのハートゴールドは2,000円）。
+          </p>
+        </section>
+
+        {/* 手取りの差 */}
+        <section className="mb-12" id="fee">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />手数料・送料を引いた手取りの差</h2>
+          <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>
+            買取価格が同じでも、宅配では手数料が引かれる会社があります。査定額が同じだった場合の手取りを計算しました。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="comparison-table" style={{ minWidth: 480 }}>
+              <thead><tr><th>査定額の合計</th><th>店頭（手数料なし）</th><th>駿河屋の宅配</th><th>古本市場の宅配</th></tr></thead>
+              <tbody>
+                {net.map((x) => (
+                  <tr key={x.sum}>
+                    <td className="font-bold text-sm whitespace-nowrap">{yen(x.sum)}</td>
+                    <td className="text-sm whitespace-nowrap">{yen(x.sum)}</td>
+                    <td className="text-sm">{x.suruga === null ? '1,120円から送料を引いた額' : yen(x.suruga)}</td>
+                    <td className="text-sm whitespace-nowrap">{yen(x.furu)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-2 text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>
+            <li>・<strong>駿河屋：</strong>宅配の「あんしん買取」は通信買取手数料が銀行振込で880円かかります。見積もりが3,000円以上で送料が無料になり、1箱の買取金額が1,500円未満の場合は送料を請求されることがあります。公式は店舗への持ち込みを「手数料なし」と案内しています。</li>
+            <li>・<strong>古本市場（ふるいち）：</strong>宅配は査定額3,000円以上で送料無料です。3,000円未満の場合は査定額から1,000円が差し引かれます。</li>
+            <li>・<strong>ブックオフ：</strong>宅配は送料・手数料とも無料です。ゲーム・DVD・CDのいずれかが3点以上、または買取価格1,000円以上のソフト1点から申し込めます。</li>
+            <li>・<strong>ゲオ：</strong>宅配買取は2026年12月23日の確認で停止中です。経緯は<Link href="/guide/geo-takuhai/" style={src}>ゲオの宅配買取の状況</Link>でご説明しています。</li>
+          </ul>
+          <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>
+            売りたいゲームが少なく、合計が3,000円に届かない場合は店頭が有利です。まとめて売る場合は手数料の影響が小さくなるため、持ち運びの手間が省ける宅配が選びやすくなります。
+          </p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
+            出典：<a href="https://www.suruga-ya.jp/man/kaitori/ansin.html" target="_blank" rel="noopener noreferrer nofollow" style={src}>駿河屋「あんしん買取」</a>、<a href="https://www.suruga-ya.jp/man/kaitori/shop_ansin.html" target="_blank" rel="noopener noreferrer nofollow" style={src}>駿河屋「あんしん持込」</a>、<a href="https://www.furu1.net/kaitori/post" target="_blank" rel="noopener noreferrer nofollow" style={src}>古本市場「宅配買取のご案内」</a>、<a href="https://sell.bookoff.co.jp/online/guide/process" target="_blank" rel="noopener noreferrer nofollow" style={src}>ブックオフ宅配買取「買取の流れ」</a>（いずれも2026年12月24日確認）。手取りの金額は当サイトの計算です。
+          </p>
+        </section>
+
         {/* Comparison Table */}
         <section className="mb-12">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />8項目比較表</h2>
@@ -172,7 +273,7 @@ export default function ShopVsOnlinePage() {
             </div>
             <div className="glass-card p-5">
               <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>② キャンセル時の返送料</h3>
-              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>店頭は断ってそのまま持ち帰れますが、宅配は査定額に納得できない場合の返送料や返送条件が業者で異なります（ゲオは査定後キャンセルの返送料が無料、一部業者は自己負担）。「7日以内に返事がないと自動承認」などの期限を設けている業者もあるため、申込前に必ずご確認ください。</p>
+              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>店頭は断ってそのまま持ち帰れますが、宅配は査定額に納得できない場合の返送料や返送条件が業者で異なります。ブックオフと駿河屋は、返送料が利用者の負担です。「7日以内に返事がないと自動承認」などの期限を設けている業者もあるため、申込前に必ずご確認ください。</p>
             </div>
             <div className="glass-card p-5">
               <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>③ ゲーム機本体のデータ初期化</h3>
@@ -180,7 +281,7 @@ export default function ShopVsOnlinePage() {
             </div>
             <div className="glass-card p-5">
               <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>④ 同じソフトでも査定額に差</h3>
-              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>店頭は店舗ごとの在庫状況、宅配は全国相場とキャンペーンが反映されます。当サイトの調査でも、同じソフトの価格がチェーン間で1,000円以上異なる例がありました。即金性を重視する場合は店頭、最高値を狙う場合は宅配で複数社を比較する方法が基本です。</p>
+              <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>店頭と宅配の差よりも、会社ごとの差のほうが大きくなりがちです。当サイトの調査でも、同じソフトの価格がチェーン間で1,000円以上異なる例がありました。店頭か宅配かを決める前に、複数の会社の公開価格を見比べることをおすすめします。</p>
             </div>
           </div>
         </section>
