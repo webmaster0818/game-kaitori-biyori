@@ -4,9 +4,9 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
 
-const TITLE = 'Wii Uの初期化方法｜［本体設定］＞［本体の初期化］の場所と、売る前に確認すること（ニンテンドーネットワークID・USB記録メディア・再ダウンロード）・Wii U本体の買取価格【2026年12月7日確認】';
+const TITLE = 'Wii Uの初期化方法｜［本体設定］＞［本体の初期化］の場所・できないときの確認・売る前の注意と、Wii U本体の買取価格（駿河屋 2026年12月24日実測）';
 const DESCRIPTION =
-  'Wii Uの初期化を、任天堂のWii U電子説明書とお客様へのお知らせの記載でまとめました。初期化メニューの場所、初期化の前に確認すること（ニンテンドーネットワークID・USB記録メディア・ソフトの再ダウンロード）、ゲオで確認したWii U本体の買取価格を掲載しています。';
+  'Wii Uの初期化方法を任天堂のWii U電子説明書とお知らせの記載でまとめました。初期化メニューの場所、できないときの確認、売る前の注意（ニンテンドーネットワークID・USB記録メディア・再ダウンロード）と、駿河屋で2026年12月24日に確認した本体15セットの買取価格を掲載しています。';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -29,6 +29,8 @@ const SRC_ONLINE_END = 'https://support.nintendo.com/jp/information/2023/1004.ht
 const SRC_BALANCE = 'https://support.nintendo.com/jp/information/2024/0124.html';
 const SRC_SUPPORT = 'https://support.nintendo.com/jp/wiiu/index.html';
 const GEO_SEARCH = 'https://buy.geo-online.co.jp/search/result/';
+const PRICE_DATE = '2026年12月24日';
+const SURUGAYA_URL = `https://www.suruga-ya.jp/kaitori/search_buy?category=&search_word=${encodeURIComponent('WiiU本体')}`;
 
 const linkStyle = { color: 'var(--color-electric-green)', fontWeight: 700 } as const;
 const ext = (href: string, label: string) => (
@@ -43,6 +45,25 @@ const checks = [
   { item: 'USB記録メディア', fact: 'Wii U本体で初期化したUSB記録メディアは、ほかのWii U本体に接続してもデータの保存や読み込みができません。', action: 'USB記録メディアにソフトやデータを保存している場合は、本体と一緒に手放すかどうかを先に決めます。' },
   { item: '保護者による使用制限', fact: '使用制限を設定していると、制限した項目以外に本体の初期化なども自動的に制限されます。', action: '初期化できない場合は、使用制限の設定（暗証番号）を確認します。' },
   { item: '新しいWii Uへ移す場合', fact: '［本体設定］＞［ソフトとデータの引っ越し］で、Wii U同士の引っ越しができます。引っ越ししたデータは、引っ越し元の本体から消去されます。', action: '引っ越し先の本体にあったデータ（セーブデータやユーザーを含む）は上書きされるため、引っ越し先の内容を先に確認します。' },
+];
+
+// 駿河屋 公式買取検索「WiiU本体」（関連度順・価格の高い順の各1〜2ページ目・2026-12-24 16時台）の国内版の本体セット。海外版・周辺機器・「メールにてお見積」の商品は除外
+const suruga: { name: string; model: string; price: number }[] = [
+  { name: 'WiiU本体 ポッ拳 POKKEN TOURNAMENT セット', model: 'WUP-S-KAHR', price: 16000 },
+  { name: 'WiiU本体 マリオカート8セット kuro', model: 'WUP-S-KAGH', price: 13000 },
+  { name: 'WiiU本体 幻影異聞録♯FE Fortissimo Edition セット', model: 'WUP-S-KAHN', price: 13000 },
+  { name: 'Wii U本体 すぐに遊べるファミリープレミアムセット(クロ)', model: 'WUP-S-KAFS', price: 12000 },
+  { name: 'WiiU本体 スーパーマリオメーカー スーパーマリオ30周年セット', model: 'WUP-S-WAGZ', price: 10000 },
+  { name: 'WiiU本体 スプラトゥーンセット (amiibo アオリ・ホタル付)', model: 'WUP-S-WAHT', price: 10000 },
+  { name: 'WiiU プレミアムセット モンスターハンター3G HDver', model: 'WUP-S-KAFD', price: 9400 },
+  { name: 'Wii U プレミアムセット(32GB) shiro 本体', model: 'WUP-SWAFC', price: 8500 },
+  { name: 'WiiU本体 すぐに遊べるスポーツプレミアムセット', model: 'WUP-S-WAFU', price: 8200 },
+  { name: 'WiiU本体 マリオカート8セット shiro', model: 'WUP-S-WAGH', price: 8000 },
+  { name: 'ゼノブレイドクロス セット(WiiU本体同梱)', model: 'WUP-S-KAGL', price: 7900 },
+  { name: 'WiiU本体 スーパーマリオメーカーセット', model: 'WUP-S-WAHA', price: 7600 },
+  { name: 'WiiU本体 PREMIUM SET(kuro)', model: '—', price: 7500 },
+  { name: 'Wii U本体 すぐに遊べるファミリープレミアムセット(シロ)', model: '—', price: 6800 },
+  { name: 'WiiU本体 BASIC SET(shiro)', model: '—', price: 6000 },
 ];
 
 type P = { name: string; price: string };
@@ -65,7 +86,7 @@ const faqs = [
 export default function WiiuResetPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'Wii Uの初期化方法｜初期化メニューの場所と売る前に確認すること', datePublished: '2026-12-07', dateModified: '2026-12-07', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'Wii Uの初期化方法｜初期化メニューの場所と売る前に確認すること', datePublished: '2026-12-07', dateModified: '2026-12-24', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: 'Wii Uの初期化' }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -75,9 +96,9 @@ export default function WiiuResetPage() {
             Wii Uの初期化方法<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>初期化メニューの場所と、売る前に確認すること【{CHECKED}確認】</span>
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            Wii Uの初期化は、Wii Uメニューの［本体設定］＞［本体の初期化］から行います。初期化の前に、ニンテンドーネットワークID・USB記録メディア・ダウンロードしたソフトの扱いを確認しておくと、売ったあとに困ることを防げます。本ページでは任天堂の電子説明書とお知らせの記載を1表に整理し、Wii U本体の買取価格も掲載しています。
+            Wii Uの初期化は、Wii Uメニューの［本体設定］＞［本体の初期化］から行います。初期化の前に、ニンテンドーネットワークID・USB記録メディア・ダウンロードしたソフトの扱いを確認しておくと、売ったあとに困ることを防げます。本ページでは任天堂の電子説明書とお知らせの記載を1表に整理し、駿河屋で{PRICE_DATE}に確認したWii U本体の買取価格も掲載しています。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{CHECKED}（手順は任天堂のWii U電子説明書・お客様へのお知らせ、買取価格はゲオの宅配買取「買取価格検索」で同日に確認）</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{PRICE_DATE}（買取価格は同日に駿河屋の公式買取検索で確認。手順は{CHECKED}に任天堂のWii U電子説明書・お客様へのお知らせで確認）</p>
         </div>
         <FuruichiCta variant="strip" />
       </section>
@@ -89,7 +110,7 @@ export default function WiiuResetPage() {
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>場所：</span>Wii Uメニューの［本体設定］にある［本体の初期化］。本体設定はすべてのユーザーに共通です。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>IDの消去とは別：</span>ニンテンドーネットワークIDを「消去」するとeショップの残高なども削除されます。IDを残したい場合は消去しません。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>再ダウンロード：</span>購入済みソフトの再ダウンロードは、2023年10月のお知らせ時点で引き続き利用可能（将来終了予定）とされています。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>買取価格：</span>ゲオでWii U本体のセットは3,500〜4,000円でした（{CHECKED}）。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>買取価格：</span>駿河屋では国内版の本体セット15商品が6,000〜16,000円でした（{PRICE_DATE}）。同じセットでも色（クロ／シロ）で最大5,200円の差があります。</li>
           </ul>
         </section>
 
@@ -131,7 +152,28 @@ export default function WiiuResetPage() {
         </section>
 
         <section className="mb-12" id="price">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />参考：Wii U本体の買取価格（ゲオ・{CHECKED}実測）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />参考：Wii U本体の買取価格（駿河屋・{PRICE_DATE}実測）</h2>
+          <div className="overflow-x-auto mb-4">
+            <table className="comparison-table">
+              <thead><tr><th>本体セット（駿河屋の記載）</th><th>型番</th><th>買取価格</th></tr></thead>
+              <tbody>
+                {suruga.map((r) => (
+                  <tr key={r.name}>
+                    <td className="font-bold text-sm">{r.name}</td>
+                    <td className="text-sm">{r.model}</td>
+                    <td className="font-bold text-sm" style={{ color: 'var(--color-electric-green)' }}>{r.price.toLocaleString('ja-JP')}円</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-2 text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>色で価格が違う：</span>マリオカート8セットはkuro 13,000円・shiro 8,000円、ファミリープレミアムセットはクロ 12,000円・シロ 6,800円でした。本体の色を確認してから価格を調べてください。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>セットの最高値：</span>ポッ拳 POKKEN TOURNAMENT セットの16,000円で、ソフトの付かないBASIC SET（shiro・6,000円）の約2.7倍でした。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>GamePad単体：</span>WiiU GamePadはkuro 1,900円・shiro 2,000円でした。GamePadが欠けた本体は減額の対象になります。</li>
+          </ul>
+          <p className="text-xs mb-6" style={{ color: 'var(--color-text-light)' }}>出典：{ext(SURUGAYA_URL, '駿河屋 公式買取検索「WiiU本体」')}（{PRICE_DATE}確認・買取価格の高い順の検索結果で、国内版の本体セットの最安6,000円まで確認）。国内版の本体セットのみを価格の高い順に掲載し、海外版・周辺機器・「メールにてお見積」の商品は除いています。表示は付属品がそろった状態の掲載価格で、査定額を保証するものではありません。</p>
+          <h3 className="font-bold mb-3" style={{ color: 'var(--color-deep-blue)' }}>参考：ゲオの宅配買取（{CHECKED}確認）</h3>
           <div className="overflow-x-auto">
             <table className="comparison-table">
               <thead><tr><th>本体</th><th>最高価格</th></tr></thead>
@@ -145,7 +187,7 @@ export default function WiiuResetPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext(GEO_URL, 'ゲオ 宅配買取「買取価格検索」')}（{CHECKED}確認・ゲーム機本体の検索結果）。同梱版（ソフト付き）は4,000円、ソフトの付属が無いセットは3,500円の表示が中心でした。表示は状態の良い品の最高価格で、査定額を保証するものではありません。他社との比較は<Link href="/hardware/wii-u/" style={linkStyle}>Wii Uの買取価格</Link>をご覧ください。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext(GEO_URL, 'ゲオ 宅配買取「買取価格検索」')}（{CHECKED}確認・ゲーム機本体の検索結果）。同梱版（ソフト付き）は4,000円、ソフトの付属が無いセットは3,500円の表示が中心でした。表示は状態の良い品の最高価格で、査定額を保証するものではありません。ゲオの宅配買取は2026年12月21日11時40分から受付を停止しており（再開時期は未定・12月23日に当サイトで公式の案内を確認）、{CHECKED}の値を参考として残しています。{PRICE_DATE}の駿河屋の掲載価格は、マリオカート8セット・ファミリープレミアムセットでこのゲオの値の約1.7〜3.3倍でした。他社との比較は<Link href="/hardware/wii-u/" style={linkStyle}>Wii Uの買取価格</Link>をご覧ください。</p>
         </section>
 
         <section className="mb-12">

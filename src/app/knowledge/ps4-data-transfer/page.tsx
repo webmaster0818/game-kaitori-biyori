@@ -5,14 +5,14 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
 import { hwPrices, HW_CHECKED } from '@/data/hardware-prices';
 
-const TITLE = 'PS4のデータ移行のやり方｜PS4・PS5への移行先別の手順と、移せないデータ・売る前の初期化【PlayStation公式で確認】';
+const TITLE = 'PS4のデータ移行のやり方｜PS4へ・PS5への手順、PS5からPS4へ戻す方法と移せないデータ【2026年12月・PlayStation公式で確認】';
 const DESCRIPTION =
-  'PS4のデータ移行を、別のPS4へ移す場合とPS5へ移す場合に分けて、PlayStation公式サポートの記載どおりに整理しました。移せないデータ、USB・クラウドでの代替手段、移行後に古いPS4を売る前の初期化の手順も記載しています。';
+  'PS4のデータ移行を、別のPS4へ移す場合とPS5へ移す場合に分けて、PlayStation公式サポートの記載どおりに整理しました。PS5からPS4へセーブデータを戻す方法、同じアカウントが必要な理由、子どもアカウントの扱い、移行後に古いPS4を売る前の初期化も記載しています。';
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ['ps4 データ移行', 'ps4 データ移行 やり方', 'ps4 ps5 データ移行', 'ps4 データ移行 できないもの', 'ps4 売る前 初期化'],
+  keywords: ['ps4 データ移行', 'ps5からps4 データ移行', 'ps4 データ移行 アカウント', 'ps4 データ移行 やり方', 'ps4 ps5 データ移行', 'ps4 データ移行 できないもの', 'ps4 売る前 初期化'],
   alternates: { canonical: 'https://gamekaitori-biyori.com/knowledge/ps4-data-transfer/' },
   openGraph: {
     images: ['/og.png'],
@@ -24,7 +24,8 @@ export const metadata: Metadata = {
   },
 };
 
-const CHECKED = '2026年12月6日';
+const CHECKED = '2026年12月24日';
+const SRC_CLOUD = 'https://www.playstation.com/ja-jp/support/subscriptions/ps5-ps-plus-cloud-storage/';
 const SRC_PS4 = 'https://www.playstation.com/ja-jp/support/hardware/ps4-transfer-data-between-two-ps4s/';
 const SRC_PS5 = 'https://www.playstation.com/ja-jp/support/hardware/transfer-games-saved-data-ps4-ps5/';
 const SRC_DISPOSE = 'https://www.playstation.com/ja-jp/support/hardware/transfer-dispose-console/';
@@ -66,6 +67,8 @@ const faqs = [
   { q: 'PS4のデータ移行にLANケーブルは必要ですか？', a: '無線で移行する場合も、PS4同士をつなぐLANケーブルが1本必要です。有線で移行する場合は、両方のPS4をLANケーブルで同じルーターに接続します。PS4からPS5へ移す場合は、両方の本体が有線でネットワークに接続されていれば、本体同士をLANケーブルで直結する必要はありません。' },
   { q: 'PS4からPS5へは何台分まとめて移行できますか？', a: '公式サポートでは、1台のPS4/PS5から1台のPS5へのみデータ移行が可能と記載されています。' },
   { q: 'データ移行が途中で止まる場合はどうすればよいですか？', a: '公式サポートでは、PlayStationのステータスを確認する、モデムやルーターを再起動する、無線の場合は有線での利用も検討する、不要なデータやアプリケーションを削除して転送するデータ量を減らす、といった対処が案内されています。' },
+  { q: 'PS5からPS4へデータ移行できますか？', a: 'PlayStation公式サポートには、PS5からPS4へ本体同士でデータを移す手順は掲載されていません（2026年12月24日確認）。PS5でプレイしたPS4ゲームのセーブデータは、PlayStation Plusのクラウドストレージにアップロードし、PS4でダウンロードすることで移せます。' },
+  { q: '別のアカウントのPS4へデータ移行できますか？', a: '公式サポートの手順では、PS4→PS4・PS4→PS5のどちらも、移行元と移行先で同じアカウントにサインインすることが前提です。別のアカウント同士で移行する手順は掲載されていません。' },
   { q: 'PS4本体を交換せずに、新しいPS4へHDDだけ付け替えられますか？', a: 'できません。公式サポートのよくある質問で、PS4の内蔵HDDを別の本体に取り付けると再フォーマットされ、中のデータがすべて消去されると記載されています。' },
 ];
 
@@ -73,7 +76,7 @@ export default function Ps4DataTransferPage() {
   const ps4Rows = hwPrices.filter((r) => r.family === 'PS4');
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'PS4のデータ移行のやり方｜PS4・PS5への移行先別の手順と、移せないデータ・売る前の初期化', datePublished: '2026-12-06', dateModified: '2026-12-06', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'PS4のデータ移行のやり方｜PS4・PS5への移行先別の手順と、移せないデータ・売る前の初期化', datePublished: '2026-12-06', dateModified: '2026-12-24', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: 'PS4のデータ移行' }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -96,7 +99,8 @@ export default function Ps4DataTransferPage() {
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS4→PS4：</span>新しいPS4に保存されていたデータはすべて消去されます。古いPS4のデータは残ります。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS4→PS5：</span>データは「コピー」として移されます。PS5の初期設定中に移すと、ユーザー情報や本体設定も引き継げます。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>移行の前に：</span>両方の本体のシステムソフトウェアを最新にし、同じアカウントでサインインします。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>移行の前に：</span>両方の本体のシステムソフトウェアを最新にし、同じアカウントでサインインします。別のアカウント同士での移行手順は公式に掲載されていません。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS5からPS4へ：</span>本体同士で移す公式の手順はありません。PS4ゲームのセーブデータに限り、PlayStation Plusのクラウドストレージ経由でPS4へ戻せます（<a href="#ps5-to-ps4" style={linkStyle}>手順</a>）。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>古いPS4を売るなら：</span>移行してもデータは残るため、最後に［設定］＞［初期化］で初期化します。</li>
           </ul>
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：PlayStation公式サポート {ext(SRC_PS4, '「別のPS4からデータを移行する」')}・{ext(SRC_PS5, '「PS4 / PS5からPS5にデータを移行する」')}（{CHECKED}確認）。</p>
@@ -162,6 +166,12 @@ export default function Ps4DataTransferPage() {
             <li>PS5の初期設定中なら、データ移行の画面で案内に従います。初期設定後なら［設定］＞［システム］＞［システムソフトウェア］＞［データ転送］＞［続ける］を選びます。</li>
             <li>移行中にPS5が自動で再起動します。再起動後も一部のデータは移行が続き、進み具合はコントロールセンターの［ダウンロード / アップロード］で確認できます。</li>
           </ol>
+          <ul className="space-y-2 text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>
+            <li>・ゲームのサムネイルがゲームホームに表示されたら、ほかのデータの移行中でもそのゲームを遊べます。</li>
+            <li>・移行元の本体のログインパスコードは、PS5にもそのまま引き継がれます。PS5へのログイン時も同じパスコードを入力します。</li>
+            <li>・PS4でUSB拡張ストレージを使っていた場合は、そのドライブをPS5に接続するだけで、保存されているゲームデータにアクセスできます。</li>
+            <li>・ファミリーメンバー（子ども）のアカウントは、PS5の初期設定中にはデータを移行できません。子どものアカウントの初期設定を済ませてから移行するか、初期設定をファミリーメンバー（大人）で行い、その際に大人と子どもの両方のアカウントからデータを移行します。</li>
+          </ul>
           <div className="glass-card p-6 mt-6">
             <h3 className="font-bold mb-3" style={{ color: 'var(--color-deep-blue)' }}>初期設定中と初期設定後で移せるデータが違います</h3>
             <div className="overflow-x-auto">
@@ -180,6 +190,25 @@ export default function Ps4DataTransferPage() {
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext(SRC_PS5, 'PlayStation公式サポート「PS4 / PS5からPS5にデータを移行する」')}（{CHECKED}確認）。</p>
         </section>
 
+        <section className="mb-12" id="ps5-to-ps4">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />PS5からPS4へデータを戻したいとき</h2>
+          <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
+            PlayStation公式サポートに掲載されている本体同士のデータ移行は、「別のPS4からPS4へ」と「PS4 / PS5からPS5へ」の2種類です。PS5からPS4へ本体同士で移す手順は掲載されていません（{CHECKED}確認）。PS5でプレイしたPS4ゲームのセーブデータは、PlayStation Plusのクラウドストレージを経由してPS4へ移せます。
+          </p>
+          <ol className="space-y-2 text-sm list-decimal pl-5" style={{ color: 'var(--color-text-light)' }}>
+            <li>PS5で［設定］＞［セーブデータとゲーム／アプリ設定］＞［セーブデータ（PS4）］を選びます。</li>
+            <li>［本体ストレージからアップロードまたは削除］＞［クラウドストレージにアップロードする］タブで、移したいセーブデータを選んで［アップロード］します。</li>
+            <li>PS4で同じアカウントにサインインし、オンラインストレージからセーブデータをダウンロードします。</li>
+          </ol>
+          <ul className="space-y-2 text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>
+            <li>・クラウドストレージはPlayStation Plus加入者向けの機能です。保存できる量は、PS4のセーブデータが最大100GB・1,000ファイルまでと案内されています。</li>
+            <li>・PS5ゲームのセーブデータは、PS5からUSBドライブにコピーできないと公式に記載されています。</li>
+            <li>・PS5の自動同期は、PS4ゲームの場合はクラウドへの自動アップロードのみで、PS5本体への取り込みは手動のダウンロードが必要です。</li>
+          </ul>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：PlayStation公式サポート {ext(SRC_CLOUD, '「PS5のPlayStation Plusクラウドストレージ」')}・{ext(SRC_PS5, '「PS4 / PS5からPS5にデータを移行する」')}（{CHECKED}確認）。PS4側のダウンロード画面の項目名は、本体のシステムソフトウェアのバージョンによって異なる場合があります。</p>
+          <p className="text-sm mt-3" style={{ color: 'var(--color-text-light)' }}>PS5から別のPS5へ移す方法（本体間のデータ転送・クラウド・USBの比較）は<Link href="/knowledge/ps5-save-transfer/" style={linkStyle}>PS5のセーブデータ移行</Link>で解説しています。</p>
+        </section>
+
         <section className="mb-12" id="cannot">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />移行できないデータと、本体同士の移行以外の方法</h2>
           <ul className="space-y-2 text-sm mb-6" style={{ color: 'var(--color-text-light)' }}>
@@ -188,7 +217,7 @@ export default function Ps4DataTransferPage() {
           <div className="glass-card p-6">
             <h3 className="font-bold mb-3" style={{ color: 'var(--color-deep-blue)' }}>新しい本体が手元に無いときの保存方法</h3>
             <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
-              <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>USBドライブ：</span>PS4ゲームのセーブデータはUSBドライブにコピーでき、そのUSBドライブからPS5へコピーできます。</li>
+              <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>USBドライブ：</span>PS4ゲームのセーブデータはUSBドライブにコピーでき、そのUSBドライブからPS5へコピーできます。PS5にすでに同じゲームのセーブデータがある場合は、USBドライブ内のデータに置き換えられます。</li>
               <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>オンラインストレージ：</span>PlayStation Plus加入者は、セーブデータをオンラインストレージにアップロードし、新しい本体でダウンロードできます。</li>
               <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>ゲーム本体のデータ：</span>ダウンロード版はゲームライブラリーから再ダウンロード、パッケージ版はディスクを入れてインストールします。</li>
             </ul>
