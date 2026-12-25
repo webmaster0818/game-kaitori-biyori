@@ -260,7 +260,7 @@ export default function SurugayaReviewPage() {
                 <tr><th>入金</th><td className="text-sm">承諾の確認後、金融機関の3営業日以内に送金（土日祝は送金なし）。初回は住所確認の簡易書留の受け取りが必要。買取金額が5万円を超える場合は現金書留を利用できない</td></tr>
                 <tr><th>キャンセル</th><td className="text-sm">承諾前はキャンセル可（返送料は自己負担）。一部商品のみのキャンセルは、あんしん買取で見積もり済みの商品を自動承諾なしで申し込んだ場合のみ。かんたん買取・追加同梱品は一部キャンセル不可。自動承諾を選ぶと荷物到着後のキャンセル・返送不可。承諾後のキャンセル不可</td></tr>
                 <tr><th>見積もりの保証</th><td className="text-sm">あんしん買取の見積価格は、見積メール送信から5日以内に商品が到着した場合のみ保証。状態に不備がない、または減額が見積合計の5％未満の場合は承諾手続きが省略され入金へ</td></tr>
-                <tr><th>店舗</th><td className="text-sm">駿河屋リアルストア110店舗・フレンドリーショップ50店舗（2026年10月16日時点）</td></tr>
+                <tr><th>店舗</th><td className="text-sm">駿河屋リアルストア110店舗・フレンドリーショップ50店舗（2026年10月16日時点）。事前登録して店頭に持ち込む「スマ得買取」の対象は117店舗（2026年12月25日時点）で、店舗一覧と年末年始の営業時間は<Link href="/review/surugaya-sumatoku/" style={{ color: 'var(--color-electric-green)', fontWeight: 700 }}>駿河屋のスマ得買取とは</Link>にまとめています</td></tr>
                 <tr><th>本人確認</th><td className="text-sm">本人確認書類の画像アップロード（2025年12月2日以降、健康保険証は不可・資格確認書は可）</td></tr>
                 <tr><th>事前価格確認</th><td className="text-sm">「あんしん買取」は事前見積もり可／「かんたん買取」は合計のみで個別価格は不可。商品ページに買取価格表示あり</td></tr>
                 <tr><th>同一タイトルの複数売却</th><td className="text-sm">入手経路を確認する場合あり。個人の所有の範囲を超えると判断されると業者扱い</td></tr>
@@ -376,6 +376,7 @@ export default function SurugayaReviewPage() {
         <section style={{ marginTop: '2rem', padding: '1.5rem', background: 'var(--color-accent-soft-weak)', borderRadius: '12px', borderLeft: '3px solid var(--color-electric-green)' }}>
           <h3 style={{ marginBottom: '1rem', fontSize: '1.1rem' }}>関連記事</h3>
           <ul style={{ listStyle: 'none', padding: 0 }}>
+            <li style={{ marginBottom: '0.5rem' }}><Link href="/review/surugaya-sumatoku/" style={{ color: 'var(--color-electric-green)' }}>駿河屋のスマ得買取とは（使い方・対象117店舗・年末年始の営業）</Link></li>
             <li style={{ marginBottom: '0.5rem' }}><Link href="/compare/which-is-best/" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取はどこがいい？用途別おすすめ比較</Link></li>
             <li style={{ marginBottom: '0.5rem' }}><Link href="/compare/kaitori-ranking/" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取おすすめランキング15選</Link></li>
             <li style={{ marginBottom: '0.5rem' }}><Link href="/hardware/retro/" style={{ color: 'var(--color-electric-green)' }}>レトロゲーム機買取ガイド</Link></li>
