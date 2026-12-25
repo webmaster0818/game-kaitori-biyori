@@ -1,16 +1,17 @@
 import FuruichiCta from '@/components/FuruichiCta';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
 
-const TITLE = "Switch 2のキーカードとは？仕組みと買取価格｜駿河屋のキーカード64件を集計・ゲオと比較【2026年12月15日】";
-const DESCRIPTION = "Nintendo Switch 2の「キーカード」の仕組みを任天堂公式で確認し、駿河屋の買取検索に出るキーカードのソフト64件を2026年12月15日に集計しました。買取価格の中央値、必要な空き容量、ゲオとの価格比較を掲載しています。";
+const TITLE = "Switch 2のキーカードは売れる？買取価格と仕組み｜駿河屋のキーカード66件を集計【2026年12月25日】";
+const DESCRIPTION = "Nintendo Switch 2のキーカードのソフトは買取に出せます。駿河屋の買取検索に出るキーカードのソフト66件を2026年12月25日に集計し、買取価格の中央値と12月15日からの変化、ゲオ宅配の受付状況、仕組みを掲載しています。";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ["switch2 キーカード", "スイッチ2 キーカード", "キーカード 買取", "switch2 キーカード 売る", "キーカード 仕組み"],
+  keywords: ["switch2 キーカード 売れる", "スイッチ2 キーカード 買取", "switch2 キーカード", "スイッチ2 キーカード", "キーカード 買取", "switch2 キーカード 売る", "キーカード 仕組み"],
   alternates: { canonical: 'https://gamekaitori-biyori.com/knowledge/switch2-key-card/' },
   openGraph: {
     images: ['/og.png'],
@@ -23,17 +24,20 @@ export const metadata: Metadata = {
 };
 
 const CHECKED = '2026年12月15日';
+const RECHECKED = '2026年12月25日';
 const linkStyle = { color: 'var(--color-electric-green)', fontWeight: 700 } as const;
 const ext = (href: string, label: string) => (
   <a href={href} target="_blank" rel="noopener noreferrer nofollow" style={linkStyle}>{label}</a>
 );
 
+// 2026-12-25 12時台：駿河屋 買取検索「キーカード」を価格の高い順で全67件（Switch 2 66件＋Xbox 1件）取得。商品ページの備考は再確認していない
 // 駿河屋 買取検索 category=2「キーカード」65件（うちXbox 1件を除く64件）の商品ページ備考を 2026-12-15 2〜3時台に全件取得、ゲオ宅配の価格検索は同時刻に8タイトル
 
 const faqs = [
   { q: "Switch 2のキーカードとは何ですか？", a: "任天堂の説明では、キーカードはゲームデータが保存されていないゲームカードです。はじめてゲームを起動するときにインターネットからデータをダウンロードし、その後は通常のゲームカードと同じように本体に差し込んで遊びます。" },
-  { q: "キーカードのソフトは買取してもらえますか？", a: "買取の対象です。2026年12月15日時点で、駿河屋の買取検索ではキーカードのSwitch 2ソフトが64件表示され、発売済み46件のうち39件に買取価格が掲載されていました。ゲオ宅配買取でも同名のSwitch 2ソフトに価格が掲載されています。" },
-  { q: "キーカードのソフトの買取価格はいくらですか？", a: "駿河屋で価格が掲載されていた39件の中央値は2,200円で、最低1,000円・最高4,500円でした（2026年12月15日確認）。真・三國無双 ORIGINSは駿河屋4,400円・ゲオ3,500円、ペルソナ3 リロードは両社とも3,500円です。" },
+  { q: "キーカードのソフトは売れますか？", a: "売れます。キーカードはカードを差し込んで起動する仕組みのため、カードを渡せば別の本体でも遊べ、中古の買取の対象になっています。2026年12月25日時点で、駿河屋の買取検索ではキーカードのSwitch 2ソフトが66件表示され、発売済み46件のうち41件に買取価格が掲載されていました。" },
+  { q: "キーカードのソフトの買取価格はいくらですか？", a: "2026年12月25日の駿河屋では、特典付きの限定版2件を除く発売済み39件の中央値が2,200円で、最低1,100円・最高4,500円でした。12月15日と比べた8本では、真・三國無双 ORIGINSが4,400円から4,000円に下がり、ほかの7本は同額でした。" },
+  { q: "ゲオでキーカードのソフトは売れますか？", a: "ゲオの宅配買取は、2026年12月25日に当サイトが確認した時点で、システムメンテナンスのためサービスの提供が停止されています（12月21日11時40分から終了時期未定）。12月15日の確認時点では、ゲオの買取価格検索にキーカードのSwitch 2ソフトの価格が掲載されていました。店頭買取の受付状況は確認できていません。" },
   { q: "キーカードは別の本体でも遊べますか？", a: "遊べます。任天堂の説明では、別の本体でも最初と同じ手順で、キーカードを差し込んでデータをダウンロードすれば使えます。" },
   { q: "キーカードを売った後、本体のデータはどうなりますか？", a: "ダウンロードしたゲームデータは本体に残ります。キーカードが無いとそのソフトは起動できないため、容量を空けたい場合は本体のデータ管理から消去してください。" },
 ];
@@ -41,7 +45,7 @@ const faqs = [
 export default function Switch2KeyCardPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "Switch 2のキーカードとは？仕組みと買取価格の集計", datePublished: '2026-12-15', dateModified: '2026-12-15', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "Switch 2のキーカードは売れる？買取価格と仕組みの集計", datePublished: '2026-12-15', dateModified: '2026-12-25', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: "買取の基礎知識", href: '/' }, { name: "Switch 2のキーカード" }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -51,20 +55,21 @@ export default function Switch2KeyCardPage() {
             Switch 2のキーカードとは<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>仕組み・キーカードのソフト64件の買取価格と空き容量【{CHECKED}確認】</span>
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            Nintendo Switch 2の「キーカード」は、ゲームデータを持たず、起動のための鍵だけが入ったゲームカードです。はじめて遊ぶときにデータをダウンロードし、その後は通常のゲームカードと同じように差し込んで遊びます。本ページでは任天堂公式の説明に加え、駿河屋の買取検索に表示されるキーカードのソフト64件を当サイトで集計し、ゲオの価格と比べました。
+            Nintendo Switch 2の「キーカード」は、ゲームデータを持たず、起動のための鍵だけが入ったゲームカードです。はじめて遊ぶときにデータをダウンロードし、その後は通常のゲームカードと同じように差し込んで遊びます。キーカードのソフトは中古の買取に出せます。本ページでは任天堂公式の説明に加え、駿河屋の買取検索に表示されるキーカードのソフトを当サイトで集計しました（12月15日に64件、12月25日に66件）。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{CHECKED}（任天堂公式「『キーカード』について」・駿河屋公式の買取検索と商品ページ・ゲオ宅配買取の「買取価格検索」で同日確認）</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{RECHECKED}（駿河屋公式の買取検索の価格とゲオ宅配買取の受付状況を同日確認）。仕組み・商品ページの備考・ゲオの価格は{CHECKED}確認</p>
         </div>
         <FuruichiCta variant="strip" />
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
         <section className="glass-card p-6 mb-12">
-          <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：キーカードのソフトも通常のソフトと同じく買取の対象です</h2>
+          <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：キーカードのソフトは売れます（通常のソフトと同じく買取の対象）</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>仕組み：</span>キーカードにはゲームデータが入っておらず、初回の起動時にダウンロードします。2回目以降は差し込むだけで遊べます。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>買取価格：</span>駿河屋の発売済みのキーカード46件のうち39件に価格があり、中央値は2,200円（1,000〜4,500円）でした。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>ゲオとの比較：</span>8本を比べると、5本は駿河屋が100〜900円高く、3本は同額でした。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>買取価格：</span>{RECHECKED}の駿河屋では、発売済み46件のうち41件に価格があり、特典付きの限定版2件を除く39件の中央値は2,200円（1,100〜4,500円）でした。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>10日間の変化：</span>12月15日と比べた8本のうち7本は同額で、真・三國無双 ORIGINSだけ400円下がりました。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>ゲオ：</span>宅配買取は{RECHECKED}時点で停止中です。下の表のゲオの価格は{CHECKED}時点の値です。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>空き容量：</span>ダウンロードに必要な容量は0.7GBから90GBまで幅があり、64件の中央値は16.65GBでした。</li>
           </ul>
         </section>
@@ -80,8 +85,41 @@ export default function Switch2KeyCardPage() {
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext("https://www.nintendo.com/jp/games/switch2/key-card/index.html", "任天堂「『キーカード』について｜Nintendo Switch 2」")}（{CHECKED}確認）。microSD Expressカードの買取価格と選び方は<Link href="/knowledge/microsd-express/" style={linkStyle}>microSD Expressカードの解説</Link>にまとめています。</p>
         </section>
 
+        <section className="mb-12" id="recheck">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />{RECHECKED}の再集計：66件の買取価格と12月15日からの変化</h2>
+          <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>{RECHECKED}に駿河屋の買取検索（ゲーム）で「キーカード」と検索すると67件が表示され、Xbox Seriesソフト1件を除く66件がNintendo Switch 2ソフトでした。12月15日の64件から2件増えています。価格の高い順に67件すべてを当サイトで集計しました。</p>
+          <div className="overflow-x-auto">
+            <table className="comparison-table">
+              <thead><tr><th>区分</th><th>件数</th><th>買取価格</th></tr></thead>
+              <tbody>
+                <tr><td className="text-sm font-bold">発売済み</td><td className="text-sm">46件</td><td className="text-sm">価格あり41件・見積5件</td></tr>
+                <tr><td className="text-sm font-bold">うち限定版を除く</td><td className="text-sm">39件</td><td className="text-sm">中央値2,200円<br />（1,100〜4,500円）</td></tr>
+                <tr><td className="text-sm font-bold">特典付きの限定版</td><td className="text-sm">2件</td><td className="text-sm">14,000円・24,000円</td></tr>
+                <tr><td className="text-sm font-bold">発売前（2027年1〜3月）</td><td className="text-sm">20件</td><td className="text-sm">すべて見積</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>見積＝「メールにてお見積」（価格の掲載なし）。特典付きの限定版は、ほの暮しの庭 Nippon1.jpショッププレミアム限定版（24,000円）と、ドラゴンボール Sparking! ZERO フィギュア付特装版（14,000円）です。</p>
+          <div className="overflow-x-auto mt-6">
+            <table className="comparison-table">
+              <thead><tr><th>ソフト（Switch 2版）</th><th>12月15日</th><th>12月25日</th></tr></thead>
+              <tbody>
+                <tr><td className="text-sm font-bold">真・三國無双 ORIGINS</td><td className="text-sm">4,400円</td><td className="text-sm">4,000円<br />（−400円）</td></tr>
+                <tr><td className="text-sm font-bold">ドラゴンボール Sparking! ZERO</td><td className="text-sm">4,000円</td><td className="text-sm">4,000円</td></tr>
+                <tr><td className="text-sm font-bold">ペルソナ3 リロード</td><td className="text-sm">3,500円</td><td className="text-sm">3,500円</td></tr>
+                <tr><td className="text-sm font-bold">FINAL FANTASY VII REMAKE INTERGRADE</td><td className="text-sm">2,000円</td><td className="text-sm">2,000円</td></tr>
+                <tr><td className="text-sm font-bold">メタファー：リファンタジオ</td><td className="text-sm">2,000円</td><td className="text-sm">2,000円</td></tr>
+                <tr><td className="text-sm font-bold">ドラゴンクエストVII Reimagined</td><td className="text-sm">1,900円</td><td className="text-sm">1,900円</td></tr>
+                <tr><td className="text-sm font-bold">It Takes Two</td><td className="text-sm">1,800円</td><td className="text-sm">1,800円</td></tr>
+                <tr><td className="text-sm font-bold">龍が如く 極2</td><td className="text-sm">1,100円</td><td className="text-sm">1,100円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext("https://www.suruga-ya.jp/kaitori/search_buy?category=2&search_word=%E3%82%AD%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%89", "駿河屋 買取検索（ゲーム）「キーカード」")}（{CHECKED}・{RECHECKED}確認。件数・中央値・差額は当サイトの集計）。{RECHECKED}の集計は検索結果の一覧によるもので、各商品ページの備考の確認は{CHECKED}に行ったものです。12月15日の集計には特典付きの限定版が含まれていなかったため、中央値は限定版を除いて比べています。</p>
+        </section>
+
         <section className="mb-12" id="count">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />駿河屋の買取検索で見たキーカードのソフト（64件の集計）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />{CHECKED}の集計：商品ページの備考で確かめたキーカードのソフト64件</h2>
           <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>駿河屋の買取検索（ゲーム）で「キーカード」と検索すると、{CHECKED}時点でNintendo Switch 2ソフトが64件表示されました。当サイトで64件すべての商品ページを開き、備考に「本作のパッケージ版は『キーカード』での販売となります」と書かれていることを確認したうえで集計しています。</p>
           <div className="overflow-x-auto">
             <table className="comparison-table">
@@ -97,7 +135,8 @@ export default function Switch2KeyCardPage() {
         </section>
 
         <section className="mb-12" id="price">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />キーカードのソフトの買取価格（ゲオ・駿河屋）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />キーカードのソフトの買取価格（ゲオ・駿河屋・{CHECKED}時点）</h2>
+          <GeoTakuhaiNotice />
           <div className="overflow-x-auto">
             <table className="comparison-table">
               <thead><tr><th>ソフト（Switch 2版）</th><th>駿河屋</th><th>ゲオ宅配の最高価格</th><th>必要な空き容量</th></tr></thead>
