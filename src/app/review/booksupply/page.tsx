@@ -51,7 +51,7 @@ const faqs = [
 export default function BooksupplyReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ブックサプライの評判・口コミは悪い？ゲーム宅配買取の手数料・実態を検証", "datePublished": "2026-07-10", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ブックサプライの評判・口コミは悪い？ゲーム宅配買取の手数料・実態を検証", "datePublished": "2026-07-10", "dateModified": "2026-12-25", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}))}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ブックサプライ' }]} />
 
@@ -140,25 +140,25 @@ export default function BooksupplyReviewPage() {
           </div>
         </section>
 
-        {/* 開催中のキャンペーン（公式・2026-12-16 確認）。終了：29%UP 12/24・ゲームソフト 2027-01-04 */}
+        {/* 開催中のキャンペーン（公式・2026-12-25 確認）。終了：ゲームソフト 2027-01-04（29%UP THX29UP は 12/24 終了で削除） */}
         <section className="mb-12">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ゲームソフトに使える開催中のキャンペーン2種（2026年12月16日確認）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ゲームソフトに使える開催中のキャンペーン（2026年12月25日確認）</h2>
           <div className="glass-card p-6 overflow-x-auto">
-            <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>ゲームソフトの買取では、本数に応じた上乗せ（コード GTOKU2612・2026年12月4日〜2027年1月4日）と、買取金額29%アップ（コード THX29UP・2026年11月25日〜12月24日）の2種類が開催されています。<strong>2つは併用できず、申込時にどちらか一方のコードを入力します</strong>。安いソフトを本数多く送る場合は上乗せ、高額なソフトが中心の場合は29%アップが有利になりやすい仕組みです。</p>
+            <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>ゲームソフトの買取では、本数に応じた上乗せ（コード GTOKU2612・2026年12月4日〜2027年1月4日）が開催されています。申込時にコードを入力する必要があり、他のキャンペーンとは併用できません。なお、買取金額29%アップ（コード THX29UP）は2026年12月24日で終了しました。</p>
             <table className="w-full text-sm" style={{ color: 'var(--color-text-light)' }}>
               <thead>
-                <tr className="border-b text-left" style={{ borderColor: 'rgba(0,0,0,0.12)', color: 'var(--color-deep-blue)' }}><th className="py-2 pr-3">対象ソフトの本数</th><th className="py-2 pr-3">本数の上乗せ額</th><th className="py-2 pr-3">29%アップの方が高くなる査定合計の目安（当サイト計算）</th></tr>
+                <tr className="border-b text-left" style={{ borderColor: 'rgba(0,0,0,0.12)', color: 'var(--color-deep-blue)' }}><th className="py-2 pr-3">対象ソフトの本数</th><th className="py-2 pr-3">本数の上乗せ額</th></tr>
               </thead>
               <tbody>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">3本以上</td><td className="py-2 pr-3">+1,000円</td><td className="py-2 pr-3">約3,448円</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">5本以上</td><td className="py-2 pr-3">+1,800円</td><td className="py-2 pr-3">約6,207円</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">10本以上</td><td className="py-2 pr-3">+3,700円</td><td className="py-2 pr-3">約12,759円</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">15本以上</td><td className="py-2 pr-3">+6,000円</td><td className="py-2 pr-3">約20,690円</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">25本以上</td><td className="py-2 pr-3">+10,000円</td><td className="py-2 pr-3">約34,483円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">3本以上</td><td className="py-2 pr-3">+1,000円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">5本以上</td><td className="py-2 pr-3">+1,800円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">10本以上</td><td className="py-2 pr-3">+3,700円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">15本以上</td><td className="py-2 pr-3">+6,000円</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><td className="py-2 pr-3">25本以上</td><td className="py-2 pr-3">+10,000円</td></tr>
               </tbody>
             </table>
-            <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>例：1本300円のソフトを10本（合計3,000円）送る場合、上乗せは3,700円、29%アップは870円です。上乗せの対象は Switch2・Switch・PS5・PS4 のソフトで、買取金額150円以上のものだけが本数に数えられます。ゲーム機本体や周辺機器、本・CD・DVD は本数に含まれません。</p>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックサプライ公式「<a href="https://www.booksupply.jp/news/71797" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト買取キャンペーン</a>」「<a href="https://www.booksupply.jp/news/29740" target="_blank" rel="noopener noreferrer nofollow" className="underline">買取UPキャンペーンまとめ情報</a>」（2026年12月16日確認）。3列目は上乗せ額を0.29で割った値です。公式には、予告なく終了する場合があると記載されています。</p>
+            <p className="text-sm leading-relaxed mt-4" style={{ color: 'var(--color-text-light)' }}>例：1本300円のソフトを10本（合計3,000円）送る場合、上乗せは3,700円です。上乗せの対象は Switch2・Switch・PS5・PS4 のソフトで、買取金額150円以上のものだけが本数に数えられます。ゲーム機本体や周辺機器、本・CD・DVD は本数に含まれません。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ブックサプライ公式「<a href="https://www.booksupply.jp/news/71797" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト買取キャンペーン</a>」「<a href="https://www.booksupply.jp/news/29740" target="_blank" rel="noopener noreferrer nofollow" className="underline">買取UPキャンペーンまとめ情報</a>」（2026年12月25日確認）。公式には、予告なく終了する場合があると記載されています。</p>
           </div>
         </section>
 
