@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 export const metadata: Metadata = {
   title: 'PS4ソフト買取おすすめ3選｜プレステ4ソフトを高く売るコツ【2026年】',
@@ -86,6 +87,7 @@ export default function PS4SoftPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS4ソフト 買取ガイド
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             当サイトでは、PS4ソフト10本の買取価格を駿河屋の公式買取検索で確認し、ブックオフ・ゲオの高価買取リストの掲載状況とあわせて掲載しています。通常版と廉価版・GOTY版の価格差、買取サービス3社の比較もまとめました。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'Xbox 360の買取価格｜本体17型番は2,400〜38,000円・同梱版は最高31,000円（駿河屋）【2026年12月24日実測】';
 const DESCRIPTION =
@@ -122,6 +123,7 @@ export default function Xbox360Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Xbox 360の買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>本体17型番と同梱版を駿河屋の公式買取検索で確認【{SURVEY_DATE}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Xbox 360本体の買取価格は、{SURVEY_DATE}の駿河屋の公式買取検索（価格の高い順に全件確認）で、国内版・単体の17型番が2,400〜38,000円でした。同梱版は最高31,000円です。{PREV_DATE}と比べると、500GB本体は2,000円上がり、Gears Of War3同梱版は5,000円下がりました。
           </p>

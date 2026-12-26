@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'アケコン（アーケードスティック）の買取価格｜駿河屋314件の機種別相場とゲオの比較【2026年12月14日実測】';
 const DESCRIPTION =
@@ -104,6 +105,7 @@ export default function ArcadeStickPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             アケコン（アーケードスティック）の買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の314件を対応機種別に集計し、ゲオと比較【{SURVEY_DATE}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             アケコンの買取価格は、{SURVEY_DATE}の駿河屋の公式買取検索で、価格が掲載されていた271件の中央値が5,100円でした。PS5対応モデルの中央値は10,000円、PS3対応モデルは2,850円です。ゲオ宅配の価格検索で価格を確認できたアケコンは数点にとどまりました。
           </p>

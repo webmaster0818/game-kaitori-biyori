@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS4の付属品（内容物）一覧｜本体に同梱されるケーブル・コントローラーと、付属品・本体の買取価格【ゲオ 2026年12月6日実測】';
 const DESCRIPTION =
@@ -79,6 +80,7 @@ export default function Ps4AccessoriesPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS4の付属品（内容物）一覧<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>同梱されるケーブル類と、付属品・本体の買取価格【{CHECKED}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS4の付属品は、ワイヤレスコントローラー（DUALSHOCK 4）・HDMIケーブル・電源ケーブル・USBケーブル・モノラルヘッドセットです（PlayStation公式の案内）。売るときはこれらをそろえると減額を避けやすくなります。本ページでは付属品の役割と、ゲオの宅配買取で確認した付属品・本体の買取価格をまとめています。
           </p>

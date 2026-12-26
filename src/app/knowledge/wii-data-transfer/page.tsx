@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'Wiiのデータ移行のやり方｜SDカードへのコピーとWii Uへの引っ越しの違い、移せないデータとWii・Wii Uの買取価格【2026年12月8日確認】';
 const DESCRIPTION =
@@ -83,6 +84,7 @@ export default function WiiDataTransferPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Wiiのデータ移行のやり方<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>SDカードへのコピーとWii Uへの引っ越しの違い【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Wiiのデータを移す方法は、Wiiオプションの「データ管理」でSDメモリーカードに移動・コピーする方法と、Wii Uの「Wiiからの引っ越し」でまとめて移す方法の2つです。Wii Uへの引っ越しは元のWiiからデータが消え、Wiiに戻せません。本ページでは、Wii取扱説明書とWii U電子説明書の記載を1表にまとめ、Wii・Wii Uの買取価格も掲載しています。
           </p>

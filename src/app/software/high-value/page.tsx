@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const SURVEY_DATE_LABEL = '2026年11月19日';
 const PREV_SURVEY_DATE_LABEL = '2026年10月15日';
@@ -300,6 +301,7 @@ export default function HighValueSoftwarePage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ゲームソフトの買取価格ランキング【2026年12月】ブックオフ・ゲオ・駿河屋の公式価格で比較
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ブックオフ・ゲオ・駿河屋が公式サイトで公開しているゲームソフトの買取価格を{SURVEY_DATE_LABEL}に確認し、同じソフトを3社で比較しました。{LATEST_DATE_LABEL}にはブックオフと駿河屋の価格を再確認し、<a href="#latest" className="underline font-bold" style={{ color: '#FFFFFF' }}>最新の価格と11月19日からの変化</a>を追加しています。高く売れるソフトのランキングと、どの店で売ると高いかを、確認した価格のみで掲載しています。
           </p>

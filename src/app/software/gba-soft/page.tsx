@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ゲームボーイアドバンスソフトの買取価格｜駿河屋988件の分布と廉価版が高い例【2026年12月】";
 const DESCRIPTION = "ゲームボーイアドバンス（GBA）ソフトの買取価格を駿河屋の公式買取検索で国内版988件確認しました。中央値は3,200円です。ポケモンなど20本の価格と、廉価版と元の版39組の比較を掲載しています（2026年12月17日確認）。";
@@ -50,6 +51,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ゲームボーイアドバンスソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版988件を集計し、有名20本と廉価版39組を比較【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ゲームボーイアドバンス（GBA）ソフトの買取価格は、2026年12月17日の駿河屋の公式買取検索で、価格が掲載されていた国内版942件の中央値が3,200円でした。ポケットモンスター エメラルド（ワイヤレスアダプタ同梱）は12,000円、マリオカートアドバンスは1,100円です。廉価版のほうが高いタイトルもあります。
           </p>

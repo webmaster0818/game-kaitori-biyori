@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchの電源が入らないときの対処｜充電表示の有無で分かれる手順と修理料金2通り【2026年12月】";
 const DESCRIPTION = "Switchの電源が入らない、画面が真っ暗なときの手順を任天堂公式の案内で整理しました。修理の参考価格は11,000円と24,200円の2通りです。初期化できない本体を売る際の注意も2026年12月17日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchの電源が入らないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>最初に行う手順、充電の表示による分かれ方、修理と売却の比較【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchの電源が入らないときは、ドックから外してACアダプターを30秒抜き、電源ボタンを20秒押して強制終了してから、つなぎ直して電源ボタンを1回押します。それでも起動しない場合は、画面の左上に充電の表示が出るかどうかで対応が分かれます。修理の参考価格は、画面側で11,000円（有機ELモデル13,200円）、CPU基板で24,200円（同26,400円）です。
           </p>

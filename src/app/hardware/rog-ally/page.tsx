@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 // 2026-12-11 新設（競合参考ページ拡張・KW「rog ally 買取」）。価格は駿河屋 公式買取検索「ROG Ally」「ROG Xbox Ally」（1〜2ページ目・全27件／6件）とゲオ宅配買取「買取価格検索」を 2026-12-11 2時台に実測。
 const TITLE = 'ROG Allyの買取価格｜駿河屋はROG Xbox Ally Xが94,000円・初代は46,000円から【2026年12月11日実測】';
@@ -76,6 +77,7 @@ export default function RogAllyPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ROG Allyの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>ROG Ally・Ally X・ROG Xbox Allyを駿河屋・ゲオの公式ページで確認【{SURVEY_DATE}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ASUSのポータブルゲーミングPC「ROG Ally」シリーズの買取価格は、{SURVEY_DATE}の駿河屋の公式買取検索で、国内版の本体5モデルが46,000〜94,000円でした。ゲオの宅配買取の検索には本体の掲載がありませんでした。
           </p>

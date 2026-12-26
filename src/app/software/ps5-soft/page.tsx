@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 export const metadata: Metadata = {
   title: 'PS5ソフト買取おすすめ3選｜プレステ5ソフトを高く売るコツ【2026年】',
@@ -88,6 +89,7 @@ export default function PS5SoftPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS5ソフト 買取ガイド
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             当サイトでは、PS5ソフト10本の買取価格を駿河屋・ブックオフ・ゲオの公式買取ページで確認し、比較しています。限定版と通常版の価格差、ダウンロード版の注意点、買取サービス3社の比較もあわせて掲載しています。
           </p>

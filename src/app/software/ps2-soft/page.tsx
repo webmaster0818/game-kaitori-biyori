@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS2ソフトの買取価格｜駿河屋6,284件の価格分布と高く売れるソフト【2026年12月12日実測】';
 const DESCRIPTION =
@@ -94,6 +95,7 @@ export default function Ps2SoftPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS2（プレイステーション2）ソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の6,284件を価格帯別に集計し、高く売れるソフトを確認【{SURVEY_DATE}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS2ソフトの買取価格は、{SURVEY_DATE}の駿河屋の公式買取検索で、価格が掲載されていた3,730件の中央値が1,200円でした。10,000円を超えるソフトは124件で、限定版・特別版が上位に並びます。有名タイトルの通常版は、価格が掲載されていないものが多く見られました。
           </p>

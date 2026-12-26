@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "スーパーファミコンソフトの買取価格｜駿河屋1,571件の価格分布と外箱だけの価格【2026年12月】";
 const DESCRIPTION = "スーパーファミコンソフトの買取価格を駿河屋の公式買取検索で国内版1,571件確認しました。中央値は3,200円です。有名20タイトルの価格、外箱だけの買取価格、発売年別の中央値をまとめています（2026年12月16日確認）。";
@@ -50,6 +51,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             スーパーファミコンソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版1,571件を集計し、有名20タイトルと外箱のみの価格を確認【2026年12月16日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             スーパーファミコンソフトの買取価格は、2026年12月16日の駿河屋の公式買取検索で、価格が掲載されていた国内版1,406件の中央値が3,200円でした。1万円を超えるソフトは324件あります。カセットがなくても、外箱だけで価格が付くタイトルもあります。
           </p>

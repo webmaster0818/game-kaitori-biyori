@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox'
 
 export const metadata: Metadata = {
@@ -91,6 +92,7 @@ export default function BrokenPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             壊れたゲーム機でも売れる？ジャンク品買取ガイド
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             壊れたゲーム機を買い取るかどうかは会社によって違います。駿河屋・ゲオ・ハードオフは動作しない本体も買取の対象と案内し、ブックオフは動作不良品には値段をつけられないと案内しています（各社公式・2026年11月28日確認）。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'Wiiの初期化方法｜消えるデータ5種類と、初期化しないで売った場合・故障で操作できない場合の対処、買取価格【2026年12月】';
 const DESCRIPTION =
@@ -91,6 +92,7 @@ export default function WiiResetPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Wiiの初期化方法<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>消えるデータと、初期化しないで売った場合・操作できない場合の対処</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Wiiの初期化は、Wii本体設定の［Wii本体の初期化］で「初期化する」を選びます。初期化すると、購入・追加したソフト、セーブデータ、Mii、設定などが消去され、元に戻せません。Wiiショッピングチャンネルは購入が終了しているため、ダウンロードしたソフトがある場合は初期化の前に確認が必要です。本ページでは、初期化しないで売ってしまった場合の対処と、Wii本体の買取価格も掲載しています。
           </p>

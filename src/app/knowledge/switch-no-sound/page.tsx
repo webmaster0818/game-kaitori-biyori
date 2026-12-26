@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchの音が出ないときの対処｜スピーカー・イヤホン・テレビ別の確認と修理料金【2026年12月】";
 const DESCRIPTION = "Switchの音が出ないときの確認手順を、本体のスピーカー・イヤホン・テレビの場所別に任天堂公式の案内で整理しました。修理の参考価格（7,150円、Switch 2は8,250円）と売却の比較も2026年12月18日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchの音が出ないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>場所別の確認先、スピーカーの確認手順、修理と売却の比較【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchの音が出ないときは、まず音が出ない場所を確かめます。本体のスピーカーの場合は、イヤホンとBluetooth機器を外し、「ヘッドホン抜け時のミュート」を解除してから再起動します。改善しない場合の修理の参考価格は、イヤホンの不具合が7,150円、Switch 2のスピーカー・イヤホンの不具合が8,250円です。
           </p>

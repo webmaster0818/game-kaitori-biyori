@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchソフトが認識しないときの対処｜1本だけか全部かで分かれる手順と修理料金7,150円【2026年12月】";
 const DESCRIPTION = "Switchのソフトが認識しないときの対処を、任天堂公式サポートの手順で整理しました。1本だけの場合と全部の場合の違い、修理の参考価格、動作しないソフトの買取可否を2026年12月15日に確認しています。";
@@ -50,6 +51,7 @@ export default function SwitchCardNotRecognizedPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchソフトが認識しないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>1本だけか、すべてのソフトかで分かれる手順と修理料金【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchのソフトが認識しないときは、まず別のソフトで試します。1本だけならゲームカード側、2本以上なら本体側の不具合と考えられます。カードは乾いたやわらかい布で拭いて差し直し、本体とソフトの更新、再起動を行います。直らない場合、有機ELモデルと通常モデルの修理の参考価格は税込7,150円です。
           </p>

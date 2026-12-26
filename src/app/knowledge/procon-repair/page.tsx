@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "プロコンの修理料金は4,290円｜買い替え・買取価格との比較と修理前の確認【2026年12月】";
 const DESCRIPTION = "プロコンの修理料金は、任天堂の参考価格でSwitch用が4,290円、Switch 2用が6,490円です。新品や買取価格との比較、スティックの補正など修理前の確認手順を2026年12月18日に公式で確認しました。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             プロコンの修理料金<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>任天堂の参考価格、新品・買取価格との比較、修理前に確認する手順【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             プロコン（Nintendo Switch Proコントローラー）の修理料金は、任天堂の参考価格で4,290円、Switch 2用は6,490円です（税込）。オンラインで申し込むと5％割引になります。新品の希望小売価格より3,400円前後安く済みますが、通常モデルの買取価格は上回るため、売るための修理には向きません。
           </p>

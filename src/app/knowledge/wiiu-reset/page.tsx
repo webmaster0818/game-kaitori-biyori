@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'Wii Uの初期化方法｜［本体設定］＞［本体の初期化］の場所・できないときの確認・売る前の注意と、Wii U本体の買取価格（駿河屋 2026年12月24日実測）';
 const DESCRIPTION =
@@ -95,6 +96,7 @@ export default function WiiuResetPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Wii Uの初期化方法<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>初期化メニューの場所と、売る前に確認すること【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Wii Uの初期化は、Wii Uメニューの［本体設定］＞［本体の初期化］から行います。初期化の前に、ニンテンドーネットワークID・USB記録メディア・ダウンロードしたソフトの扱いを確認しておくと、売ったあとに困ることを防げます。本ページでは任天堂の電子説明書とお知らせの記載を1表に整理し、駿河屋で{PRICE_DATE}に確認したWii U本体の買取価格も掲載しています。
           </p>

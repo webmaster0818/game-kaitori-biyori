@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchが充電できないときの対処と原因の見分け方｜修理7,150円か24,200円か【2026年12月】";
 const DESCRIPTION = "Switchが充電できないときの確認手順を、任天堂公式の案内で整理しました。アダプターと本体のどちらが原因かの見分け方、修理の参考価格、修理して売る場合との差を2026年12月17日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchが充電できないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>確認する手順、アダプターと本体の見分け方、修理と売却の比較【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchが充電できないときは、ACアダプターを両側から抜いて30秒待ち、電源ボタンを20秒押して強制終了してから、ドックを通さず本体に直接つないで30分以上充電します。改善しない場合、修理の参考価格は、充電差込口やバッテリーの交換で7,150円、CPU基板の交換で24,200円（有機ELモデルは26,400円）です。
           </p>

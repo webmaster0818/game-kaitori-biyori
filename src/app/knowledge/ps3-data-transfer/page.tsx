@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS3のデータ移行のやり方｜データ転送ユーティリティーとバックアップユーティリティーの違い、転送できないデータとPS3本体の買取価格【2026年12月7日確認】';
 const DESCRIPTION =
@@ -81,6 +82,7 @@ export default function Ps3DataTransferPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS3のデータ移行のやり方<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>データ転送ユーティリティーとバックアップユーティリティーの違い【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS3のデータを別のPS3に移すには、LANケーブルで2台を直接つなぎ、［設定］＞［本体設定］＞［データ転送ユーティリティー］を使います。転送先のPS3のデータは全て消去される点に注意が必要です。本ページではPS3ユーザーズガイドの記載をもとに、USB機器を使うバックアップユーティリティーとの違いを1表にまとめ、PS3本体の買取価格も掲載しています。
           </p>

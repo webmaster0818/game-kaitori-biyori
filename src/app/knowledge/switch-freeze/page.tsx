@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchがフリーズするときの対処｜強制終了の手順と修理24,200円・売却の比較【2026年12月】";
 const DESCRIPTION = "Switchがフリーズしたときの強制終了の手順と、ソフト・microSDカード・本体のどれが原因かを見分ける方法を任天堂公式の案内で整理しました。修理の参考価格と売却の比較も2026年12月18日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchがフリーズするときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>強制終了の手順、止まり方による見分け方、修理と売却の比較【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchがフリーズしたときは、電源ボタンを20秒押し続けて強制終了し、もう一度押して電源を入れます。繰り返す場合は、本体とソフトの更新、データの破損の確認、microSDカードを抜いた状態での確認に進みます。本体の不具合による「画面が止まる」症状は、修理の参考価格が24,200円（有機ELモデルは26,400円）です。
           </p>

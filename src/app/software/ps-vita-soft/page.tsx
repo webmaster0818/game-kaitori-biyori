@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "PS Vitaソフトの買取価格｜限定版と通常版256組の差と駿河屋・ゲオ比較【2026年12月】";
 const DESCRIPTION = "PS Vitaソフトの買取価格を駿河屋の公式買取検索で国内版1,460件確認しました。中央値は1,600円です。限定版と通常版256組の価格差、ゲオとの比較14本、高額ソフト10本を掲載しています（2026年12月17日確認）。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS Vitaソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版1,460件を集計し、限定版と通常版の差とゲオとの差を確認【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS Vitaソフトの買取価格は、2026年12月17日の駿河屋の公式買取検索で、価格が掲載されていた国内版1,222件の中央値が1,600円でした。限定版の価格は通常版の約1.6倍（256組の中央値）です。ゲオと版を照合した14本は、すべて駿河屋の掲載価格が上回りました。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ゲームキューブソフトの買取価格｜駿河屋344件の価格分布と有名20本【2026年12月】";
 const DESCRIPTION = "ゲームキューブソフトの買取価格を駿河屋の公式買取検索で国内版344件確認しました。中央値は2,000円です。ポケモンXDやスマブラDXなど20本の価格と、メモリーカードなど付属品の有無による差額を掲載しています（2026年12月17日確認）。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ゲームキューブソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版344件を集計し、有名20本と付属品の有無による差を確認【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ゲームキューブソフトの買取価格は、2026年12月17日の駿河屋の公式買取検索で、価格が掲載されていた国内版305件の中央値が2,000円でした。大乱闘スマッシュブラザーズDXは800円、ポケモンXDは6,000円です。メモリーカードなどの付属品がそろっているかどうかで、価格が変わるタイトルもあります。
           </p>

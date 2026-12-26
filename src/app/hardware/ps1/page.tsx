@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'プレステ1（初代PlayStation）の買取価格｜本体は型番別に4,800〜29,000円・PS one 12,000円（駿河屋）【2026年12月8日実測】';
 const DESCRIPTION =
@@ -109,6 +110,7 @@ export default function Ps1Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             プレステ1（初代PlayStation）の買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>本体を型番別に駿河屋の公式ページで確認【{SURVEY_DATE}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             プレステ1本体の買取価格は、{SURVEY_DATE}の駿河屋の公式買取検索で、国内版のSCPH-1000〜9000の8商品が4,800〜29,000円、PS one（SCPH-100）が11,000〜12,000円でした。初期型のSCPH-1000だけが突出して高い価格です。
           </p>

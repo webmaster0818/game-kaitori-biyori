@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'Wiiの付属品一覧｜本体セットの内容物と型番、付属品の有無で変わる買取価格（ゲオ・駿河屋）【2026年12月8日確認】';
 const DESCRIPTION =
@@ -93,6 +94,7 @@ export default function WiiAccessoriesPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Wiiの付属品一覧<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>本体セットの内容物と付属品の有無で変わる買取価格【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Wii本体セットの付属品は、Wiiリモコンプラス・ヌンチャク・ACアダプタ・AVケーブル・センサーバー・本体スタンドなどです。2011年6月23日以降のセットはWiiリモコンプラスが2個と『Wii Sports Resort』が付属します。本ページでは任天堂の公式ページと取扱説明書の記載を型番つきで1表にまとめ、ゲオと駿河屋で付属品の有無による買取価格の違いを確認しました。
           </p>

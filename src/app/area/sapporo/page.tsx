@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 import AuthorBox from '@/components/AuthorBox'
 
 const PAGE_TITLE = '札幌のゲーム買取5店舗｜駿河屋（ノルベサ・新札幌DUO）・まんだらけの買取受付時間と年末年始【2026年12月】';
@@ -113,6 +114,7 @@ export default function SapporoPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(251,191,36,0.2)', color: '#FBBF24' }}>エリア別ガイド</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">札幌のゲーム買取店まとめ<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>すすきの・大通・新さっぽろの5店舗を公式情報で比較</span></h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             札幌市内でゲームの買取に対応している店舗のうち、所在地・営業時間・買取受付の締切を各社の公式店舗ページで確認できた5店舗を掲載しています。宅配買取の条件もあわせて比較しています。
           </p>

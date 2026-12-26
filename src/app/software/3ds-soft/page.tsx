@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = '3DSソフトの買取価格｜駿河屋1,084件の価格分布とゲオとの比較【2026年12月12日実測】';
 const DESCRIPTION =
@@ -103,6 +104,7 @@ export default function ThreeDsSoftPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             3DSソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の1,084件を価格帯別に集計し、人気19タイトルをゲオと比較【{SURVEY_DATE}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             3DSソフトの買取価格は、{SURVEY_DATE}の駿河屋の公式買取検索で、価格が掲載されていた711件の中央値が1,300円でした。10,000円を超えるソフトは23件で、限定版や同梱版が中心です。定番の人気タイトルは、駿河屋では価格が掲載されていないものがあります。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'ファミコンソフトの買取価格｜駿河屋1,266件の価格分布と高く売れるソフト【2026年12月14日実測】';
 const DESCRIPTION =
@@ -109,6 +110,7 @@ export default function FamicomSoftPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ファミコンソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版1,266件を価格帯別・発売年別に集計【{SURVEY_DATE}実測】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ファミコンソフトの買取価格は、{SURVEY_DATE}の駿河屋の公式買取検索で、価格が掲載されていた国内版1,179件の中央値が4,300円でした。1992〜1994年発売のソフトは中央値12,000円と高く、スーパーマリオブラザーズ3など有名タイトルの多くは2,000円前後以下でした。
           </p>

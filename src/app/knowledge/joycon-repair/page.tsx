@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ジョイコンの修理料金は1本2,860円｜買い替え・売却との比較と修理前の確認【2026年12月】";
 const DESCRIPTION = "ジョイコンの修理料金は、任天堂の参考価格で1本2,860円、Joy-Con 2は3,960円です。新品8,228円や買取価格との比較、スティックの補正など修理前の確認手順、申し込みの注意点を2026年12月17日に公式で確認しました。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ジョイコンの修理料金<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>任天堂の参考価格、新品・買取価格との比較、修理前に確認する手順【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ジョイコン（Joy-Con）の修理料金は、任天堂の参考価格で1本2,860円、Switch 2用のJoy-Con 2は1本3,960円です（税込）。オンラインで申し込むと5％割引になります。スティックの不具合は、更新や補正で改善する場合もあるため、申し込む前に確認することをおすすめします。
           </p>

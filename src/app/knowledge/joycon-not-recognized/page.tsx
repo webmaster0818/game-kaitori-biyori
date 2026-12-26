@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ジョイコンが認識しないときの対処｜取り付け・無線・Joy-Con 2別の確認と修理料金【2026年12月】";
 const DESCRIPTION = "ジョイコンが本体に付けても認識しない、無線で接続と切断を繰り返すときの確認手順を、任天堂の案内で場面別に整理しました。修理の参考価格（1本2,860円）と売るときの注意も2026年12月18日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ジョイコンが認識しないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>場面別の確認先、取り付け直しの手順、修理の参考価格【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ジョイコン（Joy-Con）が本体に付けても認識しないときは、本体を更新して再起動し、Joy-Conを外してSYNCボタンでリセットしてから、カチッと音がするまで付け直します。別のJoy-Conが認識されればJoy-Conだけ、どれも認識されなければ本体も修理の対象です。Joy-Conの修理の参考価格は1本2,860円です。
           </p>

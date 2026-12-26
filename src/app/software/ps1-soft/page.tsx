@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "PS1ソフトの買取価格｜駿河屋4,502件の価格分布と廉価版・元の版の比較【2026年12月】";
 const DESCRIPTION = "PS1（初代プレイステーション）ソフトの買取価格を駿河屋の公式買取検索で4,502件確認しました。中央値は1,300円です。有名20本と高額10本の価格、廉価版と元の版91組の比較を掲載しています（2026年12月17日確認）。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS1（初代プレイステーション）ソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版4,502件を集計し、有名20本と廉価版・元の版の差を確認【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS1ソフトの買取価格は、2026年12月17日の駿河屋の公式買取検索で、価格が掲載されていた国内版2,577件（2002年以前の発売）の中央値が1,300円でした。最も高いのは「GERMS 狙われた街」の192,000円です。同じ題名でも、廉価版や再発版のほうが高いソフトがあります。
           </p>

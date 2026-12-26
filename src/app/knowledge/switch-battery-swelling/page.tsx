@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchのバッテリーが膨張したときの対処｜交換7,150円・使用中止と売却の注意【2026年12月】";
 const DESCRIPTION = "Switchのバッテリーが膨張したときの対処を、任天堂公式の注意書きと修理の参考価格で整理しました。バッテリー交換は7,150円、Switch 2は11,000円です。膨らんだ本体を売るときの各社の扱いも2026年12月18日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchのバッテリーが膨張したときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>最初にすること、交換の参考価格、売る・手放すときの注意【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchのバッテリーが膨らんだときは、使用と充電をやめ、押したり分解したりせずに修理を申し込みます。任天堂の修理の参考価格では、バッテリー交換を含む区分はSwitch（有機ELモデル・通常モデル・Lite）が7,150円、Switch 2が11,000円です。売る場合は、膨張した本体を扱えるかを申し込み先に確認してから送ります。
           </p>

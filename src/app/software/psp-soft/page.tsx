@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "PSPソフトの買取価格｜駿河屋2,740件の価格分布と高く売れるソフト【2026年12月】";
 const DESCRIPTION = "PSPソフトの買取価格を駿河屋の公式買取検索で国内版2,740件確認し、価格帯ごとの件数、上位10本、モンハンやFF零式の限定版・通常版・廉価版の価格、ゲオでの扱いをまとめました（2026年12月16日確認）。";
@@ -51,6 +52,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PSPソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版2,740件を価格帯別に集計し、限定版・通常版・廉価版の価格を確認【2026年12月16日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PSPソフトの買取価格は、2026年12月16日の駿河屋の公式買取検索で、価格が掲載されていた国内版1,687件の中央値が1,000円でした。10,000円を超えるソフトは23件です。モンスターハンターなどの人気作は、通常版に価格の掲載がなく、限定版に価格が付いている例が見られました。
           </p>

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 export const metadata: Metadata = {
   title: 'モンハンの買取価格はいくら？ワイルズ・ライズの相場を店舗横断で比較・売り時も解説',
@@ -76,6 +77,7 @@ export default function MonsterHunterPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>シリーズ別買取価格</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">モンハンの買取価格</h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             モンスターハンターワイルズ（PS5／Switch 2）、ストーリーズ3（PS5／Switch 2）、ストーリーズ2、ライズ／サンブレイク、ワールド：アイスボーンの買取価格を、駿河屋・ブックオフ・ゲオの公式買取ページで確認した価格で比較しています。
           </p>

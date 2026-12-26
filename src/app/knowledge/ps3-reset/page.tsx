@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS3の初期化方法｜3つの初期化メニューで消えるもの・残るものを比較、売る前の機器認証の解除とPS3本体の買取価格【2026年12月6日確認】';
 const DESCRIPTION =
@@ -71,6 +72,7 @@ export default function Ps3ResetPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS3の初期化方法<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>3つの初期化メニューの違いと、売る前にやること【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS3を購入時の状態に戻すには、［設定］＞［本体設定］＞［PS3の初期化］を選び、売る・譲る場合はフルフォーマットを選びます。PS3には似た名前の初期化メニューが3つあり、消えるものが異なります。本ページでは公式の記載をもとに3つの違いを1表にまとめ、売る前の機器認証の解除とPS3本体の買取価格も掲載しています。
           </p>

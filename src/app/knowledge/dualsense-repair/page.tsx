@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "DualSenseの修理料金は7,480円｜買取価格との比較と修理前のリセット手順【2026年12月】";
 const DESCRIPTION = "DualSenseの修理料金は、PlayStation公式の参考料金で7,480円、DualSense Edgeの交換は17,490円です。駿河屋・ゲオの買取価格との比較、保証の条件、修理前のリセット手順を2026年12月19日に確認しました。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             DualSenseの修理料金<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>PlayStation公式の料金、保証の条件、買取価格との比較【2026年12月19日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS5のコントローラー「DualSense」の修理料金は、PlayStation公式の参考料金で7,480円（税込）です。DualSense Edgeは本体の交換が17,490円、スティックモジュールの交換が2,010円です。購入から1年以内で、正常な使い方での故障であれば無料で修理・交換されます。
           </p>

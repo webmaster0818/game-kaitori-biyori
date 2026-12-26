@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "DSソフトの買取価格｜駿河屋2,280件の価格分布とポケモンなど17本のゲオ比較【2026年12月】";
 const DESCRIPTION = "DS（ニンテンドーDS）ソフトの買取価格を駿河屋の公式買取検索で国内版2,280件確認し、価格帯ごとの件数と上位10本をまとめました。ポケモン、ドラクエなど17本はゲオとも比較しています（2026年12月16日確認）。";
@@ -51,6 +52,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             DS（ニンテンドーDS）ソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版2,280件を価格帯別に集計し、ポケモンなど17本をゲオと比較【2026年12月16日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             DSソフトの買取価格は、2026年12月16日の駿河屋の公式買取検索で、価格が掲載されていた国内版1,256件の中央値が1,200円でした。ポケットモンスターのハートゴールド・ソウルシルバーは、ポケウォーカーがそろっているかどうかで価格が大きく変わります。
           </p>

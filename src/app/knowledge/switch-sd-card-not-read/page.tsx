@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "SwitchのSDカードが読み込まないときの対処｜使える種類とフォーマットの注意【2026年12月】";
 const DESCRIPTION = "SwitchのSDカードが読み込まないときの確認手順を、任天堂公式の案内で整理しました。使えるmicroSDカードの種類、フォーマットで消えるデータ、修理の参考価格7,150円と売却の比較を2026年12月18日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             SwitchのSDカードが読み込まないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>確認する手順、使えるカードの種類、フォーマットで消えるデータ、修理料金【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             SwitchのSDカードが読み込まないときは、電源を切ってカードを抜き、端子の汚れと種類を確認してから差し直します。64GB以上のmicroSDXCカードは本体の更新が必要です。セーブデータは本体に保存されているため、カードをフォーマットしても消えませんが、カード内の画面写真や動画は元に戻せません。
           </p>

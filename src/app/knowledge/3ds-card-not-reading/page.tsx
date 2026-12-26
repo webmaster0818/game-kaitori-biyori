@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "3DSソフトが読み込まないときの対処｜綿棒は不可・任天堂公式の掃除方法と修理終了後の選択肢【2026年12月】";
 const DESCRIPTION = "3DSソフトが読み込まない、「ゲームカードスロットに何もささっていません」と出るときの対処を、任天堂の取扱説明書に沿って整理しました。端子の掃除に綿棒が使えない理由、修理受付の終了、4社の買取可否を2026年12月15日に確認しています。";
@@ -50,6 +51,7 @@ export default function ThreeDsCardNotReadingPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             3DSソフトが読み込まないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>差し直し・端子の掃除・修理終了後の選択肢【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             3DSソフトが読み込まないときは、電源を切ってカードを差し直し、改善しなければ端子部の汚れを取ります。任天堂の取扱説明書では、掃除には別売のDSクリーナーを使い、綿棒やティッシュは使わないよう案内しています。3DSシリーズの修理受付は全機種で終了しているため、本体側の不具合の場合は買い替えか売却を検討することになります。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switch 2の互換性｜遊べるSwitchソフトと使えない周辺機器・売る前の確認【2026年12月】";
 const DESCRIPTION = "Switch 2の互換性を任天堂公式で確認しました。Switchソフトの多くは遊べますが、初代のJoy-Conが必要なソフトが10本あり、ドックやmicroSDカードは使えません。初代を売る前の確認も整理しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switch 2の互換性<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>遊べるソフト、初代のJoy-Conが必要なソフト、使えない周辺機器、初代を売る前の確認【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switch 2では、Nintendo Switchのソフトの多くを遊べますが、一部は対応していません。任天堂は、初代のJoy-Conが必要な自社ソフトとして10本を挙げています。周辺機器では、Proコントローラーは使えますが、ドックと、microSD Expressではない従来のmicroSDカードは使えません。
           </p>

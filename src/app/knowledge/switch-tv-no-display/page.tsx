@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchがテレビに映らないときの対処｜確認の順番とランプの見方・ドック修理3,300円【2026年12月】";
 const DESCRIPTION = "Switchがテレビに映らないときの確認手順を、任天堂公式の案内で整理しました。ドックの端子の位置、ランプの意味、Switch 2で必要な電源とケーブル、ドックの修理料金を2026年12月17日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchがテレビに映らないときの対処<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>確認する順番、ランプの意味、Switch 2との違い、ドックの修理料金【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchがテレビに映らないときは、ドックのケーブルをすべて抜いて30秒以上待ち、ACアダプターはコンセントへ、HDMIケーブルはテレビへ直接つなぎ直します。別のドックで映る場合はドックの不具合が考えられ、修理の参考価格は3,300円（有機ELモデル用は3,960円、Switch 2用は6,930円）です。Switch LiteはTVモードに対応していません。
           </p>

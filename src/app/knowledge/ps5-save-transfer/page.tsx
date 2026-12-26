@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS5のセーブデータ移行｜本体間のデータ転送・クラウドストレージ・USBドライブの3つの方法を比較、PS5からPS5へ移す手順とPS5本体の買取価格【2026年12月7日確認】';
 const DESCRIPTION =
@@ -82,6 +83,7 @@ export default function Ps5SaveTransferPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS5のセーブデータ移行<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>本体間の転送・クラウド・USBの違いと、PS5からPS5へ移す手順【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS5のセーブデータを新しいPS5へ移すには、2台を同じネットワークにつないで［データ転送］を使うのが基本です。PlayStation Plus加入者はクラウドストレージでも移せます。一方、PS5のセーブデータはPS5からUSBドライブへコピーできません。本ページではPlayStation公式サポートの記載を方法別に1表にまとめ、古いPS5を売る場合の参考にPS5本体の買取価格も掲載しています。
           </p>

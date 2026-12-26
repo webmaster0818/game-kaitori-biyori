@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS5の縦置きのやり方｜縦置きスタンドの取り付け手順を型番別（CFI-2000/7000・CFI-1000）に比較、スタンドの買取価格【2026年12月6日確認】';
 const DESCRIPTION =
@@ -66,6 +67,7 @@ export default function Ps5VerticalStandPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS5の縦置きのやり方<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>縦置きスタンドの取り付け手順を型番別に比較【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS5を縦置きにするには、別売の縦置きスタンドを本体底面のネジ穴に取り付けます。手順はCFI-2000／7000番台とCFI-1000番台で異なり、ネジ穴キャップの付け替え位置が逆になります。本ページでは公式サポートの手順を型番別に並べ、売るときに気になるスタンドの買取価格もまとめています。
           </p>

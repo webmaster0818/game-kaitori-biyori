@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ゲームキューブ コントローラーの買取価格｜ゲオは通常色1,000円・駿河屋は色で1,600〜37,000円 12色・スマブラ版・Switch 2用を比較【2026年12月13日】";
 const DESCRIPTION = "ゲームキューブ コントローラーの買取価格を、ゲオ宅配買取と駿河屋の公式買取検索で2026年12月13日に確認しました。当時の通常色・限定色、スマブラ版、Nintendo Switch 2用を比較しています。";
@@ -66,6 +67,7 @@ export default function GamecubeControllerPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ゲームキューブ コントローラーの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>当時の12色・スマブラ版・Switch 2用をゲオ・駿河屋で比較【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ゲームキューブ コントローラーの買取価格は、{CHECKED}時点でゲオ宅配買取が当時の純正品12色すべて1,000円、駿河屋が色によって1,600円から37,000円でした。限定色やキャンペーン品は駿河屋の価格が大きく上がるため、色と型番を確かめてから売り先を選ぶと差が出ます。
           </p>

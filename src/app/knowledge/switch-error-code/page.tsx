@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchのエラーコード一覧｜番号別の意味と対処・売る前の確認【2026年12月】";
 const DESCRIPTION = "Switchのエラーコードの意味と対処を、任天堂公式の案内から番号別に整理しました。2110は通信、2002は保存先やダウンロードに関するものが中心です。再起動などの共通の対処と、売る前の確認も掲載しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchのエラーコード一覧<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>番号別の意味と対処、先頭の4桁の見方、売る前の確認【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchのエラーコードは、先頭の4桁でおおよその種類が分かります。2110はインターネットへの接続、2002は保存先やダウンロード、2124・2813はアカウントや番号に関するものが中心です。どの番号でも、まず本体の再起動と更新を行い、改善しない場合に番号ごとの対処へ進みます。
           </p>

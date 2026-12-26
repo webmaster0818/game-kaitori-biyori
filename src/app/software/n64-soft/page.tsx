@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ニンテンドー64ソフトの買取価格｜駿河屋225件の価格分布と有名20本・64DD【2026年12月】";
 const DESCRIPTION = "ニンテンドー64ソフトの買取価格を駿河屋の公式買取検索で国内版225件確認しました。中央値は3,900円です。マリオ64やゼルダなど20本の価格、拡張パック同梱版と単品の差額、64DD用ソフトの価格を掲載しています（2026年12月17日確認）。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ニンテンドー64ソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版225件を集計し、有名20本・同梱版と単品の差・64DD用ソフトを確認【2026年12月17日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ニンテンドー64ソフトの買取価格は、2026年12月17日の駿河屋の公式買取検索で、価格が掲載されていた国内版209件の中央値が3,900円でした。スーパーマリオ64は2,300円、ゼルダの伝説 時のオカリナは3,600円です。メモリー拡張パックなどの同梱品が残っている場合は、単品より高い価格が掲載されています。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS5が起動しない・電源が入らないときの対処法｜電源ランプの色別と、データが消える／消えない対処の一覧【PlayStation公式 2026年12月6日確認】';
 const DESCRIPTION =
@@ -82,6 +83,7 @@ export default function Ps5WontStartPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS5が起動しない・電源が入らないときの対処法<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>電源ランプの色別と、データが消える／消えない対処の一覧【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS5が起動しないときは、まず電源ランプの色を見て状態を切り分け、ケーブルの差し直し・電源コードを抜いて置く・セーフモードでの修復の順に試します。PlayStation公式が案内する対処のうち、データが消えるのは「PS5を初期化」の2つだけです。本ページでは公式の記載を、ランプの色別とデータが消えるかどうかで整理しています。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Wiiソフトの買取価格｜駿河屋611件の価格分布と周辺機器つきソフトの差【2026年12月】";
 const DESCRIPTION = "Wiiソフトの買取価格を駿河屋の公式買取検索で国内版611件確認し、価格帯ごとの件数、上位10本、太鼓やマイクが付いた同梱版と単品の差をまとめました。人気17本はゲオとも比較しています（2026年12月16日確認）。";
@@ -51,6 +52,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Wiiソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版611件を価格帯別に集計し、同梱版と単品の差・ゲオとの差を確認【2026年12月16日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Wiiソフトの買取価格は、2026年12月16日の駿河屋の公式買取検索で、価格が掲載されていた国内版322件の中央値が1,100円でした。太鼓・マイク・Wiiリモコンなどが付いた同梱版は、ソフト単品より高い価格が掲載されています。
           </p>

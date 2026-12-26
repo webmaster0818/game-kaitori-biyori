@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = 'PS3の掃除のしかた｜取扱説明書のお手入れ方法と使ってはいけないもの、修理受付の終了日、本体の買取価格【2026年12月8日確認】';
 const DESCRIPTION =
@@ -91,6 +92,7 @@ export default function Ps3CleaningPage() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             PS3の掃除のしかた<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>取扱説明書のお手入れ方法と修理受付の終了日【{CHECKED}確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS3の掃除は、電源コードのプラグを抜いてから、通風孔のほこりを掃除機などで取り除き、本体は乾いた柔らかい布でふきます。シンナー・ベンジン・アルコールは使いません。本ページでは、初期型・CECH-H00・CECH-4200の3冊の取扱説明書の「お手入れ」を部位ごとに1表にまとめ、型番別の修理受付終了日とPS3本体の買取価格も掲載しています。
           </p>

@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "Switchの画面割れの修理料金｜有機EL13,200円・Lite11,000円と売却の比較【2026年12月】";
 const DESCRIPTION = "Switchの画面割れの修理料金を、任天堂の参考価格で機種別に整理しました。有機ELモデル13,200円、通常モデルとLite11,000円、Switch 2は16,500円です。修理前の確認と、割れたまま売る場合との比較を2026年12月18日に確認しています。";
@@ -49,6 +50,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             Switchの画面割れの修理料金<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>機種別の参考価格、修理前の確認、割れたまま売る場合との比較【2026年12月18日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switchの画面割れの修理料金は、任天堂の参考価格で有機ELモデルが13,200円、通常モデルとSwitch Liteが11,000円、Switch 2が16,500円です（税込）。オンライン修理受付は5％割引になります。有機ELモデルと通常モデルは修理してから売るほうが計算上は高く、Liteは割れたまま売るほうが高くなります。
           </p>

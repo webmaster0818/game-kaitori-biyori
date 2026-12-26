@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ゲームボーイソフトの買取価格｜駿河屋1,444件の価格分布とポケモンなど20本【2026年12月】";
 const DESCRIPTION = "ゲームボーイソフトの買取価格を駿河屋の公式買取検索で国内版1,444件確認しました。中央値は3,900円です。ポケモン赤・緑・青など20本の価格と、発売年別の中央値、版による価格差をまとめています（2026年12月16日確認）。";
@@ -50,6 +51,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ゲームボーイソフトの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>駿河屋の国内版1,444件を価格帯別・発売年別に集計し、ポケモンなど20本の価格を確認【2026年12月16日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ゲームボーイソフト（カラー対応を含む）の買取価格は、2026年12月16日の駿河屋の公式買取検索で、価格が掲載されていた国内版1,339件の中央値が3,900円でした。ポケットモンスター赤は12,000円です。1991〜1994年に発売されたソフトは、中央値が6,200円と高めでした。
           </p>

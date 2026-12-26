@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 const TITLE = "ドリームキャストの買取価格｜本体13,000円・駿河屋・古本市場・ゲオの3社比較とソフト相場【2026年12月】";
 const DESCRIPTION = "ドリームキャストの買取価格を駿河屋・古本市場・ゲオの公式検索で確認しました。通常の本体は駿河屋13,000円、古本市場5,000円、ゲオ3,500円です。限定モデル、ジャンク品、周辺機器、ソフト897件の価格分布もまとめています（2026年12月16日確認）。";
@@ -50,6 +51,7 @@ export default function Page() {
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ドリームキャストの買取価格<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>本体のモデル別価格、3社の比較、ソフト897件の価格分布【2026年12月16日確認】</span>
           </h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ドリームキャストの買取価格は、2026年12月16日の駿河屋の公式買取検索で、通常の本体（HKT-3000）が13,000円、古本市場で5,000円、ゲオの宅配買取で3,500円でした。限定モデルには10万円を超えるものもあります。ソフトは価格の掲載があった国内版651件の中央値が2,000円です。
           </p>

@@ -4,6 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 import { SeriesPriceTable, TodayBestBanner } from '@/components/PriceIndex'
 import KaitoriWorldCta from '@/components/KaitoriWorldCta';
+import GeoTakuhaiNotice from '@/components/GeoTakuhaiNotice';
 
 export const metadata: Metadata = {
   title: 'ゼルダの伝説の買取価格｜ティアキン・ブレワイを駿河屋・ブックオフ・ゲオの公式価格で比較【2026年11月】',
@@ -72,6 +73,7 @@ export default function ZeldaPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>シリーズ別買取価格</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">ゼルダの伝説の買取価格</h1>
+          <GeoTakuhaiNotice />
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             ティアーズ オブ ザ キングダム、ブレス オブ ザ ワイルド（通常版／Switch 2 Edition／エキスパンション・パス付き）、知恵のかりものなど、ゼルダ主要タイトルの買取価格を、駿河屋・ブックオフ・ゲオの公式買取ページで確認した価格で比較しています。同じタイトルでも、版と店舗によって価格が異なります。
           </p>
