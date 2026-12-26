@@ -61,7 +61,7 @@ const features = [
   { title: '送料・査定料・振込手数料が無料（1点から申込可）', description: '申込費用・送料・査定料・振込手数料はゲオが負担し、点数条件はなく1点から申し込めます。集荷は佐川急便のドライバーが送り状を持参するため、伝票の記入は不要です。ただし段ボールは利用者が用意します（無料の梱包キットはありません）。' },
   { title: '申込完了時点の買取価格を保証（公式FAQ）', description: '公式FAQでは、カートに入れて申込手続きを完了した時点の買取価格が保証されると案内しています（商品状態による変動はあり）。なお、カートに登録せず同梱した商品は査定時の価格となります。また、ゲオの買取ガイドライン第13条では、買取強化商品について申込完了日から14日間に限り申込日の価格を基準とすると定めています。' },
   { title: '受け取りは銀行振込のみ', description: '買取代金は申込者本人名義の銀行口座への振込のみで、店頭での受け取りや現金書留はできません（ガイドライン第15条）。2026年11月16日に公式FAQを確認した時点で、宅配買取でのPontaポイント付与に関する案内は掲載されていません。' },
-  { title: '全国に約900店舗のゲオが運営', description: 'ゲオは全国に約900店舗を展開しています（ゲオホールディングスの2026年9月25日のプレスリリースによる）。宅配買取の運営は株式会社ゲオストア（古物商許可：愛知県公安委員会 第541162000900号）です。' },
+  { title: '全国に約900店舗のゲオが運営', description: 'ゲオは全国に約900店舗を展開しています（株式会社セカンドリテイリング〔ゲオグループ〕の2026年12月23日のプレスリリースによる）。宅配買取の運営は株式会社ゲオストア（古物商許可：愛知県公安委員会 第541162000900号）です。' },
 ];
 
 const steps = [
@@ -126,8 +126,8 @@ export default function GeoReviewPage() {
           </div>
 
           <div className="rounded-lg p-4 mb-6 text-sm leading-relaxed" style={{ background: 'rgba(52,211,153,0.10)', border: '1px solid rgba(52,211,153,0.45)', color: '#D1FAE5' }}>
-            <p>ゲオの宅配買取は、不正アクセスへの対応により2026年10月17日21時から停止していましたが、10月29日に再開しています。その後、2026年11月18日（水）22時から11月19日（木）10時（予定）のシステムメンテナンスで査定金額の承認受付と振込が停止され、11月19日からは新規の買取申込の受付も停止されました（終了時期は未定）。11月22日の確認では公式サイトの通常のページが表示されていましたが、12月20日の確認では再びサーバーメンテナンスの案内（2026年12月19日20時55分から終了時期未定・全ページの閲覧/利用を停止）が表示されています（ページ上部の案内をご覧ください）。</p>
-            <p className="text-xs mt-2">出典：ゲオの買取 おしらせ「<a href={OFFICIAL.resume} target="_blank" rel="noopener noreferrer nofollow" className="underline">緊急メンテナンス終了・サービス再開のお知らせ</a>」（2026年10月29日）・「<a href={OFFICIAL.maintenance} target="_blank" rel="noopener noreferrer nofollow" className="underline">メンテナンスに伴うサービス一時停止のお知らせ</a>」（2026年11月12日）、{CHECKED}確認。<a href="https://2nd-rtl.com/news/82093/" target="_blank" rel="noopener noreferrer nofollow" className="underline">株式会社セカンドリテイリング「当社グループWEBサイト・アプリの再開状況について」</a>（2026年10月30日9時更新・同日確認）。</p>
+            <p>ゲオの宅配買取は、不正アクセスへの対応により2026年10月17日21時から停止していましたが、10月29日に再開しています。その後、2026年11月18日（水）22時から11月19日（木）10時（予定）のシステムメンテナンスで査定金額の承認受付と振込が停止され、11月19日からは新規の買取申込の受付も停止されました（終了時期は未定）。11月22日の確認では公式サイトの通常のページが表示されていましたが、その後、2026年12月19日20時55分からのシステムメンテナンスを経て、12月21日にセカンドストリートオンラインで第三者による不正アクセスが確認されたため、ゲオの買取は12月21日11時40分から終了時期未定でシステムメンテナンスを実施しており、新規の買取申込の受付を停止しています（2026年12月26日確認。詳しくはページ上部の案内をご覧ください）。</p>
+            <p className="text-xs mt-2">出典：ゲオの買取 おしらせ「<a href={OFFICIAL.resume} target="_blank" rel="noopener noreferrer nofollow" className="underline">緊急メンテナンス終了・サービス再開のお知らせ</a>」（2026年10月29日）・「<a href={OFFICIAL.maintenance} target="_blank" rel="noopener noreferrer nofollow" className="underline">メンテナンスに伴うサービス一時停止のお知らせ</a>」（2026年11月12日）、{CHECKED}確認。<a href="https://2nd-rtl.com/news/82093/" target="_blank" rel="noopener noreferrer nofollow" className="underline">株式会社セカンドリテイリング「当社グループWEBサイト・アプリの再開状況について」</a>（2026年10月30日9時更新・同日確認）。・株式会社セカンドリテイリング「<a href="https://2nd-rtl.com/news/82784/" target="_blank" rel="noopener noreferrer nofollow" className="underline">【第2報】第三者による「セカンドストリート公式サイト」への不正アクセスに伴うお客さま情報の漏洩に関するお詫びとお知らせ</a>」（2026年12月25日）、2026年12月26日確認。</p>
           </div>
           <div className="flex flex-wrap gap-3">
             <a href={OFFICIAL.top} target="_blank" rel="noopener noreferrer nofollow" className="btn-primary py-2.5 px-6">
@@ -203,7 +203,7 @@ export default function GeoReviewPage() {
               </div>
             ))}
           </div>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ゲオの買取 公式FAQ・ゲオの買取 ガイドライン（2026年1月17日改定版）、{CHECKED}確認。店舗数はゲオホールディングスの2026年9月25日のプレスリリースによります（同社サイトは当サイトの環境から閲覧できなかったため、{CHECKED}時点の再確認はできていません）。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ゲオの買取 公式FAQ・ゲオの買取 ガイドライン（2026年1月17日改定版）、{CHECKED}確認。店舗数は株式会社セカンドリテイリング（ゲオグループ）の2026年12月23日のプレスリリース「ゲオ 2026年 新品・中古ゲームソフト販売ランキング」に記載された「全国のゲオショップ約900店」によります（2026年12月26日確認）。</p>
         </section>
 
         {/* 当サイトの実測 */}
