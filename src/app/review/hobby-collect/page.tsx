@@ -6,14 +6,14 @@ import KaitoriWorldCta from '@/components/KaitoriWorldCta';
 import HobbyCollectCta from '@/components/HobbyCollectCta';
 
 export const metadata: Metadata = {
-  title: 'ホビーコレクトの買取不可の品目と評判｜怪しい？運営会社・古物商許可を公式で確認【2026年11月】',
+  title: 'ホビーコレクトの評判・口コミは怪しい？みん評409件の内訳と買取不可の品目【2026年12月】',
   description:
-    'ホビーコレクトの買取不可の品目（公式2ページの一覧）、運営会社・所在地・古物商許可（石川・愛知・東京の3公安委員会）、送料・返送料・入金の条件、ヒカカク！の評価4.13点（1,835件）を、2026年12月17日に公式サイトで確認して整理しています。',
+    'ホビーコレクトの買取不可の品目（公式2ページの一覧）、運営会社・所在地・古物商許可（石川・愛知・東京の3公安委員会）、送料・返送料・入金の条件、ヒカカク！の評価4.12点（1,806件）と、みん評409件の星の内訳を当サイトで集計した結果を整理しています（2026年12月27日確認）。',
   keywords: ['ホビーコレクト', 'ホビーコレクト 評判', 'ホビーコレクト 買取不可', 'ホビーコレクト 怪しい', 'ホビーコレクト 口コミ', 'ホビーコレクト ゲーム買取'],
   openGraph: {
     images: ['/og.png'],
-    title: 'ホビーコレクトの買取不可の品目と評判｜怪しい？運営会社・古物商許可を公式で確認【2026年11月】',
-    description: 'ホビーコレクトの買取不可の品目・運営会社・古物商許可・返送料の条件を公式サイトで確認し、ヒカカク！の評価とあわせて整理しています（2026年12月17日確認）。',
+    title: 'ホビーコレクトの評判・口コミは怪しい？みん評409件の内訳と買取不可の品目【2026年12月】',
+    description: 'ホビーコレクトの買取不可の品目・運営会社・古物商許可・返送料の条件を公式サイトで確認し、ヒカカク！の評価と、みん評409件の当サイト集計とあわせて整理しています（2026年12月27日確認）。',
     type: 'article',
     locale: 'ja_JP',
     siteName: 'ゲーム買取びより',
@@ -40,7 +40,7 @@ const quickAnswers = [
   },
   {
     q: '評判は？',
-    a: '買取比較サイト「ヒカカク！」では総合評価4.13点・口コミ1,835件（星5が933件、星1が44件）と表示されています（2026年12月17日確認）。ただし同サイトは星3が561件と多く、広告パートナーを含む場合があると注記しているため、目安としてご覧ください。当サイトが2026年11月26日に一覧の最新60件を集計したところ、すべて星4以上で、ゲーム関連は4件、ほぼ同じ文面の口コミが18件ありました。本文つきの星1（3件）は、いずれも合計が数百円だったという内容です。',
+    a: '口コミサイトによって評価が大きく異なります。買取比較サイト「ヒカカク！」では総合評価4.12点・口コミ1,806件（星5が910件、星1が44件）、口コミサイト「みん評」では2.79点・409件（カテゴリ平均2.73点）と表示されています（いずれも2026年12月27日確認）。当サイトがみん評の409件を全件読んだところ、星をつけた217件のうち星1が81件・星2が14件で、星1・星2の95件のうち50件が「合計の査定額が1,000円未満だった」という内容でした。ヒカカク！は星3が562件と多く、広告パートナーを含む場合があると注記しているため、目安としてご覧ください。当サイトが2026年11月26日に一覧の最新60件を集計したところ、すべて星4以上で、ゲーム関連は4件、ほぼ同じ文面の口コミが18件ありました。本文つきの星1（3件）は、いずれも合計が数百円だったという内容です。',
   },
 ];
 
@@ -73,6 +73,7 @@ const faqs = [
   { q: '壊れたゲーム機やジャンク品は買い取ってもらえますか？', a: '公式のゲーム買取ページには「動作未確認」のお品物でも査定可能と記載されていますが、買取不可の一覧には「使用出来ないもの」「破損しているもの」が含まれています。故障品が買取対象になるという記載は確認できませんでした（2026年12月17日確認）。動作しないことが分かっている機器は、送る前に問い合わせることをおすすめします。' },
   { q: '箱や説明書がなくても買い取ってもらえますか？', a: 'ゲーム買取ページに「箱なし」のお品物でも査定可能と記載されています。ただし公式FAQでは、付属品などがすべて揃っているものは高く査定するとしており、説明書・保証書も査定のポイントとされています。箱なしの場合の減額率は公開されていません。' },
   { q: '査定に納得できない場合はキャンセルできますか？', a: 'キャンセルは可能です。公式FAQでは、商品を発送した後にキャンセルする場合の返送料金はお客様負担で、キャンセルは電話（0120-213-532）で受け付けるとされています。また、フィギュア等の包装紙は査定時に開封し、キャンセル時に包装紙は返却できないと案内されています。' },
+  { q: 'みん評とヒカカク！で評価が違うのはなぜですか？', a: '2026年12月27日時点で、ヒカカク！は4.12点（1,806件）、みん評は2.79点（409件）です。みん評は厳しい声が多くなると自ら注記しているサイトで、当サイトが409件を集計したところ、星1・星2の95件のうち50件は、まとめて送った品の合計査定額が1,000円未満だったという内容でした。評価の差は、各サイトに投稿される口コミの傾向の違いによるものと考えられます。' },
   { q: '入金はいつですか？手数料はかかりますか？', a: '宅配買取は、買取承諾後、最短24時間以内に振込手続きを行うと公式に記載されています。振込手数料は無料です。商品の到着から査定完了までは最短当日〜7日が目安とされています。' },
   { q: '送る前に買取金額は分かりますか？', a: 'ゲーム買取ページに良品時の目安金額（最大額）が掲載されています。当サイトが確認した公式ページでは、写真やLINEによる事前査定の案内は確認できませんでした（2026年12月17日確認）。' },
   { q: 'ゲーム以外のホビー商品も買取対象ですか？', a: 'はい。公式サイトではフィギュア・超合金・ドール・鉄道模型・プラモデル・ラジコン・ミニカー・LEGO・ソフビ・レトロ玩具・トレカなども買取ジャンルとして案内されており、ゲームとまとめて送ることができます。' },
@@ -81,7 +82,7 @@ const faqs = [
 export default function HobbyCollectReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ホビーコレクトの買取不可の品目と評判｜怪しい？運営会社・古物商許可を公式で確認", "datePublished": "2026-03-15", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ホビーコレクトの評判・口コミは怪しい？みん評409件の内訳と買取不可の品目", "datePublished": "2026-03-15", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ホビーコレクト' }]} />
 
       {/* Hero */}
@@ -89,13 +90,13 @@ export default function HobbyCollectReviewPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="tag-pill text-xs" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>箱なし・動作未確認も査定可</span>
-            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月17日 更新</span>
+            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月27日 更新</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             ホビーコレクトの評判・買取不可の品目<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>「怪しい」は本当か、運営会社・古物商許可を公式サイトで確認</span>
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            「ホビーコレクト」は、石川県金沢市の株式会社JUSTYが運営する宅配買取サービスです。当サイトでは、運営会社・古物商許可番号・買取不可の品目・送料と返送料・入金の条件を2026年12月17日に公式サイトで確認し、買取比較サイト「ヒカカク！」の評価とあわせて整理しています。
+            「ホビーコレクト」は、石川県金沢市の株式会社JUSTYが運営する宅配買取サービスです。当サイトでは、運営会社・古物商許可番号・買取不可の品目・送料と返送料・入金の条件を2026年12月17日に公式サイトで確認し、買取比較サイト「ヒカカク！」の評価と、口コミサイト「みん評」の409件を当サイトで集計した結果（2026年12月27日）とあわせて整理しています。
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" className="btn-primary py-2.5 px-6">
@@ -121,7 +122,7 @@ export default function HobbyCollectReviewPage() {
                 </div>
               ))}
             </dl>
-            <p className="text-xs mt-4" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ（買取不可能な商品）</a>、<a href="https://recycle-net.jp/hobby/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要</a>、<a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>、<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！</a>。いずれも2026年12月17日確認。</p>
+            <p className="text-xs mt-4" style={{ color: 'var(--color-text-light)' }}>出典：ホビーコレクト公式 <a href="https://recycle-net.jp/game/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ゲーム買取</a>、<a href="https://recycle-net.jp/nagare.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取の流れ（買取不可能な商品）</a>、<a href="https://recycle-net.jp/hobby/company.php" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>会社概要</a>、<a href="https://recycle-net.jp/how-to/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>買取方法</a>、<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！</a>、<a href="https://minhyo.jp/hobikorekuto" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>みん評</a>。ゲーム買取ページ（キャンペーン）・ヒカカク！・みん評は2026年12月27日、その他は2026年12月17日確認。</p>
           </div>
         </section>
 
@@ -320,10 +321,10 @@ export default function HobbyCollectReviewPage() {
 
         {/* 口コミ・評判（出典付き） */}
         <section className="mb-12" id="reviews">
-          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ホビーコレクトの評判・口コミ（ヒカカク！の表示値）</h2>
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />ホビーコレクトの評判・口コミ（ヒカカク！とみん評の比較）</h2>
           <div className="glass-card p-6">
             <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
-              買取比較サイト「ヒカカク！」では、ホビーコレクトの総合評価は<strong>4.13点（5点満点）・口コミ1,835件</strong>、「悪い・ひどい・買取が安いという口コミの比率」は2.6%と表示されています（2026年12月17日確認）。
+              買取比較サイト「ヒカカク！」では、ホビーコレクトの総合評価は<strong>4.12点（5点満点）・口コミ1,806件</strong>、「悪い・ひどい・買取が安いという口コミの比率」は2.6%と表示されています（2026年12月27日確認）。12月17日の確認時点（4.13点・1,835件）から件数が29件減っており、星5は933件から910件、星4は294件から287件になっています。減った理由は同サイトに記載がありません。
             </p>
             <div className="overflow-x-auto">
               <table className="comparison-table">
@@ -331,16 +332,45 @@ export default function HobbyCollectReviewPage() {
                   <tr><th>星5</th><th>星4</th><th>星3</th><th>星2</th><th>星1</th><th>合計</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td className="text-sm">933件</td><td className="text-sm">294件</td><td className="text-sm">561件</td><td className="text-sm">3件</td><td className="text-sm">44件</td><td className="text-sm">1,835件</td></tr>
+                  <tr><td className="text-sm">910件</td><td className="text-sm">287件</td><td className="text-sm">562件</td><td className="text-sm">3件</td><td className="text-sm">44件</td><td className="text-sm">1,806件</td></tr>
                 </tbody>
               </table>
             </div>
             <ul className="space-y-2 text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>
               <li>・ヒカカク！が口コミをAIで要約した表示は「丁寧な査定と迅速な対応に満足」「フィギュアやカードなど多様なホビー品」「高価買取で整理に好評の傾向」です。同サイトは、正確な内容は各口コミを確認するよう注記しています。</li>
-              <li>・星3が561件と全体の約3割を占め、星2（3件）との差が大きい分布です。同サイトのページには「広告パートナーが含まれる場合があります」と記載されているため、評点は目安としてご覧ください。</li>
+              <li>・星3が562件と全体の約3割を占め、星2（3件）との差が大きい分布です。同サイトのページには「広告パートナーが含まれる場合があります」と記載されているため、評点は目安としてご覧ください。</li>
               <li>・当サイトでは個々の口コミの真偽は確認していません。不満点については口コミの傾向ではなく、公式に記載された条件（返送料が着払い、使用できないものは買取不可）をご確認ください。</li>
             </ul>
-            <h3 className="font-bold mt-6 mb-3" style={{ color: 'var(--color-deep-blue)' }}>口コミ本文の集計（当サイト調べ・2026年11月26日）</h3>
+            <h3 className="font-bold mt-6 mb-3" style={{ color: 'var(--color-deep-blue)' }}>みん評の409件を全件集計した結果（当サイト調べ・2026年12月27日）</h3>
+            <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
+              口コミサイト「みん評」では、ホビーコレクトの評価は<strong>2.79点・409件</strong>（カテゴリ平均2.73点）と表示されています。同サイトは「当サイトの性質上、厳しい声は多くなります」と注記しています。ヒカカク！（4.12点）と評価が大きく異なるため、当サイトでは409件を全41ページから読み、星の内訳と不満の内容を数えました。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="comparison-table" style={{ minWidth: 0 }}>
+                <thead>
+                  <tr><th style={{ padding: '8px 4px' }}>投稿年</th><th style={{ padding: '8px 4px' }}>件数</th><th style={{ padding: '8px 4px' }}>星1</th><th style={{ padding: '8px 4px' }}>星2</th><th style={{ padding: '8px 4px' }}>星3</th><th style={{ padding: '8px 4px' }}>星4</th><th style={{ padding: '8px 4px' }}>星5</th><th style={{ padding: '8px 4px' }}>なし</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td className="text-sm" style={{ padding: '8px 4px' }}>2022年</td><td className="text-sm" style={{ padding: '8px 4px' }}>4件</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>1</td><td className="text-sm" style={{ padding: '8px 4px' }}>2</td><td className="text-sm" style={{ padding: '8px 4px' }}>1</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td></tr>
+                  <tr><td className="text-sm" style={{ padding: '8px 4px' }}>2023年</td><td className="text-sm" style={{ padding: '8px 4px' }}>22件</td><td className="text-sm" style={{ padding: '8px 4px' }}>19</td><td className="text-sm" style={{ padding: '8px 4px' }}>1</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>2</td></tr>
+                  <tr><td className="text-sm" style={{ padding: '8px 4px' }}>2024年</td><td className="text-sm" style={{ padding: '8px 4px' }}>20件</td><td className="text-sm" style={{ padding: '8px 4px' }}>16</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>4</td></tr>
+                  <tr><td className="text-sm" style={{ padding: '8px 4px' }}>2025年</td><td className="text-sm" style={{ padding: '8px 4px' }}>218件</td><td className="text-sm" style={{ padding: '8px 4px' }}>26</td><td className="text-sm" style={{ padding: '8px 4px' }}>12</td><td className="text-sm" style={{ padding: '8px 4px' }}>78</td><td className="text-sm" style={{ padding: '8px 4px' }}>22</td><td className="text-sm" style={{ padding: '8px 4px' }}>0</td><td className="text-sm" style={{ padding: '8px 4px' }}>80</td></tr>
+                  <tr><td className="text-sm" style={{ padding: '8px 4px' }}>2026年</td><td className="text-sm" style={{ padding: '8px 4px' }}>145件</td><td className="text-sm" style={{ padding: '8px 4px' }}>20</td><td className="text-sm" style={{ padding: '8px 4px' }}>1</td><td className="text-sm" style={{ padding: '8px 4px' }}>12</td><td className="text-sm" style={{ padding: '8px 4px' }}>5</td><td className="text-sm" style={{ padding: '8px 4px' }}>1</td><td className="text-sm" style={{ padding: '8px 4px' }}>106</td></tr>
+                  <tr><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>合計</td><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>409件</td><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>81</td><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>14</td><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>91</td><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>29</td><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>2</td><td className="text-sm font-bold" style={{ padding: '8px 4px' }}>192</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>「なし」は星がついていない投稿です。2026年は12月24日の投稿までを数えています。</p>
+            <ul className="space-y-2 text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>
+              <li>・星をつけた217件のうち、星1と星2が95件（約44%）、星3が91件（約42%）、星4と星5が31件（約14%）です。192件は星がついていない投稿です。表示の2.79点は同サイトの計算による値で、当サイトでは計算方法を確認できていません。</li>
+              <li>・星1・星2の95件のうち<strong>50件</strong>は、段ボール1〜2箱分などをまとめて送り「合計の査定額が1,000円未満だった」という内容でした（当サイトが本文を読んで判定）。品目はアニメグッズ・ぬいぐるみ・プライズフィギュア・トレカの大量送付が中心です。</li>
+              <li>・星1・星2の95件のうち17件は、キャンセル時の返送料（着払い）に触れています。「返送料のほうが高くつくため、査定額のまま売った」「返品してもらったが赤字になった」という内容が含まれます。</li>
+              <li>・ゲーム機・ゲームソフトに触れた投稿は40件で、星をつけた18件の内訳は星1が8件、星2が1件、星3が5件、星4が3件、星5が1件でした。2026年12月には「ゲームギア本体とソフト6本などで14,180円」（星4）、「減額の基準を事前に一覧で確認できるとよい」（星3）という投稿があります。</li>
+            </ul>
+            <p className="text-sm mt-3" style={{ color: 'var(--color-text-light)' }}>
+              2つのサイトの評価の差は、投稿される口コミの傾向の違いによるものと考えられます。みん評の低評価に多い「大量に送って合計が数百円」という不満は、公式の条件（キャンセル時の返送料は着払い）と組み合わさると損失になりやすいため、相場が数百円の品をまとめて送る場合は、送る前に返送料の負担額を見込んでおくことをおすすめします。
+            </p>
+            <h3 className="font-bold mt-6 mb-3" style={{ color: 'var(--color-deep-blue)' }}>ヒカカク！の口コミ本文の集計（当サイト調べ・2026年11月26日）</h3>
             <p className="text-sm mb-3" style={{ color: 'var(--color-text-light)' }}>
               星の平均だけでは判断しにくいため、ヒカカク！のクチコミ一覧に表示される本文つきの口コミを当サイトで読み、次のとおり集計しました。
             </p>
@@ -360,7 +390,7 @@ export default function HobbyCollectReviewPage() {
             <p className="text-sm mt-3" style={{ color: 'var(--color-text-light)' }}>
               当サイトでは、ゲームを売る方にとって参考になる口コミは多くないと考えています。星1の口コミで共通する不満（少額の査定と返送料）は公式の条件（キャンセル時の返送料は着払い）と一致するため、少額品をまとめて送る場合は、返送料が無料の業者とも比較することをおすすめします。
             </p>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！「ホビーコレクト」</a>（評点・件数は2026年12月17日確認。件数は星別の件数の合計）、<a href="https://hikakaku.com/company/11268/reviews/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>同 クチコミ一覧</a>（本文の集計は2026年11月26日）。評価は投稿者個人の体験にもとづくもので、品目・状態により異なります。当サイトでは体験談の創作は行っていません。</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：<a href="https://hikakaku.com/company/11268/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ヒカカク！「ホビーコレクト」</a>（評点・件数は2026年12月27日確認。件数は星別の件数の合計）、<a href="https://hikakaku.com/company/11268/reviews/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>同 クチコミ一覧</a>（本文の集計は2026年11月26日）、<a href="https://minhyo.jp/hobikorekuto" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>みん評「ホビーコレクトの口コミ・評判」</a>（評点・409件の集計は2026年12月27日）。評価は投稿者個人の体験にもとづくもので、品目・状態により異なります。当サイトでは体験談の創作は行っていません。</p>
           </div>
         </section>
 
