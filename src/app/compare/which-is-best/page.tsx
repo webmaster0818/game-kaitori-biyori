@@ -246,7 +246,7 @@ const faqs = [
 export default function WhichIsBestPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取はどこがいい？用途別おすすめ比較【2026年】", "datePublished": "2026-06-27", "dateModified": "2026-11-17", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取はどこがいい？用途別おすすめ比較【2026年】", "datePublished": "2026-06-27", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: '比較', href: '/' }, { name: 'ゲーム買取はどこがいい？用途別おすすめ比較' }]} />
 
       {/* Hero */}
@@ -260,7 +260,8 @@ export default function WhichIsBestPage() {
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             「ゲーム買取はどこがいいのか」「どこで売るのがよいのか」は、<strong>売りたい物と優先したいこと</strong>によって変わります。当ページではランキング形式ではなく、<strong>高く・早く・レトロ・箱なし・まとめ売り・宅配・店舗・フリマ比較</strong>の用途別に、適した売り先を紹介しています。送料・返送料・キャンセル・査定期間・古物商番号は、各社公式の情報を確認日とともに横断比較しています。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新: 2026年11月17日</p>
+          <p className="text-sm leading-relaxed mb-4" style={{ color: '#CBD5E1' }}>主要な買取サービスの総合ランキングと、各社の評価の比較は<Link href="/" className="underline font-bold" style={{ color: '#FFFFFF' }}>ゲーム買取おすすめ比較ランキング（トップページ）</Link>にまとめています。当ページは、売りたい物と目的に合わせて売り先を選ぶための用途別の比較です。</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新: 2026年12月29日（駿河屋とゲオの比較を更新）</p>
           <div className="flex flex-wrap gap-3 mt-4">
             <Link href="/price-index/" className="btn-primary py-2.5 px-6">
               最新の買取価格を確認する
@@ -282,10 +283,10 @@ export default function WhichIsBestPage() {
             <div className="mt-4 p-4 rounded-lg" style={{ background: 'rgba(16,185,129,0.05)' }}>
               <p className="text-sm font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>当サイトの実測：駿河屋とゲオ宅配買取、どちらが高いか</p>
               <ul className="text-sm leading-relaxed space-y-1" style={{ color: 'var(--color-text-light)' }}>
-                <li>・Switchのポケモンソフト17件では、15件で駿河屋が最も高い価格でした（2026年11月16日、各社公式で確認）。ゲオが上回ったのはソード・シールド＋エキスパンションパスの1件です。<Link href="/software/pokemon/" className="underline font-bold" style={{ color: 'var(--color-deep-blue)' }}>ポケモンソフトの買取価格</Link></li>
-                <li>・ドラゴンクエストシリーズで両社の価格を比べられた19組では、駿河屋が高いもの11組、ゲオが高いもの7組、同額1組でした（2026年11月15日確認）。<Link href="/software/dragon-quest/" className="underline font-bold" style={{ color: 'var(--color-deep-blue)' }}>ドラクエの買取価格</Link></li>
+                <li>・ドラゴンクエストシリーズで両社の価格を比べられた22組では、ゲオが高いもの11組、駿河屋が高いもの10組、同額1組でした（2026年12月19日、各社公式で確認）。11月15日の19組（駿河屋が高いもの11組・ゲオが高いもの7組・同額1組）から、ゲオが高い組が増えています。発売直後のモンスターズ4は3機種ともゲオが500円高い一方、XI S 夢のゴージャス版は駿河屋が1,500円高い結果でした。<Link href="/software/dragon-quest/" className="underline font-bold" style={{ color: 'var(--color-deep-blue)' }}>ドラクエの買取価格</Link></li>
+                <li>・Switchのポケモンソフト17件では、15件で駿河屋が最も高い価格でした（2026年11月16日、各社公式で確認）。ゲオが上回ったのはソード・シールド＋エキスパンションパスの1件です。12月21日はゲオ宅配買取の公式サイトがメンテナンス中で価格を確認できなかったため、この比較は11月16日のままです。<Link href="/software/pokemon/" className="underline font-bold" style={{ color: 'var(--color-deep-blue)' }}>ポケモンソフトの買取価格</Link></li>
               </ul>
-              <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>どちらが高いかはタイトル・機種・時期によって変わります。上記は2シリーズでの結果であり、すべてのソフトに当てはまるものではありません。駿河屋は通信買取手数料（660〜990円）が差し引かれるため、手取り額でご比較ください。</p>
+              <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>どちらが高いかはタイトル・機種・時期によって変わり、同じシリーズでも1か月で結果が入れ替わることがあります。上記は2シリーズでの結果であり、すべてのソフトに当てはまるものではありません。駿河屋は通信買取手数料（660〜990円）が差し引かれるため、手取り額でご比較ください。ゲオ宅配買取の公式サイトは、2026年12月29日に当サイトが確認した時点でも停止中（メンテナンス）でした。申し込む前に受付の再開をご確認ください。</p>
             </div>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>※各社の条件は、公式情報の確認日とともに下の比較表に整理しています。レトロ・箱なし・フリマとの比較など、状況別の売り先は次の8パターンをご覧ください。</p>
           </div>
