@@ -4,13 +4,13 @@ import Breadcrumb from '@/components/Breadcrumb';
 import AuthorBox from '@/components/AuthorBox'
 
 export const metadata: Metadata = {
-  title: 'ゲームを売る前にやること10項目｜初期化・データ消去の手順【2026年】',
+  title: 'ゲームを売る前にやること10項目｜PS4・PS5・Switchの初期化とデータ消去の手順【2026年12月】',
   description:
-    'ゲーム機を売る前に行うべき準備を、10項目のチェックリストで解説します。Switch・PS5・PS4・3DSの機種別の初期化手順、アカウントの解除、データ消去の方法、準備を忘れた場合のリスクについてもまとめています。',
-  keywords: ['ゲーム 売る前にやること', '初期化', 'データ消去', 'Switch 初期化', 'PS5 初期化'],
+    'ゲーム機を売る前に行う準備を10項目のチェックリストにまとめています。PS4・PS5はPlayStation公式サポートの手順（2026年12月30日確認）に沿って、シリアル番号の記録・バックアップ・トロフィーの同期・初期化の順に説明します。',
+  keywords: ['ゲーム 売る前にやること', 'PS4 売る前にやること', 'PS4 初期化 売る', '初期化', 'データ消去', 'Switch 初期化', 'PS5 初期化'],
   openGraph: {
     images: ['/og.png'],
-    title: 'ゲームを売る前にやること10項目｜初期化・データ消去の手順【2026年】',
+    title: 'ゲームを売る前にやること10項目｜PS4・PS5・Switchの初期化とデータ消去の手順【2026年12月】',
     description: 'ゲーム機を売る前に行うべき準備を、10項目のチェックリストで解説します。',
     type: 'article',
     locale: 'ja_JP',
@@ -26,7 +26,7 @@ const checklist = [
   { title: 'microSD/USBストレージの取り外し', description: 'microSDカードやUSBメモリを本体から取り外します。中にデータが残っている場合は、フォーマットも忘れずに行ってください。' },
   { title: '本体の清掃', description: '本体表面のホコリや指紋を拭き取ります。綿棒やエアダスターで端子やファン周りも清掃すると、査定額が上がることがあります。' },
   { title: '付属品の確認・同梱', description: 'コントローラー、ケーブル、ACアダプター、HDMIケーブルなどの付属品をそろえます。付属品の有無で買取価格が大きく変わります。' },
-  { title: '箱・説明書の確認', description: '購入時の箱や説明書があれば同梱してください。箱があるだけで1,000〜3,000円以上のプラス査定になることがあります。' },
+  { title: '箱・説明書の確認', description: '購入時の箱や説明書があれば同梱してください。箱・説明書がそろっているとプラス査定になる買取店があります（加算の有無と金額は店ごとに異なります）。' },
   { title: '動作確認', description: '電源が入るか、ボタンが正常に動作するか、画面に異常がないか確認します。動作不良がある場合は、事前に申告してください。' },
   { title: '保証書の確認', description: 'メーカー保証期間内の場合は保証書を同梱すると査定額が上がることがあります。購入日が分かるレシートも有効です。' },
 ];
@@ -44,19 +44,19 @@ const resetSteps = [
   {
     console: 'PlayStation 5',
     steps: [
-      '「設定」→「ユーザーとアカウント」→「その他」→「コンソールの登録解除」',
-      '「設定」→「システム」→「システムソフトウェア」→「本体の初期化」→「初期化」',
-      'USBストレージの取り外し',
-      '再起動後、初期設定画面が表示されれば完了',
+      'セーブデータ・ゲーム・キャプチャーをバックアップする（USBドライブ、またはPS Plusのクラウドストレージ）',
+      'トロフィーを手動で同期し、USB機器・ディスク・増設したM.2 SSDを取り外す',
+      '［設定］→［システム］→［システムソフトウェア］→［初期化］→［PS5を初期化］',
+      '初期化すると本体の設定や情報はすべて削除され、元に戻せません。プリインストールの『ASTRO\'s PLAYROOM』はPlayStation Storeから再ダウンロードできます',
     ],
   },
   {
     console: 'PlayStation 4',
     steps: [
-      '「設定」→「アカウント管理」→「いつも使うPS4として登録解除」',
-      '「設定」→「初期化」→「PS4を初期化する」→「フル」を選択',
-      'USBストレージの取り外し',
-      '再起動後、初期設定画面が表示されれば完了',
+      'セーブデータ・ゲーム・キャプチャーをバックアップする（USBストレージ、またはPS Plusのオンラインストレージ）',
+      'トロフィーを手動で同期し、USB機器・ディスクを取り外す',
+      '［設定］→［初期化］→［PS4を初期化する］',
+      '初期化すると本体の設定や情報はすべて削除され、元に戻せません。内蔵HDDを別のPS4に付け替えて使うことはできません（再フォーマットされます）',
     ],
   },
   {
@@ -77,6 +77,8 @@ const forgotConsequences = [
 ];
 
 const faqs = [
+  { q: 'PS4を売る前に最低限やることは何ですか？', a: 'PlayStation公式サポートは、譲渡・廃棄の前にデータのバックアップと本体の初期化（［設定］→［初期化］→［PS4を初期化する］）を必ず行うよう案内しています。あわせてシリアル番号の記録、USB機器・ディスクの取り外し、トロフィーの手動同期も挙げられています（2026年12月30日確認）。' },
+  { q: 'PS4の内蔵HDDを外して新しいPS4で使えますか？', a: 'いいえ。PlayStation公式サポートによると、PS4の内蔵HDDを別の本体に取り付けるとHDDが再フォーマットされ、中のデータはすべて消去されます（2026年12月30日確認）。データはバックアップまたはデータ移行で引き継いでください。' },
   { q: '初期化したらゲームのダウンロード版も消えますか？', a: 'はい、本体内のデータはすべて消去されます。ただしダウンロード版はアカウントに紐づいているため、同じアカウントで別の本体にログインすれば再ダウンロード可能です。' },
   { q: 'アカウント連携解除をしないとどうなりますか？', a: '次のオーナーがアカウントを登録できず、オンラインサービスが利用できなくなります。買取業者によっては連携解除がされていないと買取を断られることもあります。' },
   { q: '初期化の手順が分からない場合はどうすればよいですか？', a: '各メーカーの公式サポートページに詳しい手順が掲載されています。なお、買取ウリエルは初期化されていないゲーム機・ソフトの買取を断ると公式に明記しているため、出張買取の前に初期化を済ませてください。' },
@@ -88,7 +90,7 @@ const faqs = [
 export default function PreparationPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲームを売る前にやること10項目｜初期化・データ消去の手順【2026年】", "datePublished": "2026-03-15", "dateModified": "2026-05-24", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲームを売る前にやること10項目｜PS4・PS5・Switchの初期化とデータ消去の手順【2026年12月】", "datePublished": "2026-03-15", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: '売る前の準備' }]} />
 
       {/* Hero */}
@@ -96,10 +98,10 @@ export default function PreparationPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <span className="tag-pill text-xs mb-4 inline-block" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>お役立ち情報</span>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
-            ゲームを売る前の準備ガイド
+            ゲームを売る前にやること｜PS4・PS5・Switchの準備ガイド
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            ゲーム機を売る前に行うべき10項目をチェックリストにまとめています。Switch・PS5・PS4・3DSの機種別の初期化手順や、準備を忘れた場合のリスクについても解説します。
+            ゲーム機を売る前に行う10項目をチェックリストにまとめています。PS4・PS5の手順はPlayStation公式サポート「PlayStation本体を手放す / 廃棄する」（2026年12月30日確認）に合わせています。Switch・3DSの初期化手順や、準備を忘れた場合のリスクも掲載しています。
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/" className="btn-primary py-2.5 px-6">
@@ -110,6 +112,27 @@ export default function PreparationPage() {
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
+        {/* PS4 summary (official 2026-12-30) */}
+        <section className="mb-12">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />PS4を売る前にやること（PlayStation公式の手順）</h2>
+          <div className="glass-card p-6" style={{ borderLeft: '4px solid var(--color-electric-green)' }}>
+            <p className="text-sm mb-4" style={{ color: 'var(--color-text-light)' }}>
+              PlayStation公式サポートは、PS4・PS5を他人に譲る・廃棄する前に「データをバックアップし、本体を初期化する」よう案内しています。公式ページに載っている項目を、売る前の順番に並べると次のとおりです（2026年12月30日確認）。
+            </p>
+            <ol className="space-y-2 text-sm list-decimal pl-5" style={{ color: 'var(--color-text-light)' }}>
+              <li><strong style={{ color: 'var(--color-deep-blue)' }}>シリアル番号を記録する</strong>：身元や所有権の証明に役立つ場合があるため、控えて保管します。</li>
+              <li><strong style={{ color: 'var(--color-deep-blue)' }}>USB機器を外し、ディスクを取り出す</strong>：残しておきたいものはすべて本体から外します。</li>
+              <li><strong style={{ color: 'var(--color-deep-blue)' }}>データをバックアップする</strong>：USBストレージへのバックアップ、またはPS Plusのオンラインストレージへのアップロードが案内されています。</li>
+              <li><strong style={{ color: 'var(--color-deep-blue)' }}>新しい本体へ移行する（買い替えの場合）</strong>：両方の本体が手元にあれば、PS4からPS4・PS5へデータを移行できます。</li>
+              <li><strong style={{ color: 'var(--color-deep-blue)' }}>トロフィーを手動で同期する</strong>：トロフィーデータが失われないようにするためです。</li>
+              <li><strong style={{ color: 'var(--color-deep-blue)' }}>初期化する</strong>：［設定］→［初期化］→［PS4を初期化する］。削除されたデータは復元できません。</li>
+            </ol>
+            <p className="text-xs mt-4" style={{ color: 'var(--color-text-light)' }}>
+              出典：<a href="https://www.playstation.com/ja-jp/support/hardware/transfer-dispose-console/" target="_blank" rel="noopener noreferrer" className="underline">PlayStationサポート「PlayStation本体を手放す / 廃棄する」</a>（2026年12月30日確認）。データ移行の手順は<Link href="/knowledge/ps4-data-transfer/" className="underline">PS4のデータ移行の方法</Link>、本体の買取価格は<Link href="/hardware/ps4/" className="underline">PS4の買取相場</Link>をご覧ください。
+            </p>
+          </div>
+        </section>
+
         {/* Checklist */}
         <section className="mb-12">
           <h2 className="section-heading mb-6"><span className="section-heading-bar" />売る前チェックリスト10項目</h2>
