@@ -27,9 +27,9 @@ const quickAnswers = [
 ];
 
 const features = [
-  { title: 'ビックカメラグループによる運営', description: '運営の株式会社ソフマップは2010年からビックカメラの完全子会社です（資本金1億円。店舗数は2026年11月6日時点のグループネットワークでソフマップ21店舗・じゃんぱら64店舗）。1982年創業の老舗PC・ゲーム販売店で、2018年に買取アプリ「ラクウル」をリリースしました。大手家電グループの傘下であることが、信頼性の大きな裏付けとなっています。' },
+  { title: 'ビックカメラグループによる運営', description: '運営の株式会社ソフマップは2010年からビックカメラの完全子会社です（資本金1億円。店舗数は2026年12月24日時点のグループネットワークでソフマップ21店舗・じゃんぱら64店舗）。1982年創業の老舗PC・ゲーム販売店で、2018年に買取アプリ「ラクウル」をリリースしました。大手家電グループの傘下であることが、信頼性の大きな裏付けとなっています。' },
   { title: '送料・査定料・キャンセル返送料がすべて無料', description: '宅配買取は集荷送料・査定料に加えて、キャンセル時の返送料まで無料と公式FAQに明記されています。返送料が着払い（利用者負担）の業者も多い中、査定額に納得できない場合に無料で返送してもらえる点は、複数社を比較して売却先を決めたい方に適しています。' },
-  { title: '買取価格の事前公開（ゲーム約2.9万件掲載)', description: '公式の買取アイテム検索でゲームカテゴリ29,480件の参考価格が公開されています（2026年12月20日確認）。同日の確認では、Nintendo Switch 2本体（日本語・国内専用）と同梱セット3種がいずれも35,000円、ゼルダの伝説 40周年 アニバーサリーエディションが45,000円で掲載されており、送る前に金額の目安を確認できます。' },
+  { title: '買取価格の事前公開（ゲーム約2.9万件掲載)', description: '公式の買取アイテム検索でゲームカテゴリ29,493件の参考価格が公開されています（2026年12月30日確認）。同日の確認では、Nintendo Switch 2本体（日本語・国内専用）と同梱セット3種がいずれも38,000円、ゼルダの伝説 40周年 アニバーサリーエディションが45,000円で掲載されており、送る前に金額の目安を確認できます。' },
   { title: '3つの集荷スタイルとeKYC完結', description: '「箱なし集荷（梱包箱を持ってきてもらう）」「箱あり集荷」「自分で発送」の3方式があり、梱包箱は無料です。本人確認はマイナンバーカード読取か自撮りのeKYCでオンライン完結します（18歳以上・国内居住者）。' },
 ];
 
@@ -81,17 +81,18 @@ const faqs = [
   { q: 'ラクウルの誕生月キャンペーンの条件は？', a: '誕生月に宅配買取を申し込んで売ると、買取金額が5%増額されます。対象月内であれば何度でも利用できます。宅配買取限定で出張買取は対象外、他のキャンペーンとの併用はできません（初回+500円とは併用可と初回キャンペーン側に記載があります）。条件は予告なく変更される場合があるため、ご利用前に公式キャンペーンページをご確認ください。' },
   { q: 'ウォレットの代金をそのままにしておくとどうなりますか？', a: 'ウォレット内の代金には売買契約日から180日間の有効期限があります。期限を過ぎると、手数料250円を差し引いた金額が登録口座へ振り込まれます。残高が250円に満たない場合は消失すると利用規約に定められています。' },
   { q: 'ラクウルの宅配買取は本当に無料ですか？', a: '集荷送料・査定料・キャンセル時の返送料は無料と公式FAQに記載されています（2026年11月16日確認）。梱包箱の送付も無料です。費用がかかるのは、買取代金を銀行振込で受け取る場合の手数料250円/回と、上記の例外にあたる場合の返送費用です。' },
-  { q: '買取価格は事前に分かりますか？', a: '公式サイトの買取アイテム検索（raku-uru.sofmap.com）でゲームカテゴリ29,480件の参考価格が公開されています（2026年12月20日確認）。同日の確認では、Nintendo Switch 2本体（日本語・国内専用）と同梱セット3種がいずれも35,000円、ゼルダの伝説 40周年 アニバーサリーエディションが45,000円で掲載されていました。商品の状態や付属品の有無により買取金額は変動するため、参考値としてご覧ください。' },
+  { q: '買取価格は事前に分かりますか？', a: '公式サイトの買取アイテム検索（raku-uru.sofmap.com）でゲームカテゴリ29,493件の参考価格が公開されています（2026年12月30日確認）。同日の確認では、Nintendo Switch 2本体（日本語・国内専用）と同梱セット3種がいずれも38,000円、ゼルダの伝説 40周年 アニバーサリーエディションが45,000円で掲載されていました。商品の状態や付属品の有無により買取金額は変動するため、参考値としてご覧ください。' },
   { q: '本人確認はどのように行いますか？', a: 'オンラインのeKYC（マイナンバーカード読み取り方式、または自撮り方式）で完結します。対応書類はマイナンバーカード・運転免許証・運転経歴証明書・在留カード・パスポートです。' },
   { q: '18歳未満でもラクウルを利用できますか？', a: '利用できません。ソフマップ公式のよくあるご質問に、18歳未満（高校生を含む）の方は利用できないと記載されています。酒類の買取は20歳未満の方の申込を受け付けていません（2026年11月15日確認）。' },
-  { q: 'キャンペーンはありますか？', a: '初回の宅配買取で+500円、誕生月は宅配買取が5%増額、年間5枚まで使える買取金額増額チケットが公式に案内されています。2026年12月4日の確認では、「年末年始 買取祭！」（2026年12月1日〜2027年1月11日）として、査定金額500円以上のPlayStation 5ソフトが1本につき100円増額、査定金額1,000円以上のNintendo Switch 2ソフトが200円増額（同一タイトルは1点のカウント・出張買取は対象外・ラクウル増額チケット等とは併用可）となるキャンペーンが掲載されています。11月の「冬に備えよう！買取祭！」（Switchソフト200円・PS4ソフト100円増額）は11月30日で終了しています。対象・条件は時期によって変わるため、ご利用前に公式キャンペーンページにて最新情報をご確認ください。' },
-  { q: 'ソフマップとじゃんぱらの関係は？', a: '同一グループです。じゃんぱらは2021年にソフマップの子会社になりました（ソフマップ公式「これまでの歩み」）。、どちらもビックカメラグループに属します。ゲーム機本体の売却先として比較する際は、この資本関係も参考になります。' },
+  { q: 'キャンペーンはありますか？', a: '初回の宅配買取で+500円、誕生月は宅配買取が5%増額、年間5枚まで使える買取金額増額チケットが公式に案内されています。2026年12月4日の確認では、「年末年始 買取祭！」（2026年12月1日〜2027年1月11日）として、査定金額500円以上のPlayStation 5ソフトが1本につき100円増額、査定金額1,000円以上のNintendo Switch 2ソフトが200円増額（同一タイトルは1点のカウント・出張買取は対象外・ラクウル増額チケット等とは併用可）となるキャンペーンが掲載されています。11月の「冬に備えよう！買取祭！」（Switchソフト200円・PS4ソフト100円増額）は11月30日で終了しています。このほか、終了日が未定の「ゲームソフトまとめ買取キャンペーン」として、査定金額51円以上のゲームソフトをまとめて売ると、2〜4本で200円、5〜9本で1,000円、10〜19本で2,500円、20〜49本で6,000円、50本以上で20,000円を査定合計に増額すると案内されています（同一タイトルは1本として数え、ほかのキャンペーン・チケットとは併用不可・2026年12月30日確認）。対象・条件は時期によって変わるため、ご利用前に公式キャンペーンページにて最新情報をご確認ください。' },
+  { q: 'ソフマップとじゃんぱらの関係は？', a: '同一グループです。じゃんぱらは2021年にソフマップの子会社になりました（ソフマップ公式「これまでの歩み」）。どちらもビックカメラグループに属します。ゲーム機本体の売却先として比較する際は、この資本関係も参考になります。' },
+  { q: '年末年始の振込はいつになりますか？', a: 'ラクウルのお知らせ（2026年12月14日更新）では、2026年12月30日（水）12時以降に受け付けた銀行振込は、2027年1月4日（月）以降の入金になると案内されています。「自分で配送する」の送り状は、12月29日〜1月3日の申込分が1月4日以降に順次発送されます。出張買取は12月28日〜1月6日を訪問希望日に指定できません（2026年12月30日確認）。' },
 ];
 
 export default function SofmapReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ラクウルの評判｜返却送料は無料？誕生月5%増額・振込はいつ（ソフマップ宅配買取）", "datePublished": "2026-07-07", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ラクウルの評判｜返却送料は無料？誕生月5%増額・振込はいつ（ソフマップ宅配買取）", "datePublished": "2026-07-07", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'ソフマップ（ラクウル）' }]} />
 
       {/* Hero */}
@@ -140,7 +141,7 @@ export default function SofmapReviewPage() {
           <div className="glass-card p-6">
             <h2 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>比較しながら売却先を決めたい方に適した仕組み（受取方法には注意が必要）</h2>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
-              ラクウルは<strong>キャンセル時の返送料が原則無料</strong>なので、査定額を見てから売却を決めたい方に適した宅配買取です。買取の参考価格も事前公開されており、2026年12月20日の確認ではSwitch 2本体（日本語・国内専用）が35,000円でした。注意点は受取方法で、<strong>銀行振込は手数料250円/回</strong>がかかり、ウォレットの代金には180日の期限があります。ビック買取マネー・店頭受取であれば手数料は無料です。ソフト中心なら公表価格の高い店と、本体なら同グループの<Link href="/review/janpara/" style={{ color: 'var(--color-electric-green)' }}>じゃんぱら</Link>とも比べて、<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>公式価格を実測した価格インデックス</Link>で相場を確認してから送ることをおすすめします。
+              ラクウルは<strong>キャンセル時の返送料が原則無料</strong>なので、査定額を見てから売却を決めたい方に適した宅配買取です。買取の参考価格も事前公開されており、2026年12月30日の確認ではSwitch 2本体（日本語・国内専用）が38,000円でした。注意点は受取方法で、<strong>銀行振込は手数料250円/回</strong>がかかり、ウォレットの代金には180日の期限があります。ビック買取マネー・店頭受取であれば手数料は無料です。ソフト中心なら公表価格の高い店と、本体なら同グループの<Link href="/review/janpara/" style={{ color: 'var(--color-electric-green)' }}>じゃんぱら</Link>とも比べて、<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>公式価格を実測した価格インデックス</Link>で相場を確認してから送ることをおすすめします。
             </p>
           </div>
         </section>
@@ -249,12 +250,12 @@ export default function SofmapReviewPage() {
               <tbody>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>運営会社</th><td className="py-2">株式会社ソフマップ（ビックカメラ完全子会社・資本金1億円）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>本社</th><td className="py-2">東京都千代田区外神田1-16-9</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>店舗数</th><td className="py-2">ソフマップ21店舗（2026年11月6日時点・グループネットワーク。会社概要〔2026年4月1日現在〕の記載は22店舗）。一部店舗では買取を行っていない場合があります</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>店舗数</th><td className="py-2">ソフマップ21店舗（2026年12月24日時点・グループネットワーク。会社概要〔2026年4月1日現在〕の記載は22店舗）。一部店舗では買取を行っていない場合があります</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>買取方式</th><td className="py-2">宅配（ラクウル）／店頭／出張（家電・家具、エリア限定）</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>費用</th><td className="py-2">集荷送料・査定料 無料／キャンセル返送料 原則無料／銀行振込手数料250円/回（ビック買取マネー・店頭受取は無料）</td></tr>
               </tbody>
             </table>
-            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ソフマップ公式サイト（会社概要・沿革）、ラクウル公式（ご利用ガイド・FAQ・利用規約）。資本金・本社所在地（会社概要の店舗数は関東13・東北1・関西4・東海1・中国四国九州3の計22店舗）は<a href="https://www.sofmap.co.jp/about/overview" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ソフマップ会社概要</a>（2026年4月1日現在の記載）で2026年12月20日に再確認。店舗数の21店舗は<a href="https://www.sofmap.co.jp/about/network/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ソフマップグループのネットワーク</a>（2026年11月6日時点）の記載です。買取を行わない店舗がある旨は<a href="https://www.sofmap.com/tenpo/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>店舗情報</a>の記載です</p>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：ソフマップ公式サイト（会社概要・沿革）、ラクウル公式（ご利用ガイド・FAQ・利用規約）。資本金・本社所在地（会社概要の店舗数は関東13・東北1・関西4・東海1・中国四国九州3の計22店舗）は<a href="https://www.sofmap.co.jp/about/overview" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ソフマップ会社概要</a>（2026年4月1日現在の記載）で2026年12月20日に再確認。店舗数の21店舗は<a href="https://www.sofmap.co.jp/about/network/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>ソフマップグループのネットワーク</a>（2026年12月24日時点・2026年12月30日確認）の記載です。買取を行わない店舗がある旨は<a href="https://www.sofmap.com/tenpo/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: 'var(--color-electric-green)' }}>店舗情報</a>の記載です</p>
           </div>
         </section>
 
