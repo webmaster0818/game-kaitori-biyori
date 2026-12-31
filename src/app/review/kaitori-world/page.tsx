@@ -57,7 +57,7 @@ const faqs = [
 export default function KaitoriWorldReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "カイトリワールドの評判・口コミは怪しい？運営会社メディアワールドの実態・送料・入金日数・減額条件を解説", "datePublished": "2026-03-15", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "カイトリワールドの評判・口コミは怪しい？運営会社メディアワールドの実態・送料・入金日数・減額条件を解説", "datePublished": "2026-03-15", "dateModified": "2027-01-01", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較している編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: 'カイトリワールド' }]} />
 
       {/* Hero */}
@@ -65,7 +65,7 @@ export default function KaitoriWorldReviewPage() {
         <div className="max-w-4xl mx-auto px-4 relative z-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="tag-pill text-xs" style={{ background: 'rgba(16,185,129,0.2)', color: '#34D399' }}>ホビー総合</span>
-            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2026年12月14日 更新</span>
+            <span className="tag-pill text-xs" style={{ background: 'rgba(59,130,246,0.2)', color: '#93C5FD' }}>2027年1月1日 更新</span>
           </div>
           <h1 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
             カイトリワールドの評判・口コミ<span className="text-base md:text-lg font-normal ml-2" style={{ color: '#CBD5E1' }}>「怪しい」と言われる理由の検証</span>
@@ -93,7 +93,7 @@ export default function KaitoriWorldReviewPage() {
               カイトリワールドは、東京でゲーム専門店を22年間運営するメディアワールド株式会社（古物商許可：東京都公安委員会 第306701605637号）の正規サービスです。査定と振込の早さに強みがありますが、掲載されている買取価格は箱・付属品が揃った完品状態が前提のため、状態によっては減額されます。また、送料無料には「査定3,000円以上」という条件があります。この2点を理解したうえでご利用いただくと、ゲームとホビーをまとめて売却できるサービスです。
             </p>
             <p className="text-sm leading-relaxed mt-3" style={{ color: 'var(--color-text-light)' }}>
-              <strong style={{ color: 'var(--color-deep-blue)' }}>口コミ・評判の結論：</strong>買取口コミサイトのウリドキでは総合3.9（168件）です（2026年11月23日確認。同サイトで最も新しい口コミは2025年5月20日の投稿のため、直近の評判は反映されていない点にご注意ください）。当サイトがウリドキの新しい順20件（2023年7月9日〜2025年5月20日の投稿）を読んで分類したところ、★4以上は7件、★2以下は13件でした。低い評価の多くはフィギュアの売却で、「未開封でも外箱のキズ・シワで1〜2割減額された」が9件、「返送料を着払いで請求された」が6件です。一方、ゲーム機・ゲームソフトの売却は4件中3件が★4以上で、「到着当日〜翌日に査定・入金された」という声が6件ありました。より新しい投稿が載っている口コミサイトのみん評では、平均2.74（113件・最新の投稿は2026年11月10日）で、★1が38件と最も多く、次いで★5が34件と評価が二極化しています（2026年12月4日に当サイトで全件を集計）。2026年12月は、ホビー最大30%アップ・ゲーム最大20%アップ（いずれも12月31日23:59まで）などのキャンペーンが公式サイトに掲載されています。
+              <strong style={{ color: 'var(--color-deep-blue)' }}>口コミ・評判の結論：</strong>買取口コミサイトのウリドキでは総合3.9（168件）です（2026年11月23日確認。同サイトで最も新しい口コミは2025年5月20日の投稿のため、直近の評判は反映されていない点にご注意ください）。当サイトがウリドキの新しい順20件（2023年7月9日〜2025年5月20日の投稿）を読んで分類したところ、★4以上は7件、★2以下は13件でした。低い評価の多くはフィギュアの売却で、「未開封でも外箱のキズ・シワで1〜2割減額された」が9件、「返送料を着払いで請求された」が6件です。一方、ゲーム機・ゲームソフトの売却は4件中3件が★4以上で、「到着当日〜翌日に査定・入金された」という声が6件ありました。より新しい投稿が載っている口コミサイトのみん評では、平均2.74（113件・最新の投稿は2026年11月10日）で、★1が38件と最も多く、次いで★5が34件と評価が二極化しています（2026年12月4日に当サイトで全件を集計）。ホビー最大30%アップ・ゲーム最大20%アップなどのキャンペーンは、12月分が2026年12月31日で終了しました。2027年1月の開催の有無は確認できていないため、申込前に公式サイトをご確認ください。
             </p>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
               関連：<Link href="/price-index/" style={{ color: 'var(--color-electric-green)' }}>現在最も高い業者を買取価格DBで確認する</Link>／<Link href="/condition-guide/" style={{ color: 'var(--color-electric-green)' }}>箱なし・傷あり・ジャンク品の売却可否を状態別マップで確認する</Link>／<Link href="/compare/mercari-vs-kaitori/" style={{ color: 'var(--color-electric-green)' }}>メルカリと買取の手取り額をシミュレーションで比較する</Link>
@@ -336,9 +336,9 @@ export default function KaitoriWorldReviewPage() {
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：みん評「カイトリワールドの口コミ・評判」（2026年12月4日確認。平均2.74・113件・カテゴリ平均2.73はページの表示値、星の内訳は当サイトの集計）</p>
           </div>
           <div className="glass-card p-6 mb-6" style={{ borderLeft: '4px solid var(--color-accent-orange)' }}>
-            <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>2026年12月のキャンペーン（公式サイト掲載）</h3>
+            <h3 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>2026年12月のキャンペーン（12月31日で終了）</h3>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
-              公式サイトでは、2026年12月1日0:00〜12月31日23:59の期間で「まとめ売り強化月間・ホビー還元祭」（ホビー対象・商品査定合計3,000円以上で買取最大30%アップ）、「ゲーム買取祭り」（ゲーム限定で買取最大20%アップ）、人気本体の買取アップ額を2倍にする「倍々ゲーム祭り」が掲載されています。11月（11月1日〜30日）に掲載されていた3つのキャンペーンが、12月も同じ名称・同じ上限率で続いている形です（当サイトで11月2日・11月23日・12月4日の公式表示を比べた結果）。あわせて「冬の買取BIGチャンス」（2026年11月7日0:00〜12月6日23:59申込分。査定額合計5,000円ごとに抽選1回分、賞品はSwitch2・Amazonギフトカード）も掲載されており、応募期間は12月6日で終わります。初めて利用する方向けの買取金額アップ（最大1,000円）は随時開催、メディアワールド通販で購入すると買取額3%アップのクーポンが付く「買って売ってキャンペーン」は終了日未定と記載されています。公式のお知らせ欄には11月30日付で「【12月のキャンペーン】開催内容のお知らせ」が掲載されています。上限率は「最大」の値で、実際の上乗せ率は品目・点数・査定額によって変わるため、対象と条件は申込前に公式サイトの各キャンペーンページでご確認ください。
+              2026年12月は、12月1日0:00〜12月31日23:59の期間で「まとめ売り強化月間・ホビー還元祭」（ホビー対象・商品査定合計3,000円以上で買取最大30%アップ）、「ゲーム買取祭り」（ゲーム限定で買取最大20%アップ）、人気本体の買取アップ額を2倍にする「倍々ゲーム祭り」が公式サイトに掲載されていました。いずれも申込期間は終了しています。11月と12月は同じ名称・同じ上限率で続けて開催されましたが、2027年1月の開催の有無は当サイトでは確認できていません（11月と12月の内容は、当サイトで11月2日・11月23日・12月4日の公式表示を比べた結果）。あわせて「冬の買取BIGチャンス」（2026年11月7日0:00〜12月6日23:59申込分。査定額合計5,000円ごとに抽選1回分、賞品はSwitch2・Amazonギフトカード）も掲載されていましたが、応募期間は12月6日で終わりました。初めて利用する方向けの買取金額アップ（最大1,000円）は随時開催、メディアワールド通販で購入すると買取額3%アップのクーポンが付く「買って売ってキャンペーン」は終了日未定と記載されています。公式のお知らせ欄には11月30日付で「【12月のキャンペーン】開催内容のお知らせ」が掲載されています。上限率は「最大」の値で、実際の上乗せ率は品目・点数・査定額によって変わるため、対象と条件は申込前に公式サイトの各キャンペーンページでご確認ください。
             </p>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：カイトリワールド公式サイト トップページ・お知らせ欄（2026年12月4日確認。11月分は11月2日・11月23日に確認）</p>
           </div>
