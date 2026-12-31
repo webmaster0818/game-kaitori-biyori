@@ -31,9 +31,9 @@ const ext = (href: string, label: string) => (
 // 古本市場公式 店舗一覧と183店舗の個別ページ（営業時間・特別営業時間・取扱商材・特記事項）を 2026-12-15 20時台に取得して集計
 
 const faqs = [
-  { q: "古本市場の買取は何時まで受け付けていますか？", a: "公式サイトに全店共通の締切時刻の記載はありません。ゲームを買い取る179店舗の平日の閉店時刻は、22時が102店舗、21時が63店舗、20時が11店舗、22時30分が2店舗でした（2026年12月15日確認・1店舗は時間の記載なし）。伊丹店は買取受付が18時までと案内されています。" },
+  { q: "古本市場の買取は何時まで受け付けていますか？", a: "公式サイトに全店共通の締切時刻の記載はありません。ゲームを買い取る179店舗の平日の閉店時刻は、22時が102店舗、21時が64店舗、20時が11店舗、22時30分が2店舗でした（2026年12月15日確認。ふるいちイオンモール福津店のみ2026年12月31日確認）。伊丹店は買取受付が18時までと案内されています。" },
   { q: "古本市場の買取に予約は必要ですか？", a: "店頭買取は予約不要で、査定も無料と案内されています。商品と本人確認書類を持ち込むと番号札を渡され、査定が終わるまで店内で待つ流れです。" },
-  { q: "大晦日や元日も買い取ってもらえますか？", a: "店舗ページの特別営業時間では、12月31日に営業する店舗の多くが19時または20時までの営業です。元日は12時開店の店舗が83店舗ありました。買取の受付時間が別に決まっているかは記載がないため、持ち込む店舗にご確認ください。" },
+  { q: "大晦日や元日も買い取ってもらえますか？", a: "店舗ページの特別営業時間では、12月31日に営業する店舗の多くが19時または20時までの営業です。元日は12時開店の店舗が86店舗ありました（2026年12月31日再確認）。買取の受付時間が別に決まっているかは記載がないため、持ち込む店舗にご確認ください。" },
   { q: "高校生だけで売りに行けますか？", a: "高校在学中の方は、本人確認書類と保護者の買取同意書を持参し、保護者への電話確認ができれば売れると案内されています。中学生以下の方は保護者の同伴が必要です。" },
   { q: "宅配買取は年末年始も利用できますか？", a: "商品の発送は期間中も可能ですが、査定・電話受付・振込は2026年12月31日から2027年1月3日まで休止し、1月4日から順次再開すると案内されています。" },
 ];
@@ -51,7 +51,7 @@ export default function FuruichiKaitoriTimePage() {
             古本市場の買取時間は何時まで？<span className="block text-base md:text-lg font-normal mt-2" style={{ color: '#CBD5E1' }}>179店舗の閉店時刻・年末年始の営業時間・持ち物【{CHECKED}確認】</span>
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            古本市場（ふるいち）の店頭買取は予約不要で、営業時間内に持ち込みます。ゲームを買い取る179店舗のうち102店舗は22時、63店舗は21時に閉店します。ただし、伊丹店のように買取の受付が18時で終わる店舗もあります。本ページでは公式の店舗ページを集計し、閉店時刻と年末年始の営業時間を整理しています。
+            古本市場（ふるいち）の店頭買取は予約不要で、営業時間内に持ち込みます。ゲームを買い取る179店舗のうち102店舗は22時、64店舗は21時に閉店します。ただし、伊丹店のように買取の受付が18時で終わる店舗もあります。本ページでは公式の店舗ページを集計し、閉店時刻と年末年始の営業時間を整理しています。
           </p>
           <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：{CHECKED}（古本市場公式の店舗一覧・各店舗ページ・買取システムのご案内で同日確認）</p>
         </div>
@@ -62,9 +62,9 @@ export default function FuruichiKaitoriTimePage() {
         <section className="glass-card p-6 mb-12">
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：22時または21時までの店舗が9割以上ですが、受付が早く終わる店舗もあります</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>閉店時刻：</span>22時が102店舗、21時が63店舗、20時が11店舗、22時30分が2店舗です（平日）。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>閉店時刻：</span>22時が102店舗、21時が64店舗、20時が11店舗、22時30分が2店舗です（平日）。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>受付が早い店舗：</span>伊丹店は買取受付が10時〜18時までと案内されています。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>年末年始：</span>12月31日は19時または20時に閉店する店舗が大半です。元日は83店舗が12時開店です。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>年末年始：</span>12月31日は19時または20時に閉店する店舗が大半です。元日は86店舗が12時開店です。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>注意点：</span>買取受付の締切時刻について、全店共通の記載は確認できませんでした。点数が多い場合は事前の電話確認をおすすめします。</li>
           </ul>
         </section>
@@ -77,12 +77,12 @@ export default function FuruichiKaitoriTimePage() {
               <tbody>
                 <tr><td className="text-sm font-bold">22時30分</td><td className="text-sm">2店舗</td><td className="text-sm">ふるいちトップブックスMORIOKA店、ふるいちトレカパーク四条河原町店</td></tr>
                 <tr><td className="text-sm font-bold">22時</td><td className="text-sm">102店舗</td><td className="text-sm">古本市場新琴似店、古本市場門真店など</td></tr>
-                <tr><td className="text-sm font-bold">21時</td><td className="text-sm">63店舗</td><td className="text-sm">ふるいちのショッピングモール内の店舗など</td></tr>
+                <tr><td className="text-sm font-bold">21時</td><td className="text-sm">64店舗</td><td className="text-sm">ふるいちのショッピングモール内の店舗など</td></tr>
                 <tr><td className="text-sm font-bold">20時</td><td className="text-sm">11店舗</td><td className="text-sm">ふるいち千歳信濃店、ふるいちトップブックス諏訪中洲店など</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>公式の店舗一覧に掲載されている183店舗のうち、店舗ページでゲームの「買取」が取扱ありになっていた179店舗を集計しました。営業時間の記載がなかった1店舗（ふるいちイオンモール福津店）は表に含めていません。開店時刻は10時が143店舗、9時が34店舗、11時が1店舗です。</p>
+          <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>公式の店舗一覧に掲載されている183店舗のうち、店舗ページでゲームの「買取」が取扱ありになっていた179店舗を集計しました。ふるいちイオンモール福津店は、12月15日の時点では営業時間の記載がありませんでしたが、12月31日の再確認で毎日10時〜21時と記載されていたため、21時に含めています。開店時刻は10時が144店舗、9時が34店舗、11時が1店舗です。</p>
           <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>店頭買取は予約不要と案内されていますが、買取の受付を閉店の何分前に締め切るかという全店共通の記載は、公式サイトでは確認できませんでした。公式の流れでは、持ち込んだ商品を預けて番号札を受け取り、査定が終わるまで店内で待ちます。点数が多いときは、閉店間際を避けるか、店舗に電話で受付時間を確認すると確実です。</p>
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext("https://www.furu1.net/shop.html", "古本市場「店舗一覧」")}と各店舗ページ（{CHECKED}確認・集計は当サイト）、{ext("https://www.furu1.net/kaitori/sell.html", "古本市場「買取システムのご案内」")}。</p>
         </section>
@@ -120,15 +120,15 @@ export default function FuruichiKaitoriTimePage() {
               <tbody>
                 <tr><td className="text-sm font-bold">12月31日</td><td className="text-sm">19時まで（10時開店）</td><td className="text-sm">96店舗</td></tr>
                 <tr><td className="text-sm font-bold">12月31日</td><td className="text-sm">20時まで（10時または9時開店）</td><td className="text-sm">69店舗</td></tr>
-                <tr><td className="text-sm font-bold">12月31日</td><td className="text-sm">18時または19時30分まで</td><td className="text-sm">4店舗</td></tr>
+                <tr><td className="text-sm font-bold">12月31日</td><td className="text-sm">18時または19時30分まで</td><td className="text-sm">5店舗</td></tr>
                 <tr><td className="text-sm font-bold">12月31日</td><td className="text-sm">臨時休業</td><td className="text-sm">4店舗（千歳信濃・旭川宮前・稚内潮見・苫小牧桜木）</td></tr>
-                <tr><td className="text-sm font-bold">1月1日</td><td className="text-sm">12時開店</td><td className="text-sm">83店舗（うち78店舗は22時まで）</td></tr>
-                <tr><td className="text-sm font-bold">1月1日</td><td className="text-sm">8時〜10時開店</td><td className="text-sm">46店舗（うち35店舗は9時〜21時）</td></tr>
-                <tr><td className="text-sm font-bold">1月1日</td><td className="text-sm">臨時休業</td><td className="text-sm">2店舗（トレカパーク三宮・ベクトル潮芦屋）</td></tr>
+                <tr><td className="text-sm font-bold">1月1日</td><td className="text-sm">12時開店</td><td className="text-sm">86店舗（うち81店舗は22時まで）</td></tr>
+                <tr><td className="text-sm font-bold">1月1日</td><td className="text-sm">8時〜10時開店</td><td className="text-sm">80店舗（うち38店舗は9時〜21時）</td></tr>
+                <tr><td className="text-sm font-bold">1月1日</td><td className="text-sm">臨時休業</td><td className="text-sm">6店舗（千歳信濃・旭川宮前・稚内潮見・苫小牧桜木・トレカパーク三宮・ベクトル潮芦屋）</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>ゲームを買い取る179店舗の「特別営業時間」を集計したものです。店舗ページに記載がなかったのは、12月31日が6店舗、1月1日が48店舗で、通常どおりの営業かどうかは公式の記載からは判断できません。元日は12時開店の店舗が多いため、午前中に持ち込む予定の場合は店舗ページをご確認ください。</p>
+          <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>ゲームを買い取る179店舗の「特別営業時間」を、2026年12月31日に店舗ページで再確認して集計したものです。店舗ページに記載がなかったのは、12月31日が5店舗、1月1日が7店舗で、通常どおりの営業かどうかは公式の記載からは判断できません。元日は12時開店の店舗が多いため、午前中に持ち込む予定の場合は店舗ページをご確認ください。</p>
           <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>宅配買取は12月31日から1月3日まで査定・電話受付・振込を休止し、1月4日から順次再開すると案内されています。商品の発送は期間中も可能で、年内の振込手続きは12月30日までです。</p>
           <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext("https://www.furu1.net/shop.html", "古本市場 各店舗ページの「特別営業時間」")}、{ext("https://www.furu1.net/news/news_information/2026-2027-mail-in-hours", "「ふるいち宅配買取 年末年始の営業について」")}（いずれも{CHECKED}確認・店舗数の集計は当サイト）。</p>
         </section>
