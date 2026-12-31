@@ -56,9 +56,8 @@ const resetSteps = [
       'USBストレージ：「設定」→「セーブデータとゲーム/アプリ設定」→「セーブデータ（PS4）」→「USBドライブにコピー」',
     ],
     steps: [
-      '「設定」→「ユーザーとアカウント」→「その他」→「コンソールの登録解除」',
-      '「設定」→「システム」→「システムソフトウェア」→「本体の初期化」',
-      '「初期化」を選択（「クイック」ではなく「フル」を推奨）',
+      '機器認証の解除：「設定」→「ユーザーとアカウント」→「その他」→「コンテンツ共有とオフラインプレイ」→「無効にする」',
+      '「設定」→「システム」→「システムソフトウェア」→「初期化」→「PS5を初期化」',
       'USBストレージ・外付けSSDの取り外し',
       '再起動後、初期設定画面が表示されれば初期化完了',
     ],
@@ -70,9 +69,9 @@ const resetSteps = [
       'USBストレージ：「設定」→「アプリケーションセーブデータ管理」→「本体ストレージのセーブデータ」→「USBストレージ機器にコピー」',
     ],
     steps: [
-      '「設定」→「アカウント管理」→「いつも使うPS4として登録解除」',
+      '機器認証の解除：「設定」→「アカウント管理」→「いつも使うPS4として登録する」→「登録解除する」',
       '「設定」→「初期化」→「PS4を初期化する」',
-      '「フル」を選択（クイックではデータが完全に消去されません）',
+      '「フルフォーマット」を選択（PlayStation公式は、より確実にデータを消去するため「クイックフォーマット」ではなく「フルフォーマット」を推奨）',
       'USBストレージの取り外し',
       '再起動後、初期設定画面が表示されれば初期化完了',
     ],
@@ -128,7 +127,7 @@ const faqs = [
 export default function DataDeletePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取前のデータ削除・初期化方法｜機種別ガイド", "datePublished": "2026-03-15", "dateModified": "2026-05-24", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ゲーム買取前のデータ削除・初期化方法｜機種別ガイド", "datePublished": "2026-03-15", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: 'データ削除・初期化' }]} />
 
       {/* Hero */}
@@ -141,7 +140,7 @@ export default function DataDeletePage() {
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             Switch・PS5・PS4・Xbox・3DSの初期化手順を、ステップごとに解説します。個人情報の流出を防ぎ、買取を円滑に進めるための手順をまとめています。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新: 2026年5月</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新: 2026年12月</p>
         </div>
       </section>
 
@@ -212,6 +211,9 @@ export default function DataDeletePage() {
               </div>
             ))}
           </div>
+          <p className="text-xs mt-4" style={{ color: 'var(--color-text-light)' }}>
+            PS5・PS4の機器認証の解除と初期化の手順は、PlayStationサポート「<a href="https://www.playstation.com/ja-jp/support/hardware/let-go-of-playstation/" target="_blank" rel="noopener noreferrer" className="underline">PlayStation機器を手放す／廃棄するときの注意点</a>」の記載に合わせています（2026年12月31日確認）。メニュー名は本体のシステムソフトウェアのバージョンによって異なる場合があります。
+          </p>
         </section>
 
         {/* Checklist */}
