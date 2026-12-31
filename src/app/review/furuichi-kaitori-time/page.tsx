@@ -130,7 +130,7 @@ export default function FuruichiKaitoriTimePage() {
           </div>
           <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>ゲームを買い取る179店舗の「特別営業時間」を、2026年12月31日に店舗ページで再確認して集計したものです。店舗ページに記載がなかったのは、12月31日が5店舗、1月1日が7店舗で、通常どおりの営業かどうかは公式の記載からは判断できません。元日は12時開店の店舗が多いため、午前中に持ち込む予定の場合は店舗ページをご確認ください。</p>
           <p className="text-sm mt-4" style={{ color: 'var(--color-text-light)' }}>宅配買取は12月31日から1月3日まで査定・電話受付・振込を休止し、1月4日から順次再開すると案内されています。商品の発送は期間中も可能で、年内の振込手続きは12月30日までです。</p>
-          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext("https://www.furu1.net/shop.html", "古本市場 各店舗ページの「特別営業時間」")}、{ext("https://www.furu1.net/news/news_information/2026-2027-mail-in-hours", "「ふるいち宅配買取 年末年始の営業について」")}（いずれも{CHECKED}確認・店舗数の集計は当サイト）。</p>
+          <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：{ext("https://www.furu1.net/shop.html", "古本市場 各店舗ページの「特別営業時間」")}、{ext("https://www.furu1.net/news/news_information/2026-2027-mail-in-hours", "「ふるいち宅配買取 年末年始の営業について」")}（特別営業時間は2026年12月31日、宅配買取の案内は{CHECKED}確認・店舗数の集計は当サイト）。</p>
         </section>
 
         <section className="mb-12" id="pref">
