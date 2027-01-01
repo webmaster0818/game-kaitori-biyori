@@ -40,7 +40,7 @@ const faqs = [
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "PS5がフリーズするときの対処と原因の見分け方", datePublished: '2026-12-22', dateModified: '2026-12-22', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "PS5がフリーズするときの対処と原因の見分け方", datePublished: '2026-12-22', dateModified: '2027-01-01', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: "PS5がフリーズするとき" }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -52,7 +52,7 @@ export default function Page() {
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS5がフリーズして操作できないときは、電源ボタンを3秒間長押しして電源を切ります。ランプが白く点滅したまま、または青のまま変わらない場合は、電源プラグを抜いて3分待ちます。特定のゲームだけで止まるならゲームの更新と入れ直しを、複数のゲームで止まるなら本体の不具合を確認します。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：2026年12月22日（手順・料金・買取価格は同日に各社の公式ページで確認）</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：2027年1月1日（SIEの年末年始の修理の案内は同日に確認。手順・料金・買取価格は2026年12月22日に各社の公式ページで確認）</p>
         </div>
         <FuruichiCta variant="strip" />
       </section>
@@ -170,7 +170,7 @@ export default function Page() {
           </ul>
           <p className="text-xs mt-3" style={muted}>出典：{ext('https://www.playstation.com/ja-jp/support/hardware/repairs/', 'PlayStation「オンライン修理受付サービス」')}、{ext('https://www.playstation.com/ja-jp/support/hardware/repairs-after-service-terms/', 'PlayStation「アフターサービス規定」')}、{ext('https://www.suruga-ya.jp/kaitori/kaitori_tokushu/b_hard_junk.html', '駿河屋「動作不良ゲームハード買取保証」')}、{ext('https://www.suruga-ya.jp/kaitori/search_buy?category=2&search_word=%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%AF%E5%93%81%20PS5&rankBy=purchase_price(int):descending', '駿河屋 公式買取検索「ジャンク品 PS5」')}（2026年12月22日確認）。</p>
           <p className="text-sm mt-4" style={muted}>
-            SIEは、2026年12月23日までに修理拠点へ到着した製品は年内に返却できると案内しています。期日を過ぎた場合は年明けの返却です。申し込みが多く、返却まで最大1か月かかる場合があることも告知されています。
+            SIEは、2026年12月24日から2027年1月5日までは、オンライン修理の申し込みのキャンセルや変更を受け付けないと案内しています（年内の返却は、2026年12月23日までに修理拠点へ到着した製品で締め切られました）。申し込みが多く、返却まで最大1か月かかる場合があることも告知されています（2027年1月1日確認）。
           </p>
         </section>
         <section className="mb-12">

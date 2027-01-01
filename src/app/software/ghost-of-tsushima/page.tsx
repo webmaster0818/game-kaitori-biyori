@@ -54,7 +54,7 @@ const faqs = [
 export default function GhostOfTsushimaPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'ゴーストオブツシマの買取価格｜ゲオ宅配の最高価格とPS Storeの価格を比較', datePublished: '2026-12-09', dateModified: '2026-12-09', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'ゴーストオブツシマの買取価格｜ゲオ宅配の最高価格とPS Storeの価格を比較', datePublished: '2026-12-09', dateModified: '2027-01-01', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'ソフト別', href: '/' }, { name: 'ゴーストオブツシマの買取価格' }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -77,7 +77,7 @@ export default function GhostOfTsushimaPage() {
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：PS5版は2,500円、PS4版は1,000円以下。PS4ディスクはアップグレードの有無を確認してから</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>買取価格：</span>ゲオの宅配買取の最高価格はPS5版 Director’s Cut 2,500円・PS4版 Director’s Cut 1,000円・PS4版（無印）800円です。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>新品の価格との差：</span>PS Storeのダウンロード版は12月21日までセール中で、PS5対応のDirector’s Cutが3,649円（通常8,690円）です。PS5版の買取価格2,500円との差は1,149円です。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>新品の価格との差：</span>PS Storeのダウンロード版は12月21日までのセールで、PS5対応のDirector’s Cutが3,649円（通常8,690円）でした（セールは終了しています）。セール中の価格とPS5版の買取価格2,500円との差は1,149円でした。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>PS4ディスクの注意：</span>PS4パッケージ版からPS5版にアップグレードした場合、PS5で遊ぶたびにPS4のディスクが必要です。</li>
           </ul>
         </section>

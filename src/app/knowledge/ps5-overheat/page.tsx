@@ -40,7 +40,7 @@ const faqs = [
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "PS5の熱暴走の対処と置き方・室温の目安", datePublished: '2026-12-23', dateModified: '2026-12-23', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "PS5の熱暴走の対処と置き方・室温の目安", datePublished: '2026-12-23', dateModified: '2027-01-01', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: "PS5の熱暴走" }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -52,7 +52,7 @@ export default function Page() {
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
             PS5に温度上昇のメッセージが出たときは、電源を切り、本体の温度が下がるまで置きます。そのまま使い続けると操作できなくなり、冷却が追いつかない場合は電源が切れます。動作環境温度は5〜35℃で、壁などから10cm以上離して置くことが条件です。
           </p>
-          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：2026年12月23日（手順・料金・買取価格は同日に各社の公式ページで確認）</p>
+          <p className="text-xs" style={{ color: '#94A3B8' }}>最終更新日：2027年1月1日（SIEの年末年始の修理の案内は同日に確認。手順・料金・買取価格は2026年12月23日に各社の公式ページで確認）</p>
         </div>
         <FuruichiCta variant="strip" />
       </section>
@@ -141,7 +141,7 @@ export default function Page() {
           <ul className="space-y-2 text-sm mt-4" style={muted}>
             <li>・<span className="font-bold" style={strong}>保証期間内の場合：</span>正常な使い方での故障であれば、無料の修理の対象です。PS5には保証書がないため、購入日・販売店名・製品名が分かる購入証明書の原本を用意します。</li>
             <li>・<span className="font-bold" style={strong}>売る場合：</span>駿河屋の動作不良品の一覧に、PS5の掲載はありません。電源が落ちる症状がある場合は、受け付けるかどうかを申し込みの前に確認します。</li>
-            <li>・<span className="font-bold" style={strong}>年末の修理：</span>2026年12月23日までに修理拠点へ到着した製品は年内の返却が可能で、過ぎた場合は年明けの返却になると案内されています。12月24日〜1月5日は、オンライン修理の申し込みのキャンセルや変更を受け付けていません。</li>
+            <li>・<span className="font-bold" style={strong}>年末年始の修理：</span>年内の返却は、2026年12月23日までに修理拠点へ到着した製品で締め切られました。2027年1月5日までは、オンライン修理の申し込みのキャンセルや変更を受け付けていません（2027年1月1日確認）。</li>
           </ul>
           <p className="text-xs mt-3" style={muted}>出典：{ext('https://www.playstation.com/ja-jp/support/hardware/repairs/', 'PlayStation「オンライン修理受付サービス」')}、{ext('https://www.suruga-ya.jp/kaitori/kaitori_tokushu/b_hard_junk.html', '駿河屋「動作不良ゲームハード買取保証」')}（2026年12月23日確認）。</p>
         </section>

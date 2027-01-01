@@ -26,7 +26,7 @@ const SURVEY_DATE = '2026年12月22日';
 const SIE_END = 'https://www.playstation.com/ja-jp/support/hardware/repairs-no-longer-available/';
 const SIE_REPAIR = 'https://www.playstation.com/ja-jp/support/hardware/repairs/';
 const SIE_WARRANTY = 'https://www.playstation.com/ja-jp/support/hardware/repairs-extended-warranty-service/';
-const UPDATED = '2026年12月22日';
+const UPDATED = "2027年1月1日";
 const NEWS_DATE = '2026年11月28日';
 const SIE_PS5 = 'https://www.playstation.com/ja-jp/ps5/';
 const SIE_SUPPORT_PS5 = 'https://www.playstation.com/ja-jp/support/hardware/ps5/';
@@ -73,7 +73,7 @@ const faqs = [
   { q: 'PS5の寿命は何年ですか？', a: 'SIEは本体の寿命を年数では公表していません。当サイトでは、メーカーの修理が受けられる期間をひとつの目安として、SIEのアフターサービス受付終了製品の一覧を確認しました。2026年12月22日時点で、一覧にPS5の型番は1つも記載されておらず、2020年11月12日発売（駿河屋の記載）の初期型CFI-1000も修理を受け付けています。' },
   { q: 'PS5に壊れやすい型番はありますか？', a: 'SIEは型番別の故障率や故障件数を公表しておらず、当サイトでも型番ごとの壊れやすさを示す公式のデータは確認できませんでした（2026年11月28日時点）。海外では、初期型のCFI-1000・CFI-1100で冷却に使われている液体金属のずれや漏れを指摘する報道（BGR 2026年10月30日、iXBT 2026年8月6日）がありますが、分解した愛好家や修理業者の少数の事例にもとづくもので、SIEの見解ではありません。なお、駿河屋の買取価格は初期型のCFI-1000A01が52,000円、CFI-1100A01とCFI-1200A01が53,000円で、差は1,000円です（2026年12月22日）。' },
   { q: 'PS5の保証期間はどのくらいですか？', a: 'SIEの延長保証サービスのページでは、メーカー保証期間はお買い上げ日から1年間と記載されています。延長保証（PS5 4,400円・PS5 Pro 5,000円）はメーカー保証の1年目が終わるまでに加入が必要です。2026年11月16日〜2027年1月29日の「＋6か月キャンペーン」（最大3年6か月）の対象はPS5 ProとPlayStation Portalで、通常のPS5は対象ではないとSIEは案内しています。' },
-  { q: '修理に出すとどのくらいかかりますか？', a: 'SIEは、修理品の到着後、通常数日〜7日ほどと案内しています。ただし2026年12月22日時点では、申し込みが多く、返却までに最大1か月かかる場合があるとされています。年内に返却できるのは、2026年12月23日までに到着した製品です。' },
+  { q: '修理に出すとどのくらいかかりますか？', a: 'SIEは、修理品の到着後、通常数日〜7日ほどと案内しています。ただし2027年1月1日時点でも、申し込みが多く、返却までに最大1か月かかる場合があるとされています。2026年12月24日から2027年1月5日までは、オンライン修理の申し込みのキャンセルや変更を受け付けていません。' },
   { q: '保証が切れたPS5は修理と売却のどちらがよいですか？', a: 'SIEの修理料金（オンライン修理）はメイン基板の交換30,800円、電源ブロックの交換13,200円です。駿河屋のCFI-1200A01の買取価格は53,000円（2026年12月22日・動作品の掲載価格）で、メイン基板の交換料金を上回っています。PS4（CUH-2200）ではメイン基板の交換料金が買取価格を上回っていたため、PS5は修理して使い続ける選択肢を取りやすい状況です。' },
   { q: 'PS5を長く使うために気をつけることは？', a: 'SIEのサポートページでは、PS5の側面と背面の通風孔をふさがないこと、本体の周囲に少なくとも10cmの空間を確保すること、通風孔やその周囲にほこりをためないことが案内されています。通気性の悪い場所では本体に熱がこもり、冷却が追いつかないと電源が切れる構造になっていると記載されています。' },
   { q: 'PS4はいつ修理受付が終わりましたか？', a: 'SIEの一覧では、PS4の初期型CUH-1000シリーズが2020年12月25日、PS4 Proの最後の型番CUH-7200シリーズが2025年11月30日に受付を終了しています。PS4の型番別の詳細は「PS4の寿命」のページにまとめています。' },
@@ -82,7 +82,7 @@ const faqs = [
 export default function Ps5LifespanPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'PS5の寿命は何年？保証期間・修理受付の状況と修理料金・型番別の買取価格', datePublished: '2026-11-18', dateModified: '2026-12-22', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'PS5の寿命は何年？保証期間・修理受付の状況と修理料金・型番別の買取価格', datePublished: '2026-11-18', dateModified: '2027-01-01', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/' }, { name: 'PS5の寿命' }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -104,7 +104,7 @@ export default function Ps5LifespanPage() {
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>修理受付：</span>SIEの受付終了製品の一覧にPS5の記載はありません（{SURVEY_DATE}確認）。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>保証：</span>メーカー保証はお買い上げ日から1年。延長保証（PS5 4,400円）は1年目のうちに加入が必要です。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>年末年始の修理：</span>2026年12月23日までに到着した製品は年内に返却できるとSIEは案内しています。申し込みが多く、返却まで最大1か月かかる場合があります（{SURVEY_DATE}確認）。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>年末年始の修理：</span>2026年12月24日から2027年1月5日までは、オンライン修理の申し込みのキャンセルや変更を受け付けないとSIEは案内しています。申し込みが多く、返却まで最大1か月かかる場合があります（2027年1月1日確認）。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>修理料金：</span>メイン基板の交換30,800円、電源ブロックの交換13,200円（オンライン修理・税込）。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>壊れやすい型番：</span>SIEは型番別の故障率を公表していません。初期型（CFI-1000・1100）の液体金属を指摘する海外報道はありますが、少数の事例報告です（<a href="#fragile" style={linkStyle}>詳しく</a>）。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>買取価格：</span>初期型CFI-1000A01も駿河屋で52,000円。メイン基板の交換料金より高い掲載価格です。</li>

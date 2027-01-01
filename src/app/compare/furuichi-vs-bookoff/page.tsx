@@ -35,14 +35,14 @@ const faqs = [
   { q: "差額が最も大きかったソフトは何ですか？", a: "「スーパーマリオギャラクシー ＋ スーパーマリオギャラクシー 2」で、ブックオフが1,500円、古本市場が3,300円でした。差額は1,800円です。" },
   { q: "Switch 2のソフトや本体も比較していますか？", a: "比較していません。古本市場の買取価格検索でSwitch 2の該当商品が見つからなかったためです。ブックオフの店舗ではSwitch 2本体（BEE-S-KB6CA）が36,000円と掲載されていました（2026年12月10日更新分）。" },
   { q: "箱のないゲームソフトはどちらで売れますか？", a: "カートリッジのソフトは、ブックオフが箱や説明書なしでも売れると案内しています。古本市場は、カセット以外のソフトで説明書・ジャケット・ケースに不備があるものを買い取れないとしています。どちらも店舗によって扱いが異なる場合があります。" },
-  { q: "ブックオフの20％還元を含めても古本市場の方が高いですか？", a: "1本ずつ計算すると、20タイトルのうち14タイトルは、クーポン分を加えても古本市場の掲載価格の方が高い結果でした。クーポンは次の買い物で使う割引券で、現金では受け取れません。上限は1,500円分、期間は2026年12月30日までです。" },
+  { q: "ブックオフの20％還元を含めても古本市場の方が高いですか？", a: "1本ずつ計算すると、20タイトルのうち14タイトルは、クーポン分を加えても古本市場の掲載価格の方が高い結果でした。クーポンは次の買い物で使う割引券で、現金では受け取れません。上限は1,500円分で、期間は2026年12月12日〜12月30日でした（2027年1月1日確認・すでに終了しています）。" },
   { q: "少ない本数を宅配で売るならどちらですか？", a: "査定額の合計が3,000円に届かない見込みなら、1,000円の差し引きがないブックオフが向いています。ブックオフの宅配買取は、ゲーム・DVD・CDのいずれかが3点以上、または買取価格1,000円以上のソフト1点から申し込めます。" },
 ];
 
 export default function FuruichiVsBookoffPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "古本市場とブックオフの買取比較｜Switchソフト20本の価格差と条件の違い", datePublished: '2026-12-15', dateModified: '2026-12-15', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "古本市場とブックオフの買取比較｜Switchソフト20本の価格差と条件の違い", datePublished: '2026-12-15', dateModified: '2027-01-01', author: { '@type': 'Organization', name: 'ゲーム買取びより編集部', description: '各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部' }, publisher: { '@type': 'Organization', name: 'ゲーム買取びより' } }) }} />
       <Breadcrumb items={[{ name: "比較", href: '/' }, { name: "古本市場 vs ブックオフ" }]} />
 
       <section className="hero-gradient text-white py-12 md:py-16">
@@ -64,7 +64,7 @@ export default function FuruichiVsBookoffPage() {
           <h2 className="font-bold text-lg mb-3" style={{ color: 'var(--color-deep-blue)' }}>結論：Switchの人気ソフトは古本市場、少額の宅配や店舗の近さならブックオフが候補です</h2>
           <ul className="space-y-2 text-sm" style={{ color: 'var(--color-text-light)' }}>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>価格：</span>20本の合計は古本市場53,100円、ブックオフ40,700円です。ブックオフが高かったのは「桃太郎電鉄～昭和 平成 令和も定番！～」と「リズム天国 ミラクルスターズ」の2本でした。</li>
-            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>キャンペーン：</span>ブックオフは12月30日まで買取額のほぼ20％分のクーポン（上限1,500円分）、古本市場は3本以上のまとめ売りで700〜6,000円の上乗せがあります。</li>
+            <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>キャンペーン：</span>ブックオフの買取額のほぼ20％分のクーポン（上限1,500円分）は12月30日で終了しました（2027年1月1日確認）。古本市場は3本以上のまとめ売りで700〜6,000円の上乗せがあります。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>高校生：</span>17歳以下の高校生が保護者の同伴なしで売れるのは古本市場（同意書と電話確認が必要）、18歳の高校生が1人で売れるのはブックオフです。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>宅配：</span>古本市場は査定額3,000円未満で1,000円の差し引きがあります。ブックオフは送料無料です。</li>
             <li>・<span className="font-bold" style={{ color: 'var(--color-deep-blue)' }}>店舗：</span>ブックオフは国内721店舗、古本市場は30都道府県の183店舗です。</li>
