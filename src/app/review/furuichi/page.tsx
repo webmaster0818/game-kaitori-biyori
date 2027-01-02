@@ -44,13 +44,15 @@ const faqs = [
   { q: '店頭買取と宅配買取はどちらが得ですか？', a: '店頭は「その場で現金化できる・送料や返送のやり取りが不要」、宅配は「自宅から送れて店舗に行く手間がない」という違いがあります。ふるいちは現在両方に対応しており、査定額3,000円以上なら宅配の送料は無料です。ただし宅配は3,000円未満だと1,000円差引・キャンセル時の返送料自己負担があるため、低額品の売却や近くに店舗がある方には店頭買取が適しています。高値での売却を目指す場合は、当サイトの公式価格を実測した価格DBで各社の買取価格を比較してから判断することをおすすめします。' },
   { q: '店頭買取に予約は必要ですか？', a: '不要です。公式サイトでは店頭買取のメリットとして「予約不要、査定無料」「大量お持ち込みもOK」と案内しています（2026年11月20日確認）。ただし店舗によって買取の取り扱い商品が異なるため、売りたい品が決まっている場合は事前に店舗へご確認いただくと確実です。' },
   { q: '宅配買取の査定結果に返事をしないとどうなりますか？', a: '公式FAQでは、査定結果の通知後7日間以上、承諾または拒否の連絡がない場合は、提示した査定金額に承諾したものとみなして支払いの手続きに進むとされています（2026年11月20日確認）。キャンセルを希望する場合は、通知を受け取ってから7日以内に連絡してください。キャンセル時の返送料は自己負担です。' },
-  { q: '売る前に買取価格を調べる方法はありますか？', a: 'ふるいち公式の買取価格ページで、Switch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に買取上限金額が公開されています（2026年12月23日確認・価格表の表記は「2026年12月20日時点」。価格は常に変動する可能性あり）。2026年11月20日の確認では、公式の買取情報ページに「気になる買取価格を今すぐ検索！」という検索機能があり、ゲーム・古本・CD・DVD/ブルーレイ・トレカ・フィギュアの買取価格を調べられます。あわせて当サイトでは定期的に、ブックオフ・ゲオなど各社の実際の買取価格を調査して掲載しているため、最も高い買取店を比較してから売却先を選べます。' },
+  { q: '店舗によって買取価格は違いますか？', a: '違う場合があります。公式の「よくあるご質問」では、基本的な買取価格の基準は全店舗共通としたうえで、店舗ごとの商品の人気度や在庫状況により価格が異なる場合があると案内されています（2027年1月3日確認）。' },
+  { q: '18歳未満でもゲームを売れますか？', a: '店頭買取では、18歳未満（高校在学中の18歳以上を含む）の方は、本人確認書類と親権者・保護者の同意書が必要で、保護者への電話確認があります。電話がつながらない場合は買取できません。中学生以下の方は、親権者・保護者の同伴と、その本人確認書類も必要です。同意書は公式サイトからダウンロードできます（2027年1月3日確認）。' },
+  { q: '売る前に買取価格を調べる方法はありますか？', a: 'ふるいち公式の買取価格ページで、Switch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に買取上限金額が公開されています（2027年1月3日確認・価格表の表記は「2026年12月27日時点」。価格は常に変動する可能性あり）。2026年11月20日の確認では、公式の買取情報ページに「気になる買取価格を今すぐ検索！」という検索機能があり、ゲーム・古本・CD・DVD/ブルーレイ・トレカ・フィギュアの買取価格を調べられます。あわせて当サイトでは定期的に、ブックオフ・ゲオなど各社の実際の買取価格を調査して掲載しているため、最も高い買取店を比較してから売却先を選べます。' },
 ];
 
 export default function FuruichiReviewPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "古本市場（ふるいち）のゲーム買取の評判・口コミは？店頭＋宅配買取の条件を検証", "datePublished": "2026-07-09", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "古本市場（ふるいち）のゲーム買取の評判・口コミは？店頭＋宅配買取の条件を検証", "datePublished": "2026-07-09", "dateModified": "2027-01-03", "author": {"@type": "Organization", "name": "ゲーム買取びより編集部", "description": "各社公式買取ページの掲載価格を定期的に実測し、確認日を記載して比較する編集部"}, "publisher": {"@type": "Organization", "name": "ゲーム買取びより"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map((f) => ({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}))}) }} />
       <Breadcrumb items={[{ name: 'レビュー', href: '/' }, { name: '古本市場（ふるいち）' }]} />
 
@@ -61,7 +63,7 @@ export default function FuruichiReviewPage() {
             古本市場（ふるいち）のゲーム買取の評判は？<span className="text-base md:text-lg font-normal ml-2" style={{ color: '#CBD5E1' }}>店頭＋宅配買取の条件を検証</span>
           </h1>
           <p className="text-sm md:text-base leading-relaxed mb-6" style={{ color: '#CBD5E1' }}>
-            東証スタンダード上場の株式会社テイツーが運営する、ゲーム・本・トレカに強みを持つ買取チェーンです。店頭でその場で現金化できる手軽さに加え、宅配も「ふるいち宅配買取」が稼働中で、査定額3,000円以上なら送料無料で自宅から売れます（2026年8月4日確認）。買取方法ごとの条件と、向いている方・注意点を公式情報にもとづいて整理しました。
+            東証スタンダード上場の株式会社テイツーが運営する、ゲーム・本・トレカに強みを持つ買取チェーンです。店頭でその場で現金化できる手軽さに加え、宅配も「ふるいち宅配買取」が稼働中で、査定額3,000円以上なら送料無料で自宅から売れます（2027年1月3日確認）。買取方法ごとの条件と、向いている方・注意点を公式情報にもとづいて整理しました。
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="https://www.furu1.net/kaitori/" target="_blank" rel="noopener noreferrer nofollow" className="btn-accent py-2.5 px-6">
@@ -80,7 +82,7 @@ export default function FuruichiReviewPage() {
           <div className="glass-card p-6" style={{ borderLeft: '4px solid var(--color-accent-orange)' }}>
             <h2 className="font-bold mb-2" style={{ color: 'var(--color-deep-blue)' }}>上場企業が運営し、店頭での即日現金化と「ふるいち宅配買取」に対応する、レトロから最新ゲームまでの売却に適したサービス</h2>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-light)' }}>
-              古本市場（ふるいち）は東証スタンダード上場の株式会社テイツー（埼玉県公安委員会 古物商許可 第431100002846号）が運営する買取チェーンです。上場企業ならではの信頼性と、<strong>店頭でその場で査定・現金化できる</strong>手軽さ、レトロゲームへの対応が特長です。旧宅配「ふるいちオンライン」は2026年6月30日で終了しましたが、現在は<strong>「ふるいち宅配買取」が稼働しており、査定額3,000円以上で送料無料</strong>で自宅から売れます（2026年8月4日確認）。ただし宅配は<strong>3,000円未満だと査定額から1,000円差引・キャンセル時の返送料は自己負担</strong>のため、低額品は店頭買取が適しています。近くに店舗がありすぐに現金化したい方も、店舗が遠く宅配でまとめて売りたい方も利用できます。
+              古本市場（ふるいち）は東証スタンダード上場の株式会社テイツー（埼玉県公安委員会 古物商許可 第431100002846号）が運営する買取チェーンです。上場企業ならではの信頼性と、<strong>店頭でその場で査定・現金化できる</strong>手軽さ、レトロゲームへの対応が特長です。旧宅配「ふるいちオンライン」は2026年6月30日で終了しましたが、現在は<strong>「ふるいち宅配買取」が稼働しており、査定額3,000円以上で送料無料</strong>で自宅から売れます（2027年1月3日確認）。ただし宅配は<strong>3,000円未満だと査定額から1,000円差引・キャンセル時の返送料は自己負担</strong>のため、低額品は店頭買取が適しています。近くに店舗がありすぐに現金化したい方も、店舗が遠く宅配でまとめて売りたい方も利用できます。
             </p>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
               関連：<Link href="/software/high-value/" style={{ color: 'var(--color-electric-green)' }}>高く売れるソフトを実測データで確認する</Link>／<Link href="/review/kaitori-ouji/" style={{ color: 'var(--color-electric-green)' }}>宅配専門の買取王子と比較する</Link>
@@ -119,19 +121,20 @@ export default function FuruichiReviewPage() {
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>送料</th><td className="py-2">査定額3,000円以上で無料。<strong>3,000円未満の場合は査定額から1,000円差引いて入金</strong>（集荷時点では費用は発生しない）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返送料（キャンセル時）</th><td className="py-2"><strong>自己負担</strong></td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>段ボール</th><td className="py-2">無料段ボールあり（集荷時にヤマト運輸が持参。自前の段ボールも可）</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>集荷</th><td className="py-2">ヤマト運輸。申込当日は不可、申込日の翌々日から9日間の範囲で選択（2026年12月9日確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>集荷</th><td className="py-2">ヤマト運輸。申込当日は不可、申込日の翌々日から9日間の範囲で選択（2027年1月3日確認）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>査定日数</th><td className="py-2">具体的な日数は公式に記載なし（「到着次第査定」・混雑状況により時間がかかる場合ありとの案内のみ）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>入金</th><td className="py-2">査定了承後、3営業日以内に指定口座へ振込</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>本人確認</th><td className="py-2">写真付き本人確認書類が必須（免許証・マイナンバーカード・パスポート等。<strong>保険証・学生証は不可</strong>）</td></tr>
-                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返事をしない場合</th><td className="py-2">査定結果の通知後<strong>7日間以上</strong>承諾・拒否の連絡がないと、<strong>査定金額に承諾したものとみなされ</strong>支払い手続きに進む（2026年12月9日再確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>返事をしない場合</th><td className="py-2">査定結果の通知後<strong>7日間以上</strong>承諾・拒否の連絡がないと、<strong>査定金額に承諾したものとみなされ</strong>支払い手続きに進む（2027年1月3日再確認）</td></tr>
                 <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>アクセサリー類</th><td className="py-2">公式の宅配買取の注意事項では、スマートフォンの買取について「アクセサリー類（保護シート・ストラップ・カバーなど）はお引き取りできません」と案内されています。ゲーム機の付属品についての明記はないため、外して送るか事前に問い合わせると確実です（2026年12月23日確認）</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>ゲーム機を送る前</th><td className="py-2">本体の初期化、アカウントのログアウト・連携解除、ソフトやメモリーカードの抜き忘れの確認が必要（2027年1月3日確認）</td></tr>
                 <tr><th className="text-left py-2 pr-4 whitespace-nowrap" style={{ color: 'var(--color-deep-blue)' }}>申込点数</th><td className="py-2">1点から可</td></tr>
               </tbody>
             </table>
             <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>
-              補足：2026年8月1日〜8月31日の宅配買取申込を対象とした買取UPキャンペーンは終了しています。2026年12月23日の公式確認でも、宅配買取向けのキャンペーンの掲載はなく、店頭でSwitch 2・Switch・PS5・PS4ソフトの「ゲームソフト・まとめ売りキャンペーン」が案内されています（店頭査定金額51円以上の商品が対象・一部店舗は対象外・ふるいち宅配買取は対象外）。また、買取価格表はSwitch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に公式サイトで公開されています（2026年12月23日確認・価格表の表記は「2026年12月20日時点」）。なお、ふるいち宅配買取は2026年12月31日〜2027年1月3日が一部業務の休止期間です。期間中も品物は送れますが、査定は1月4日から再開し、年内の振込手続きは12月30日までです（公式のお知らせ・2026年12月23日確認）。
+              補足：2026年8月1日〜8月31日の宅配買取申込を対象とした買取UPキャンペーンは終了しています。2027年1月3日の公式確認でも、宅配買取向けのキャンペーンの掲載はなく、店頭でSwitch 2・Switch・PS5・PS4ソフトの「ゲームソフト・まとめ売りキャンペーン」が案内されています（店頭査定金額51円以上の商品が対象・一部店舗は対象外・ふるいち宅配買取は対象外）。また、買取価格表はSwitch 2・PS5などの現行機からファミコン・スーパーファミコン等のレトロ機まで機種別に公式サイトで公開されています（2027年1月3日確認・価格表の表記は「2026年12月27日時点」）。なお、年末年始（2026年12月31日〜2027年1月3日）は宅配買取の一部業務が休止し、査定は1月4日から再開すると案内されています（公式のお知らせ・2026年12月23日確認）。
             </p>
-            <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：ふるいち公式「ふるいち宅配買取」案内ページ・ゲーム買取価格表ページ 2026年8月4日確認。<a href="https://www.furu1.net/kaitori/post" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取のご案内</a>（送料・1,000円差引・返送料・本人確認書類・7日間のみなし承諾・付属品）と<a href="https://www.furu1.net/kaitori/sell_game/game-campaign" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト・まとめ売りキャンペーン</a>・<a href="https://www.furu1.net/kaitori/post/post_info" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取の詳細</a>（集荷日程・本人確認書類・1点から可・自己発送不可）は2026年12月9日に再確認</p>
+            <p className="text-xs mt-2" style={{ color: 'var(--color-text-light)' }}>出典：ふるいち公式「ふるいち宅配買取」案内ページ・ゲーム買取価格表ページ 2026年8月4日確認。<a href="https://www.furu1.net/kaitori/post" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取のご案内</a>（送料・1,000円差引・返送料・本人確認書類・7日間のみなし承諾・付属品）と<a href="https://www.furu1.net/kaitori/sell_game/game-campaign" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲームソフト・まとめ売りキャンペーン</a>・<a href="https://www.furu1.net/kaitori/post/post_info" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取の詳細</a>（集荷日程・本人確認書類・1点から可・自己発送不可）は2027年1月3日に再確認</p>
           </div>
         </section>
 
@@ -188,6 +191,32 @@ export default function FuruichiReviewPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </section>
+
+        {/* 店頭と宅配の条件の違い */}
+        <section className="mb-12">
+          <h2 className="section-heading mb-6"><span className="section-heading-bar" />売る前に確認したい条件：本人確認書類・年齢・付属品（店頭と宅配の違い）</h2>
+          <div className="glass-card p-6">
+            <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--color-text-light)' }}>
+              店頭買取と宅配買取では、使える本人確認書類と、箱や説明書がないソフトの案内が異なります。<strong>学生証は店頭では使えますが、宅配では使えません</strong>。箱や説明書がないディスクのソフトは、店頭の案内では「買取できない商品」に含まれるため、持ち込む前に店舗へ確認することをおすすめします。
+            </p>
+            <div className="overflow-x-auto">
+            <table className="w-full text-sm" style={{ color: 'var(--color-text-light)', minWidth: '560px' }}>
+              <thead>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4" style={{ color: 'var(--color-deep-blue)' }}>項目</th><th className="text-left py-2 pr-4" style={{ color: 'var(--color-deep-blue)' }}>店頭買取</th><th className="text-left py-2 pr-4" style={{ color: 'var(--color-deep-blue)' }}>宅配買取</th></tr>
+              </thead>
+              <tbody>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 align-top" style={{ color: 'var(--color-deep-blue)' }}>本人確認書類</th><td className="py-2 pr-4 align-top">運転免許証、マイナンバーカード、健康保険資格確認書、学生証、パスポート（2020年2月3日以前に申請し、現住所の記載があるもの）、住民票の写しなど。氏名・生年月日・現住所が記載された有効期限内の原本（住民票の写しは発行から3か月以内、コピーも可）</td><td className="py-2 align-top">免許証、マイナンバーカード、パスポート、在留カードなど。<strong>保険証・学生証は不可</strong></td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 align-top" style={{ color: 'var(--color-deep-blue)' }}>18歳未満・高校在学中</th><td className="py-2 pr-4 align-top">親権者・保護者の同意書と電話確認が必要。電話がつながらない場合は買取不可</td><td className="py-2 align-top">宅配買取の案内ページに年齢の条件の記載なし</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 align-top" style={{ color: 'var(--color-deep-blue)' }}>中学生以下</th><td className="py-2 pr-4 align-top">親権者・保護者の同伴と、その本人確認書類が必要</td><td className="py-2 align-top">同上</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 align-top" style={{ color: 'var(--color-deep-blue)' }}>箱・説明書がないソフト</th><td className="py-2 pr-4 align-top">ロムカセット以外のソフトは、説明書・ジャケットの不備やケースなしが「買取できない商品」に挙げられている</td><td className="py-2 align-top">「箱・説明書などがなくても買取は行えます」と案内。減額・買取不可となる場合あり</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 align-top" style={{ color: 'var(--color-deep-blue)' }}>本体の付属品</th><td className="py-2 pr-4 align-top">付属品のない本体は「買取できない商品」に挙げられている</td><td className="py-2 align-top">欠品の状況により減額・買取不可となる場合あり</td></tr>
+                <tr className="border-b" style={{ borderColor: 'rgba(0,0,0,0.06)' }}><th className="text-left py-2 pr-4 align-top" style={{ color: 'var(--color-deep-blue)' }}>買取できないもの</th><td className="py-2 pr-4 align-top">動作不良のもの、深いキズやレーベル面のキズがあるもの、非売品・海賊版、パソコン用ソフトなど。未開封品や同じ商品が複数ある場合も断られることがある</td><td className="py-2 align-top">宅配買取の案内ページにゲームの一覧の記載なし</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p className="text-xs mt-3" style={{ color: 'var(--color-text-light)' }}>出典：古本市場公式 <a href="https://www.furu1.net/kaitori/sell.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">買取システムのご案内・お願い事項</a>・<a href="https://www.furu1.net/faq.html" target="_blank" rel="noopener noreferrer nofollow" className="underline">よくあるご質問</a>・<a href="https://www.furu1.net/kaitori/post/game" target="_blank" rel="noopener noreferrer nofollow" className="underline">ゲーム宅配買取</a>・<a href="https://www.furu1.net/kaitori/post/post_info" target="_blank" rel="noopener noreferrer nofollow" className="underline">宅配買取の詳細</a>・<a href="https://www.furu1.net/kaitori/post/post_howto" target="_blank" rel="noopener noreferrer nofollow" className="underline">梱包のポイント</a>（2027年1月3日確認）。年齢の条件の他社との違いは<Link href="/knowledge/age-restriction/" style={{ color: 'var(--color-electric-green)' }}>年齢制限の解説ページ</Link>をご覧ください。</p>
           </div>
         </section>
 
